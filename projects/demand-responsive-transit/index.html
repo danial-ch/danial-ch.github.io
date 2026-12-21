@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <meta content="Developed a simulation framework for auction-based service allocation and pricing in suburban demand-responsive transit. The framework combines feasible vehicle plans with a sealed-bid cost-sharing mechanism to determine who receives service, their pickup and drop-off times, and the fares they pay. Scenario analysis examines operating-cost recovery, service coverage, and targeted subsidies." name="description"/>
+    <title>
+      Auction-based Pricing and Allocation for Suburban Demand-Responsive Transit · Danial Chekani
+    </title>
+    <link href="../../assets/css/site.css" rel="stylesheet"/>
+  </head>
+  <body>
+    <a class="skip" href="#main">
+      Skip to content
+    </a>
+    <header>
+      <a class="brand" href="../../index.html">
+        Danial Chekani
+        <span>
+          Transportation Researcher
+        </span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="../../index.html#selected">
+          Projects
+        </a>
+        <a href="../../index.html#research">
+          Research
+        </a>
+        <a href="../../index.html#publications">
+          Presentations &amp; Publications
+        </a>
+        <a href="../../index.html#about">
+          About
+        </a>
+        <a href="../../Resume.pdf">
+          Résumé ↗
+        </a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="research-case">
+        <a href="../index.html">
+          ← All Projects
+        </a>
+        <div class="case-intro">
+          <h1>
+            Auction-based Pricing and Allocation for Suburban Demand-Responsive Transit
+          </h1>
+          <div class="case-intro-grid">
+            <div>
+              <p>
+                Developed a simulation framework for auction-based service allocation and pricing in suburban demand-responsive transit. The framework combines feasible vehicle plans with a sealed-bid cost-sharing mechanism to determine who receives service, their pickup and drop-off times, and the fares they pay. Scenario analysis examines operating-cost recovery, service coverage, and targeted subsidies.
+              </p>
+              <ul class="study-tags">
+                <li>
+                  Demand-responsive Transit
+                </li>
+                <li>
+                  Simulation
+                </li>
+                <li>
+                  Auction
+                </li>
+                <li>
+                  Optimization
+                </li>
+                <li>
+                  Insertion Heuristics
+                </li>
+                <li>
+                  Transportation Economics
+                </li>
+                <li>
+                  Travel Behavior
+                </li>
+                <li>
+                  Transport Equity
+                </li>
+              </ul>
+              <a class="button" href="https://github.com/Urban-Ecosystems-Lab/Auction_Based_Demand_Responsive_Transit">
+                View GitHub ↗
+              </a>
+            </div>
+            <figure>
+              <img alt="Illustrative Tucson-inspired map of shared transit pickups, example fares and times, and employment destinations" src="../../assets/images/projects/drt/overview.png"/>
+            </figure>
+          </div>
+        </div>
+        <div class="case-narrative">
+          <div class="research-team">
+            <h2>
+              Research Team
+            </h2>
+            <p>
+              Dr. Pooria Choobchian, Dr. Ali Mohammadi,
+              <strong>
+                Danial Chekani
+              </strong>
+              , Dr. Ali Shamshiripour, and Dr. Robert Cervero
+            </p>
+          </div>
+          <h2>
+            Research overview
+          </h2>
+          <p>
+            Financial viability remains a challenge for demand-responsive transit: high fares discourage participation and sharing, and low fares may not cover operating costs. These pressures have contributed to the failure of many services. This research examines a sealed-bid cost-sharing auction that jointly determines service allocation, vehicle plans, and fares for advance-booked suburban transit.
+          </p>
+          <p>
+            I developed a simulation framework that generates candidate vehicle plans and runs the auction to determine service assignments, fares, and operating outcomes. Vehicle plans are generated using exact mathematical-programming formulations of vehicle routing with pickup, delivery, and time-window constraints, together with insertion-based heuristics for the Dial-A-Ride Problem (DARP). I tested the framework in a Tucson, Arizona numerical example and compared service coverage, cost recovery, and welfare with fixed-fare and distance-based pricing. The experiments varied willingness to pay, operating costs, vehicle capacities, and subsidy amounts, and included eligibility-based external support and an internal surplus-recycling extension.
+          </p>
+          <h2>
+            How the system works
+          </h2>
+          <h3>
+            Requests and feasible vehicle plans
+          </h3>
+          <p>
+            Travelers submit their origins, destinations, departure and arrival windows, and a sealed bid before a booking cut-off. Candidate routes combine compatible requests subject to pickup, delivery, time-window, and capacity constraints. The exact formulation constructs minimum-cost plans for the evaluated groups. The DARP-based heuristic uses feasible insertions and removal/reinsertion improvements to generate high-quality candidate plans. It is substantially faster and more scalable, with a trade-off in the sharing opportunities explored and the resulting service and welfare outcomes.
+          </p>
+          <h3>
+            Service allocation and pricing
+          </h3>
+          <p>
+            An ascending-price cost-sharing procedure selects from these plans, assigns travelers, and determines fares. Served travelers receive their pickup time, drop-off time, and fare; other travelers are notified that their request cannot be accommodated.
+          </p>
+          <p>
+            The auction retains its truthfulness and modeled cost-recovery properties with either candidate-generation approach under the specified assumptions. Truthful bidding is a weakly dominant strategy, and no served traveler pays more than their bid. These guarantees belong to the mechanism operating on bid-independent candidate plans; they do not require the heuristic to find a globally optimal route set.
+          </p>
+          <h2>
+            Numerical example: suburban Tucson
+          </h2>
+          <p>
+            The study evaluates 1,089 morning commute requests in suburban Tucson, Arizona. Sensitivity experiments vary willingness to pay and operating costs to examine service coverage, fares, and operating-cost recovery. Across the tested combinations, the mechanism serves about 11–80% of requests, illustrating how financial conditions and travelers’ valuations affect viable sharing opportunities.
+          </p>
+          <figure class="research-figure drt-route-figure">
+            <img alt="Animated sample vehicle route servicing passenger requests in the Tucson simulation" loading="lazy" src="../../assets/images/projects/drt/sample-route.gif"/>
+            <figcaption>
+              Illustrative vehicle route from the repository’s Tucson example.
+            </figcaption>
+          </figure>
+          <p>
+            The bid distributions show that service is not determined by a single fare threshold. A lower bid may be served as part of a geographically and temporally compatible group, whereas a higher bid may remain unserved if a feasible cost-covering plan is unavailable.
+          </p>
+          <figure class="research-figure drt-results-figure">
+            <img alt="Served and unserved bid distributions across nine cost and willingness-to-pay scenarios" loading="lazy" src="../../assets/images/projects/drt/bid-distribution.png"/>
+            <figcaption>
+              Distribution of bids among served and unserved requests across willingness-to-pay and cost scenarios.
+            </figcaption>
+          </figure>
+          <h2>
+            Comparisons with posted fares
+          </h2>
+          <p>
+            I developed comparison workflows for fixed-fare and distance-based pricing, including a search for the best-performing fare levels. Additional fare settings represented mispricing to examine how each approach performs when posted prices do not match demand conditions. Comparisons used the same candidate vehicle plans and required plan-level operating-cost recovery.
+          </p>
+          <p>
+            In the baseline scenario, the auction served 18–34% more riders than the posted-fare alternatives and generated about 14% more welfare. It attained about 85% of the welfare of a full-information benchmark over the same candidate vehicle plans. The simulation also compared coverage, operating outcomes, and welfare across willingness-to-pay, cost, and vehicle-capacity scenarios.
+          </p>
+          <h2>
+            Subsidies and access
+          </h2>
+          <p>
+            Two eligibility-based subsidy approaches are considered: external vouchers and internal recycling of operating surplus.
+          </p>
+          <h3>
+            Eligibility-based external subsidies
+          </h3>
+          <p>
+            The study tested $2–$4 vouchers for eligible income groups. Across the evaluated subsidy settings, coverage in the lowest-income areas increased from 13.2% to 37.0%. Fares and subsidies together recover modeled operating costs under the extended mechanism.
+          </p>
+          <h3>
+            Eligibility-based internal subsidies
+          </h3>
+          <p>
+            An additional extension uses operating surplus generated on one service day to fund a subsidy pool for eligible travelers on the next day. A configurable revenue or surplus target supports experiments with the trade-off between generating funds today and expanding access tomorrow. Repeated-day simulations examine how the subsidy pool affects ridership, coverage across income groups, and financial performance. These experiments are distinct from the external-voucher results reported above.
+          </p>
+          <h2>
+            Publication
+          </h2>
+          <article class="output-entry">
+            <h3>
+              Can Suburban Demand-Responsive Transit Recover Its Operating Costs? A Strategyproof Cost-Sharing Approach
+            </h3>
+            <p class="output-authors">
+              P. Choobchian, A. Mohammadi,
+              <strong>
+                D. Chekani
+              </strong>
+              , A. Shamshiripour, R. Cervero
+            </p>
+            <p class="publication-status">
+              Under review ·
+              <em>
+                Transportation Research Part A
+              </em>
+            </p>
+          </article>
+          <h2>
+            Resources
+          </h2>
+          <p>
+            <a href="https://github.com/Urban-Ecosystems-Lab/Auction_Based_Demand_Responsive_Transit">
+              Simulation repository and Tucson demonstration ↗
+            </a>
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>
+        Danial Chekani
+      </span>
+      <a href="mailto:danialchekani@arizona.edu">
+        Get in touch ↗
+      </a>
+      <a href="https://github.com/danial-ch">
+        GitHub ↗
+      </a>
+    </footer>
+  </body>
+</html>

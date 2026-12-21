@@ -1,0 +1,2 @@
+Study figures: https://github.com/Urban-Ecosystems-Lab/spr-804-arizona-rest-areas-commercialization-evaluation/tree/main/docs/figures
+overview.png: generated with built-in image generation. Prompt: human-centered Arizona highway rest area commercialization; service plaza, travelers, car/truck parking, behavioral simulation, revenue and long-term analysis; muted teal/navy/desert palette, white background, conceptual rather than actual site.

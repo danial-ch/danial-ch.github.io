@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <meta content="Developed a reusable agent- and activity-based framework to model rest-area demand, traveler activities, parking-responsive behavioral adjustments, and equilibrium under uncertain conditions." name="description"/>
+    <title>
+      Activity-Based Demand Modeling Under Deep Uncertainty · Danial Chekani
+    </title>
+    <link href="../../assets/css/site.css" rel="stylesheet"/>
+  </head>
+  <body>
+    <a class="skip" href="#main">
+      Skip to content
+    </a>
+    <header>
+      <a class="brand" href="../../index.html">
+        Danial Chekani
+        <span>
+          Transportation Researcher
+        </span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="../../index.html#selected">
+          Projects
+        </a>
+        <a href="../../index.html#research">
+          Research
+        </a>
+        <a href="../../index.html#publications">
+          Presentations &amp; Publications
+        </a>
+        <a href="../../index.html#about">
+          About
+        </a>
+        <a href="../../Resume.pdf">
+          Résumé ↗
+        </a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="research-case">
+        <a href="../index.html">
+          ← All Projects
+        </a>
+        <div class="case-intro">
+          <h1>
+            Activity-Based Demand Modeling Under Deep Uncertainty
+          </h1>
+          <div class="case-intro-grid">
+            <div>
+              <p>
+                Developed a reusable agent- and activity-based framework to model rest-area demand, traveler activities, parking-responsive behavioral adjustments, and equilibrium under uncertain conditions.
+              </p>
+              <p>
+                Developed as part of ADOT SPR 804. It connects individual visits to facility use and financial outcomes. Previous parking experiences affect future demand.
+              </p>
+              <ul class="study-tags">
+                <li>
+                  Agent-based Simulation
+                </li>
+                <li>
+                  Activity-based Modeling
+                </li>
+                <li>
+                  System Dynamics
+                </li>
+                <li>
+                  Behavioral Feedback
+                </li>
+                <li>
+                  Demand Modeling
+                </li>
+                <li>
+                  Deep Uncertainty
+                </li>
+              </ul>
+              <a class="button" href="https://github.com/Urban-Ecosystems-Lab/rest-area-commercialization-evaluation">
+                View GitHub ↗
+              </a>
+            </div>
+            <figure>
+              <img alt="Concept illustration of behavior and economic outcomes under uncertainty" src="../../assets/images/projects/activity-demand/overview.png"/>
+            </figure>
+          </div>
+        </div>
+        <div class="case-narrative">
+          <div class="research-team">
+            <h2>
+              Research Team
+            </h2>
+            <p>
+              <strong>
+                Danial Chekani
+              </strong>
+              , Dr. Pouria Choubchian, and Dr. Ali Shamsirpour
+            </p>
+          </div>
+          <h2>
+            Estimating rest-area demand
+          </h2>
+          <p>
+            The framework begins with passing highway traffic and estimates the share of vehicles that stop at a rest area. Demand reflects baseline stopping patterns, site and corridor conditions, and additional visits associated with commercial amenities. Passenger vehicles and trucks are represented separately, with their primary stopping purposes and arrival patterns.
+          </p>
+          <p>
+            Travelers then receive activity plans with associated durations, parking requirements, and spending. The simulation determines which activities can be completed under the available parking and service conditions, connecting stopping demand to facility use and revenue.
+          </p>
+          <figure class="research-figure">
+            <img alt="Integrated framework connecting demand, traveler activities, parking feedback, and financial outcomes" loading="lazy" src="../../assets/images/projects/spr804/integrated-model-framework.png"/>
+            <figcaption>
+              System-level overview of the integrated demand estimation and agent- and activity-based modeling framework.
+            </figcaption>
+          </figure>
+          <h2>
+            Parking-responsive demand adjustment
+          </h2>
+          <p>
+            Demand is not fixed. When travelers cannot find suitable parking, some or all of their planned activities go unmet. These experiences contribute to a dissatisfaction memory that can affect when—or whether—they stop on later trips. Travelers may shift to a less crowded arrival period or bypass the rest area when no acceptable alternative is available.
+          </p>
+          <p>
+            At the same time, parking utilization affects perceived parking availability and therefore the facility’s attractiveness. Persistent shortages can reduce future demand. Improved parking conditions and fading dissatisfaction can increase travelers’ willingness to stop again. Parking availability therefore affects both current visits and future stopping decisions.
+          </p>
+          <h2>
+            Reaching behavioral equilibrium
+          </h2>
+          <p>
+            The framework repeatedly updates demand, activities, parking conditions, and traveler responses. An improvement may initially attract more visitors, creating parking pressure that subsequently changes stopping decisions and arrival times. These interacting responses continue until the modeled behavior stabilizes or the configured iteration limit is reached.
+          </p>
+          <p>
+            Behavioral responses, activity assumptions, and arrival profiles were calibrated using observed parking utilization and entry-ramp patterns. The resulting equilibrium represents operating conditions after travelers have adapted to prior parking experiences, rather than only the immediate response to a change.
+          </p>
+          <h2>
+            A reusable tool for uncertain futures
+          </h2>
+          <p>
+            The framework can be reused to compare implementation scenarios across other Arizona rest areas and locations in other states. Local traffic, parking, services, traveler characteristics, stopping relationships, and behavioral assumptions can be updated to reflect different contexts, with calibration and validation against local evidence.
+          </p>
+          <p>
+            Repeated scenario experiments can examine different market conditions, amenities, parking investments, competition, and demand assumptions. The simulated activity, spending, and facility-use outcomes can then support long-term revenue and profit analysis when combined with development, operating-cost, and revenue-sharing assumptions.
+          </p>
+          <p>
+            The tool can be used to identify a range of possible outcomes under deep uncertainty and evaluate how parking conditions and traveler responses affect long-term financial performance.
+          </p>
+          <h2>
+            Arizona application
+          </h2>
+          <p>
+            The framework was developed for ADOT SPR 804. See
+            <a href="../arizona-rest-areas/index.html">
+              Evaluating the Commercial Potential of Arizona Rest Areas
+            </a>
+            for the broader study, its exploratory experiments, and its 25-year financial evaluation.
+          </p>
+          <h2>
+            Resources
+          </h2>
+          <p>
+            <a href="https://github.com/Urban-Ecosystems-Lab/rest-area-commercialization-evaluation">
+              Framework repository, demonstration inputs, and documentation ↗
+            </a>
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>
+        Danial Chekani
+      </span>
+      <a href="mailto:danialchekani@arizona.edu">
+        Get in touch ↗
+      </a>
+      <a href="https://github.com/danial-ch">
+        GitHub ↗
+      </a>
+    </footer>
+  </body>
+</html>

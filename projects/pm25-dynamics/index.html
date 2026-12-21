@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <meta content="Applied a lagged structural equation modeling framework to examine PM2.5 dynamics in southern Arizona. The framework connects transportation, the built environment, meteorology, land-surface conditions, and co-pollutants through direct and indirect pathways. A repeated-lag structure examines how these relationships persist across a six-day window." name="description"/>
+    <title>
+      Integrated Modeling of PM2.5 Dynamics · Danial Chekani
+    </title>
+    <link href="../../assets/css/site.css" rel="stylesheet"/>
+  </head>
+  <body>
+    <a class="skip" href="#main">
+      Skip to content
+    </a>
+    <header>
+      <a class="brand" href="../../index.html">
+        Danial Chekani
+        <span>
+          Transportation Researcher
+        </span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="../../index.html#selected">
+          Projects
+        </a>
+        <a href="../../index.html#research">
+          Research
+        </a>
+        <a href="../../index.html#publications">
+          Presentations &amp; Publications
+        </a>
+        <a href="../../index.html#about">
+          About
+        </a>
+        <a href="../../Resume.pdf">
+          Résumé ↗
+        </a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="research-case">
+        <a href="../index.html">
+          ← All Projects
+        </a>
+        <div class="case-intro">
+          <h1>
+            Integrated Modeling of PM2.5 Dynamics
+          </h1>
+          <div class="case-intro-grid">
+            <div>
+              <p>
+                Applied a lagged structural equation modeling framework to examine PM2.5 dynamics in southern Arizona. The framework connects transportation, the built environment, meteorology, land-surface conditions, and co-pollutants through direct and indirect pathways. A repeated-lag structure examines how these relationships persist across a six-day window.
+              </p>
+              <ul class="study-tags">
+                <li>
+                  Structural Equation Modeling
+                </li>
+                <li>
+                  Mediation Analysis
+                </li>
+                <li>
+                  Spatiotemporal Analysis
+                </li>
+                <li>
+                  Geospatial Data Integration
+                </li>
+                <li>
+                  Urban Air Pollution
+                </li>
+              </ul>
+              <a class="button" href="https://github.com/Urban-Ecosystems-Lab/PM2-5_Study_PLS_SEM">
+                View GitHub ↗
+              </a>
+            </div>
+            <figure>
+              <img alt="Conceptual overview of interconnected PM2.5 drivers" src="../../assets/images/projects/pm25/overview.png"/>
+            </figure>
+          </div>
+        </div>
+        <div class="case-narrative">
+          <div class="research-team">
+            <h2>
+              Research Team
+            </h2>
+            <p>
+              <strong>
+                Danial Chekani
+              </strong>
+              , Dr. Ali Mohammadi, Suliman Rashid, Dr. Ali Shamshiripour, and Dr. Elham Fini
+            </p>
+          </div>
+          <h2>
+            A connected environmental system
+          </h2>
+          <p>
+            Fine particulate matter, or PM2.5, is a public-health concern. Its concentrations reflect interconnected emissions, atmospheric processes, weather, and urban conditions rather than a single source. This work uses partial least squares structural equation modeling (PLS-SEM) to examine these relationships together.
+          </p>
+          <h2>
+            Connecting drivers through pathways
+          </h2>
+          <p>
+            The framework represents both direct relationships with PM2.5 and indirect relationships transmitted through other variables. For example, NOx can act as more than an indicator of emissions: it is also involved in oxidant chemistry and secondary particle formation. The model represents NO₂ within this connected system, helping distinguish its direct association with PM2.5 from indirect associations transmitted through other modeled pollutants. This mediation analysis separates pathways that may reinforce or offset one another within the overall relationship.
+          </p>
+          <p>
+            The analysis combines daily monitoring observations from 2022–2024 with meteorological, satellite, land-surface, and geospatial data. These inputs provide a common basis for examining environmental conditions and proximity to transportation and industrial sources.
+          </p>
+          <figure class="research-figure pm-path-figure">
+            <img alt="Structural equation path model connecting pollutant, meteorological, land-surface, and transportation variables" loading="lazy" src="../../assets/images/projects/pm25/path-model.png"/>
+            <figcaption>
+              Structural equation model representing interconnected PM2.5 drivers and mediated pathways.
+            </figcaption>
+          </figure>
+          <h2>
+            Direct, indirect, and total effects
+          </h2>
+          <p>
+            A total effect combines a predictor’s direct and indirect pathways. Those components can have different signs, so the overall result can hide competing relationships. The study identified these competing components for both ozone and nitrogen dioxide. Ozone had a negative total effect, combining a negative direct component with a positive indirect component. Nitrogen dioxide had a positive total effect, with a positive direct component partly offset by a negative indirect component.
+          </p>
+          <p>
+            These patterns are consistent with multiple atmospheric processes operating together, including particle formation, dispersion, and dilution. They provide a basis for interpreting connected mechanisms, not direct proof of particular chemical reactions or causal effects.
+          </p>
+          <figure class="research-figure pm-effects-figure">
+            <img alt="Total standardized effects and their direct and indirect components" loading="lazy" src="../../assets/images/projects/pm25/effect-decomposition.png"/>
+            <figcaption>
+              Total standardized effects on PM2.5 and their decomposition into direct and indirect components.
+            </figcaption>
+          </figure>
+          <h2>
+            Multi-day persistence
+          </h2>
+          <p>
+            The model includes the current day and five preceding days, forming a six-day analytical window. Its repeated-lag structure traces how estimated effects diminish relative to their current-day, or lag-0, values. The prior-day PM2.5 effect fell below 5% of its lag-0 value at lag 5—the sixth day in the window.
+          </p>
+          <p>
+            This can be interpreted as a property of a connected chemistry–meteorology system, where emissions, atmospheric mixing, and particle formation remain linked over multiple days. The study also identified differences in how quickly effects declined: wind speed and ozone declined more quickly than the PM2.5 baseline at the first lag, whereas pressure and relative humidity declined more slowly over the first two lags. The six-day window describes statistical persistence, not a common physical lifetime for every process.
+          </p>
+          <h2>
+            Implications
+          </h2>
+          <p>
+            The results highlight the importance of connected emission and atmospheric pathways near highways, airports, and freight corridors. Beyond exhaust emissions, reactive emissions from infrastructure materials such as asphalt can contribute to particle formation under conditions influenced by heat, sunlight, and humidity.
+          </p>
+          <p>
+            These connections support considering infrastructure materials and local environmental conditions alongside transportation emissions when evaluating pollution-mitigation strategies. The modeled pathways indicate associations consistent with these processes; they do not isolate the contribution of individual materials.
+          </p>
+          <h2>
+            Presentation
+          </h2>
+          <article class="output-entry">
+            <h3>
+              Path Models of Urban PM2.5: PLS SEM Analysis Using Multi-Source Data and Diffusion Effect
+            </h3>
+            <p class="output-authors">
+              <strong>
+                D. Chekani
+              </strong>
+              , A. Mohammadi, A. Shamshiripour, E. Fini
+            </p>
+            <ul class="output-venues">
+              <li>
+                <span>
+                  Transportation Research Board (TRB) Annual Meeting
+                </span>
+                <span class="venue-year">
+                  2026
+                </span>
+              </li>
+            </ul>
+          </article>
+          <h2>
+            Resources
+          </h2>
+          <p>
+            <a href="https://github.com/Urban-Ecosystems-Lab/PM2-5_Study_PLS_SEM">
+              Study repository and supporting workflows ↗
+            </a>
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>
+        Danial Chekani
+      </span>
+      <a href="mailto:danialchekani@arizona.edu">
+        Get in touch ↗
+      </a>
+      <a href="https://github.com/danial-ch">
+        GitHub ↗
+      </a>
+    </footer>
+  </body>
+</html>

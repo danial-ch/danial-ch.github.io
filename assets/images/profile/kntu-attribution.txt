@@ -1,0 +1,1 @@
+KNTU logo: firouzian/KNTU-LOGO, https://github.com/firouzian/KNTU-LOGO . See kntu-LICENSE.txt.

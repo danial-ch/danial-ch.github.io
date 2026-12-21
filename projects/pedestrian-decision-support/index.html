@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <meta content="Developed a reusable decision-support framework for adaptive pedestrian planning. The framework automates a hybrid analytical workflow combining explainable machine learning with econometric modeling to fit communicable and interpretable functional forms to machine-learning explanations. It can be reapplied to updated data to periodically renew evidence on pedestrian-activity response patterns." name="description"/>
+    <title>
+      Automated Decision Support for Pedestrian Planning · Danial Chekani
+    </title>
+    <link href="../../assets/css/site.css" rel="stylesheet"/>
+  </head>
+  <body>
+    <a class="skip" href="#main">
+      Skip to content
+    </a>
+    <header>
+      <a class="brand" href="../../index.html">
+        Danial Chekani
+        <span>
+          Transportation Researcher
+        </span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="../../index.html#selected">
+          Projects
+        </a>
+        <a href="../../index.html#research">
+          Research
+        </a>
+        <a href="../../index.html#publications">
+          Presentations &amp; Publications
+        </a>
+        <a href="../../index.html#about">
+          About
+        </a>
+        <a href="../../Resume.pdf">
+          Résumé ↗
+        </a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="research-case">
+        <a href="../index.html">
+          ← All Projects
+        </a>
+        <div class="case-intro">
+          <h1>
+            Automated Decision Support for Pedestrian Planning
+          </h1>
+          <div class="case-intro-grid">
+            <div>
+              <p>
+                Developed a reusable decision-support framework for adaptive pedestrian planning. The framework automates a hybrid analytical workflow combining explainable machine learning with econometric modeling to fit communicable and interpretable functional forms to machine-learning explanations. It can be reapplied to updated data to periodically renew evidence on pedestrian-activity response patterns.
+              </p>
+              <ul class="study-tags">
+                <li>
+                  Explainable Machine Learning
+                </li>
+                <li>
+                  Econometrics
+                </li>
+                <li>
+                  Pedestrian Activity
+                </li>
+                <li>
+                  Decision Support Systems
+                </li>
+                <li>
+                  Geospatial Data Integration
+                </li>
+                <li>
+                  Urban Mobility
+                </li>
+              </ul>
+              <a class="button" href="https://github.com/Urban-Ecosystems-Lab/Automated_Decision_Support_Framework_for_Pedestrian_Planning">
+                View GitHub ↗
+              </a>
+            </div>
+            <figure>
+              <img alt="Concept illustration of pedestrian planning, interpretable analysis, and periodic evidence renewal" src="../../assets/images/projects/pedestrian/overview.png"/>
+            </figure>
+          </div>
+        </div>
+        <div class="case-narrative">
+          <div class="research-team">
+            <h2>
+              Research Team
+            </h2>
+            <p>
+              <strong>
+                Danial Chekani
+              </strong>
+              , Dr. Jun Zhao, Dr. Ali Shamshiripour, Dr. Yao-Jan Wu, and Dr. Hyunsoo Noh
+            </p>
+          </div>
+          <h2>
+            Why periodically renew pedestrian evidence?
+          </h2>
+          <p>
+            Pedestrian policies increasingly emphasize ongoing monitoring, evaluation, and adjustment. Municipalities therefore need a practical way to periodically renew evidence on pedestrian activity as streets, travel patterns, and local conditions change.
+          </p>
+          <p>
+            This framework addresses that need through a reusable analytical workflow. Updated observations can be used to regenerate interpretable evidence on pedestrian-activity response patterns and support reassessment of planning priorities.
+          </p>
+          <h2>
+            How the framework works
+          </h2>
+          <ol class="case-steps">
+            <li>
+              <strong>
+                Prepare observed data.
+              </strong>
+              Combine pedestrian observations with relevant traffic-operation and urban-context measures. Validate the prepared dataset and retain intersection identifiers and locations for context-specific analysis.
+            </li>
+            <li>
+              <strong>
+                Fit and explain a machine-learning model.
+              </strong>
+              Fit a predictive model to the observed data and evaluate its performance. The implementation uses XGBoost, selects hyperparameters, and generates SHAP explanations to describe how predictors contribute to modeled pedestrian activity.
+            </li>
+            <li>
+              <strong>
+                Identify geographic contexts.
+              </strong>
+              Rank predictors by mean absolute SHAP importance and select influential features for clustering. Group intersections using their locations and selected contextual predictors to examine relationships across different local conditions.
+            </li>
+            <li>
+              <strong>
+                Fit interpretable response patterns.
+              </strong>
+              Fit candidate functional forms informed by behavioral theory to citywide and cluster-level SHAP dependence values. Compare forms such as linear, logarithmic, piecewise, and sigmoid relationships. Bootstrap assessment and statistical diagnostics help retain parsimonious representations of the patterns.
+            </li>
+            <li>
+              <strong>
+                Generate evidence for planning.
+              </strong>
+              Report equations, response directions, potential thresholds, fit measures, and supporting figures. These outputs help analysts identify conditions that merit further evaluation. The workflow can be rerun as updated data become available.
+            </li>
+          </ol>
+          <figure class="research-figure pedestrian-figure">
+            <img alt="Workflow from observations and machine learning through SHAP, clustering, and interpretable patterns" loading="lazy" src="../../assets/images/projects/pedestrian/framework-overview.png"/>
+            <figcaption>
+              Automated identification of citywide and context-specific pedestrian-activity response patterns.
+            </figcaption>
+          </figure>
+          <h2>
+            Tucson case study
+          </h2>
+          <p>
+            The framework was applied to 1,708 intersection-hour observations from 237 signalized intersections in Tucson, Arizona. The data combined pedestrian counts with traffic operations and broader urban conditions, including mobility, land use, accessibility, demographics, tree canopy, and weather. The case-study analysis used XGBoost and four context groups to examine citywide and geographically varying response patterns.
+          </p>
+          <p>
+            The two examples below show how the framework can assess relationships across the city and local contexts, identify dominant response patterns, and express them in interpretable, communicable forms.
+          </p>
+          <h3>
+            Pedestrian wait time
+          </h3>
+          <p>
+            Average pedestrian wait time showed a negative relationship with pedestrian activity. The citywide pattern was relatively constant up to about 30 seconds, declined sharply between roughly 30 and 33 seconds, and showed further changes in slope before plateauing beyond about 81 seconds. Cluster-level patterns generally supported the negative association, but their functional forms varied, indicating that the relationship depends on context.
+          </p>
+          <figure class="research-figure pedestrian-figure">
+            <img alt="Citywide and cluster-level SHAP patterns for average pedestrian wait time" loading="lazy" src="../../assets/images/projects/pedestrian/wait-time.png"/>
+            <figcaption>
+              Pedestrian wait time: citywide response pattern, uncertainty summaries, and cluster-specific forms.
+            </figcaption>
+          </figure>
+          <h3>
+            Vehicle speed
+          </h3>
+          <p>
+            The citywide sigmoid pattern remained relatively stable up to approximately 51 km/h, declined sharply between about 51 and 53 km/h, and then leveled off. Across clusters, the fitted relationships were declining, with drops generally occurring near 51 km/h. The increase at higher speeds in the citywide quartic form did not represent a consistent positive association across clusters, illustrating how aggregate patterns can obscure context-specific relationships.
+          </p>
+          <figure class="research-figure pedestrian-figure">
+            <img alt="Citywide and cluster-level SHAP patterns for average vehicle speed" loading="lazy" src="../../assets/images/projects/pedestrian/vehicle-speed.png"/>
+            <figcaption>
+              Vehicle speed: comparing aggregate patterns with the relationships retained for different intersection contexts.
+            </figcaption>
+          </figure>
+          <h2>
+            From patterns to planning questions
+          </h2>
+          <p>
+            The results can help municipalities identify operational and design conditions to investigate further, compare modeled scenarios, and reassess priorities as new observations become available.
+          </p>
+          <p>
+            In the Tucson case study, model-based scenario analyses examined how limiting pedestrian wait time to 41 seconds and vehicle speed to 51 km/h could affect pedestrian activity. Modeled gains varied across scenarios and feasibility constraints; speed reductions and combined interventions showed greater potential than wait-time reductions alone. This initial application demonstrates how the framework can inform more focused studies of these changes. Implementation decisions still require assessments of safety, vehicle operations, costs, and trade-offs among road users.
+          </p>
+          <h2>
+            Publication
+          </h2>
+          <article class="output-entry">
+            <h3>
+              Renewing Evidence on Pedestrian-Activity Response Patterns: A Reusable, Automated Decision-Support Framework for Adaptive Pedestrian Planning
+            </h3>
+            <p class="output-authors">
+              <strong>
+                D. Chekani
+              </strong>
+              , J. Zhao, A. Shamshiripour, Y. J. Wu, H. Noh
+            </p>
+            <p class="publication-status">
+              Under review ·
+              <em>
+                Transportation Research Today
+              </em>
+            </p>
+          </article>
+          <h2>
+            Presentations
+          </h2>
+          <article class="output-entry">
+            <h3>
+              Traffic Operations and Pedestrian Activity at Signalized Intersections: Uncovering Nonlinear Cross-Domain Interactions
+            </h3>
+            <p class="output-authors">
+              <strong>
+                D. Chekani
+              </strong>
+              , J. Zhao, A. Shamshiripour, Y. J. Wu, H. Noh
+            </p>
+            <ul class="output-venues">
+              <li>
+                <span>
+                  Transportation Research Board Annual Meeting
+                </span>
+                <span>
+                  2027
+                </span>
+              </li>
+              <li>
+                <span>
+                  Intelligent Transportation Society Arizona Annual Conference
+                </span>
+                <span>
+                  2026
+                </span>
+              </li>
+              <li>
+                <span>
+                  Bridging Transportation Researchers #8
+                </span>
+                <span>
+                  2026
+                </span>
+              </li>
+            </ul>
+          </article>
+          <article class="output-entry">
+            <h3>
+              Explainable Pedestrian Volume Estimation from Multi-Source Data Using XGBoost with SHAP and ALE
+            </h3>
+            <p class="output-authors">
+              <strong>
+                D. Chekani
+              </strong>
+              , J. Zhao, A. Shamshiripour, Y. J. Wu, H. Noh
+            </p>
+            <ul class="output-venues">
+              <li>
+                <span>
+                  ASCE International Conference on Transportation &amp; Development
+                </span>
+                <span>
+                  2026
+                </span>
+              </li>
+            </ul>
+          </article>
+          <h2>
+            Acknowledgements
+          </h2>
+          <p>
+            Thanks to the Pima Association of Governments, City of Tucson, Arizona Department of Transportation, Center for Applied Transportation Sciences, and Dr. Xiaofeng Li for data access, support, and comments. The opinions and findings are those of the authors and do not necessarily reflect PAG’s views.
+          </p>
+          <h2>
+            Resources
+          </h2>
+          <p>
+            <a href="https://github.com/Urban-Ecosystems-Lab/Automated_Decision_Support_Framework_for_Pedestrian_Planning">
+              Repository, framework documentation, and Tucson case study ↗
+            </a>
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>
+        Danial Chekani
+      </span>
+      <a href="mailto:danialchekani@arizona.edu">
+        Get in touch ↗
+      </a>
+      <a href="https://github.com/danial-ch">
+        GitHub ↗
+      </a>
+    </footer>
+  </body>
+</html>

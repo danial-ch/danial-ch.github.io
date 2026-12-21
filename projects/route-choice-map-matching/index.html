@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <meta content="Processed GPS trajectories and reconstructed observed routes using Hidden Markov Model map matching. Developed and evaluated route choice-set generation methods to capture plausible alternatives, including corridor choices and access–egress variations. Generated route-level network attributes and integrated them with existing traveler and survey data." name="description"/>
+    <title>
+      GPS-Based Route Reconstruction and Route Choice Generation · Danial Chekani
+    </title>
+    <link href="../../assets/css/site.css" rel="stylesheet"/>
+  </head>
+  <body>
+    <a class="skip" href="#main">
+      Skip to content
+    </a>
+    <header>
+      <a class="brand" href="../../index.html">
+        Danial Chekani
+        <span>
+          Transportation Researcher
+        </span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="../../index.html#selected">
+          Projects
+        </a>
+        <a href="../../index.html#research">
+          Research
+        </a>
+        <a href="../../index.html#publications">
+          Presentations &amp; Publications
+        </a>
+        <a href="../../index.html#about">
+          About
+        </a>
+        <a href="../../Resume.pdf">
+          Résumé ↗
+        </a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="research-case">
+        <a href="../index.html">
+          ← All Projects
+        </a>
+        <div class="case-intro">
+          <h1>
+            GPS-Based Route Reconstruction and Route Choice Set Generation
+          </h1>
+          <div class="case-intro-grid">
+            <div>
+              <p>
+                Processed GPS trajectories and reconstructed observed routes using Hidden Markov Model map matching. Developed and evaluated route choice-set generation methods to capture plausible alternatives, including corridor choices and access–egress variations. Generated route-level network attributes and integrated them with existing traveler and survey data.
+              </p>
+              <ul class="study-tags">
+                <li>
+                  Route Choice Modeling
+                </li>
+                <li>
+                  Map Matching
+                </li>
+                <li>
+                  Heuristic Algorithms
+                </li>
+                <li>
+                  Network Analysis
+                </li>
+                <li>
+                  Geospatial Data Integration
+                </li>
+                <li>
+                  Data Fusion
+                </li>
+                <li>
+                  Travel Behavior
+                </li>
+              </ul>
+            </div>
+            <figure>
+              <img alt="Chicago-inspired map showing GPS observations, a reconstructed route, and alternative routes" src="../../assets/images/projects/route-choice/overview.png"/>
+            </figure>
+          </div>
+        </div>
+        <div class="case-narrative">
+          <div class="research-team">
+            <h2>
+              Research Team
+            </h2>
+            <p>
+              <strong>
+                Danial Chekani
+              </strong>
+              , Masoud Arfaei YazdiPour, Dr. Ali Shamshiripour, and Dr. Abolfazl (Kouros) Mohammadian
+            </p>
+          </div>
+          <h2>
+            From observed movement to behavioral choices
+          </h2>
+          <p>
+            Behavioral route-choice analysis requires an observed route and plausible alternatives. Sparse, noisy, or incorrectly ordered GPS observations can make the observed route difficult to recover.
+          </p>
+          <p>
+            I processed the GPS data and applied Hidden Markov Model map matching, searched for suitable parameter settings, and filtered unreliable observations. I then developed alternative-route generation methods for Chicago’s dense road network and integrated observed and alternative routes with network attributes and existing demographic, trip, and survey information.
+          </p>
+          <h2>
+            Route reconstruction
+          </h2>
+          <p>
+            The GPS observations were sparse, noisy, and sometimes incorrectly ordered in the dataset. Point ordering was corrected within minute-level groups, short unrealistic detours were repaired, and HMM-based map matching reconstructed the roadway paths. Automated checks screened for loops, backtracking, and repeated links. Manual review identified remaining unreliable matches, which were filtered from the dataset.
+          </p>
+          <figure class="research-figure route-match-figure">
+            <img alt="GPS points in blue and their map-matched route in brown" loading="lazy" src="../../assets/images/projects/route-choice/map-matching-example.png"/>
+            <figcaption>
+              An example trip matched to its GPS observations. GPS points are shown in blue, and the map-matched route is shown in brown.
+            </figcaption>
+          </figure>
+          <h2>
+            Generating plausible alternative routes
+          </h2>
+          <p>
+            The observed route alone does not describe the choices available to a traveler. Choice-set generation creates alternatives between the same origin and destination for subsequent behavioral analysis. Three established methods provided the baseline:
+          </p>
+          <ul class="case-steps">
+            <li>
+              <strong>
+                K-shortest paths:
+              </strong>
+              generates the lowest-cost routes between the origin and destination.
+            </li>
+            <li>
+              <strong>
+                Link penalty:
+              </strong>
+              increases selected link costs and repeats the shortest-path search to generate nearby deviations.
+            </li>
+            <li>
+              <strong>
+                Link elimination:
+              </strong>
+              removes selected links before searching again, forcing stronger deviations from previous routes.
+            </li>
+          </ul>
+          <p>
+            These methods did not adequately represent some observed routes. Chicago’s grid offers many parallel corridors, and travelers can differ in how they enter and leave a main route. Three additional methods were developed for this study to capture these corridor and access–egress patterns:
+          </p>
+          <ul class="case-steps">
+            <li>
+              <strong>
+                First/last elimination:
+              </strong>
+              varies the beginning or end of a route to capture local access and egress choices.
+            </li>
+            <li>
+              <strong>
+                Corridor selection:
+              </strong>
+              introduces intermediate anchors on plausible horizontal or vertical corridors and connects them using shortest paths.
+            </li>
+            <li>
+              <strong>
+                Named corridor selection:
+              </strong>
+              directs alternatives through predefined major corridors, including Lake Shore Drive, Michigan Avenue, Roosevelt Road, Halsted Street, and Wacker Drive.
+            </li>
+          </ul>
+          <h2>
+            Evaluating choice-set coverage
+          </h2>
+          <p>
+            Trips were grouped into 0–10, 10–20, and over-20-mile categories. Generated alternatives were compared with each observed route using overlap in unique roadway links, weighted by distance or travel time. A trip was considered covered when at least one alternative reached 70% overlap with the observed route. Coverage is the share of observed trips meeting this criterion.
+          </p>
+          <p>
+            The parameter search compared combinations of methods and the number of alternatives generated. For 10–20-mile trips, k-shortest paths, link penalty, link elimination, and corridor selection at parameter 12 achieved 70.4% coverage. This provided a compact method configuration that met the target for that distance group.
+          </p>
+          <figure class="research-figure">
+            <img alt="Average maximum route similarity and coverage across method bundles and parameter values" loading="lazy" src="../../assets/images/projects/route-choice/coverage-10-20-miles.png"/>
+            <figcaption>
+              Choice-set generation for 10–20-mile trips: average maximum similarity and the share of trips with an alternative reaching at least 70% overlap.
+            </figcaption>
+          </figure>
+          <h2>
+            Preparing the route-choice dataset
+          </h2>
+          <p>
+            After map matching and alternative generation, route-level network attributes were combined with existing demographic, household, activity, trip, land-use, safety, and weather information. The resulting dataset connects observed choices and plausible alternatives with the traveler and contextual information needed for behavioral analysis.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>
+        Danial Chekani
+      </span>
+      <a href="mailto:danialchekani@arizona.edu">
+        Get in touch ↗
+      </a>
+      <a href="https://github.com/danial-ch">
+        GitHub ↗
+      </a>
+    </footer>
+  </body>
+</html>

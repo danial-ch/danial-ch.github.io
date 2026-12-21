@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <meta content="Developed a polygon-based approach to identify unnamed geographic regions from spatial descriptions and reference geometries. The model combines polygon encodings and language representations through a multimodal Transformer, then generates a target polygon with an optional interior hole. Designed, trained, and evaluated the approach as part of a Data Science master’s capstone." name="description"/>
+    <title>
+      Building Geographical Language Models · Danial Chekani
+    </title>
+    <link href="../../assets/css/site.css" rel="stylesheet"/>
+  </head>
+  <body>
+    <a class="skip" href="#main">
+      Skip to content
+    </a>
+    <header>
+      <a class="brand" href="../../index.html">
+        Danial Chekani
+        <span>
+          Transportation Researcher
+        </span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="../../index.html#selected">
+          Projects
+        </a>
+        <a href="../../index.html#research">
+          Research
+        </a>
+        <a href="../../index.html#publications">
+          Presentations &amp; Publications
+        </a>
+        <a href="../../index.html#about">
+          About
+        </a>
+        <a href="../../Resume.pdf">
+          Résumé ↗
+        </a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="research-case">
+        <a href="../index.html">
+          ← All Projects
+        </a>
+        <div class="case-intro">
+          <h1>
+            Building Geographical Language Models
+          </h1>
+          <div class="case-intro-grid">
+            <div>
+              <p>
+                Developed a polygon-based approach to identify unnamed geographic regions from spatial descriptions and reference geometries. The model combines polygon encodings and language representations through a multimodal Transformer, then generates a target polygon with an optional interior hole. Designed, trained, and evaluated the approach as part of a Data Science master’s capstone.
+              </p>
+              <ul class="study-tags">
+                <li>
+                  Geospatial Machine Learning
+                </li>
+                <li>
+                  Natural Language Processing
+                </li>
+                <li>
+                  Multimodal Learning
+                </li>
+                <li>
+                  Spatial Reasoning
+                </li>
+                <li>
+                  Deep Learning
+                </li>
+                <li>
+                  Polygon Modeling
+                </li>
+              </ul>
+              <a class="button" href="https://github.com/danial-ch/geographic-language-models">
+                View GitHub ↗
+              </a>
+            </div>
+            <figure>
+              <img alt="Target region six miles east of Reference 1 and four miles north of Reference 2" src="../../assets/images/projects/geographical-language-models/overview.png"/>
+            </figure>
+          </div>
+        </div>
+        <div class="case-narrative">
+          <div class="research-team">
+            <h2>
+              Research Team
+            </h2>
+            <p>
+              <strong>
+                Danial Chekani
+              </strong>
+              , Anitha Karni, and Dr. Egoitz Laparra
+            </p>
+          </div>
+          <h2>
+            Locating regions from spatial language
+          </h2>
+          <p>
+            A geographic description can identify an unnamed region through its relationships to known places—for example, an area between two reference regions. The challenge is to combine the description with reference geometries and predict the target boundary.
+          </p>
+          <p>
+            I developed the polygon-based approach and led its model design, training, and evaluation. The approach represents geometry directly rather than relying on a rendered map image.
+          </p>
+          <h2>
+            A polygon-based multimodal model
+          </h2>
+          <p>
+            The geometry encoder combines Poly2Vec-based polygon representations with sampled boundary coordinates, geometry-type information, and physical scale. A BERT language encoder represents the spatial description. A multimodal Transformer fusion encoder brings the geometry and language representations together.
+          </p>
+          <p>
+            A polygon decoder then predicts the target’s location, size, and boundary, including an optional interior hole. The model therefore generates a geographic region rather than only a place name or a label.
+          </p>
+          <figure class="research-figure geolm-architecture">
+            <img alt="Text and reference-geometry encoders feed a multimodal fusion encoder and polygon decoder" loading="lazy" src="../../assets/images/projects/geographical-language-models/model-architecture.png"/>
+            <figcaption>
+              Polygon-based architecture combining geometry and language to generate a target region.
+            </figcaption>
+          </figure>
+          <h2>
+            Performance across spatial relationships
+          </h2>
+          <p>
+            The model was evaluated on synthetic examples containing individual spatial relationships and combinations of two relationships. These include adjacency, between, distance, proximity, and sublocation relationships. Performance varied substantially across relationship types, and combining constraints was more difficult than identifying many individual relationships.
+          </p>
+          <p>
+            <strong>
+              Intersection over Union (IoU)
+            </strong>
+            measures the area shared by the predicted and target regions divided by the area covered by either region. A value of 1 indicates perfect overlap; 0 indicates no overlap.
+          </p>
+          <figure class="research-figure geolm-performance">
+            <img alt="Mean Intersection over Union across individual and paired spatial operators" loading="lazy" src="../../assets/images/projects/geographical-language-models/operator-performance.png"/>
+            <figcaption>
+              Mean IoU across individual spatial relationships and two-relationship combinations.
+            </figcaption>
+          </figure>
+          <h2>
+            Prediction examples
+          </h2>
+          <p>
+            The examples illustrate the increasing difficulty of combining references and spatial constraints. The one-reference, one-operator Near example achieves high overlap with the target. The two-reference, one-operator Between example has more modest overlap. Performance falls substantially in the two-reference, two-operator Borders + Adjacent example.
+          </p>
+          <figure class="research-figure geolm-examples">
+            <img alt="Near, Between, and Borders plus Adjacent examples with references, target regions, and predictions" loading="lazy" src="../../assets/images/projects/geographical-language-models/prediction-examples.png"/>
+            <figcaption>
+              Selected predictions: Near (IoU 0.900), Between (0.394), and Borders + Adjacent (0.077).
+            </figcaption>
+          </figure>
+          <h2>
+            Presentation
+          </h2>
+          <article class="output-entry">
+            <h3>
+              Building Geographical Language Models
+            </h3>
+            <p class="output-authors">
+              <strong>
+                D. Chekani
+              </strong>
+              , A. Karni, E. Laparra
+            </p>
+            <ul class="output-venues">
+              <li>
+                <span>
+                  iShowcase, University of Arizona
+                </span>
+                <span class="venue-year">
+                  2026
+                </span>
+              </li>
+            </ul>
+          </article>
+          <h2>
+            Resources
+          </h2>
+          <p>
+            <a href="https://github.com/danial-ch/geographic-language-models">
+              Project repository and model documentation ↗
+            </a>
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>
+        Danial Chekani
+      </span>
+      <a href="mailto:danialchekani@arizona.edu">
+        Get in touch ↗
+      </a>
+      <a href="https://github.com/danial-ch">
+        GitHub ↗
+      </a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <meta content="Developed a two-layer framework for market-based UAM infrastructure and service design. The framework combines infrastructure search with auction-based flight scheduling, passenger assignment, and pricing. It evaluates vertiport and depot configurations and adjusts facility fees to examine ridership and cost recovery under different operating conditions." name="description"/>
+    <title>
+      Market-Based Infrastructure and Service Design for UAM · Danial Chekani
+    </title>
+    <link href="../../assets/css/site.css" rel="stylesheet"/>
+  </head>
+  <body>
+    <a class="skip" href="#main">
+      Skip to content
+    </a>
+    <header>
+      <a class="brand" href="../../index.html">
+        Danial Chekani
+        <span>
+          Transportation Researcher
+        </span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="../../index.html#selected">
+          Projects
+        </a>
+        <a href="../../index.html#research">
+          Research
+        </a>
+        <a href="../../index.html#publications">
+          Presentations &amp; Publications
+        </a>
+        <a href="../../index.html#about">
+          About
+        </a>
+        <a href="../../Resume.pdf">
+          Résumé ↗
+        </a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="research-case">
+        <a href="../index.html">
+          ← All Projects
+        </a>
+        <div class="case-intro">
+          <h1>
+            Market-Based Infrastructure and Service Design for UAM
+          </h1>
+          <div class="case-intro-grid">
+            <div>
+              <p>
+                Developed a two-layer framework for market-based UAM infrastructure and service design. The framework combines infrastructure search with auction-based flight scheduling, passenger assignment, and pricing. It evaluates vertiport and depot configurations and adjusts facility fees to examine ridership and cost recovery under different operating conditions.
+              </p>
+              <ul class="study-tags">
+                <li>
+                  Urban Air Mobility
+                </li>
+                <li>
+                  Transportation Economics
+                </li>
+                <li>
+                  Simulation
+                </li>
+                <li>
+                  Auction
+                </li>
+                <li>
+                  Optimization
+                </li>
+                <li>
+                  Travel Behavior
+                </li>
+                <li>
+                  Heuristic Search
+                </li>
+              </ul>
+              <a class="button" href="https://github.com/Urban-Ecosystems-Lab/Market_Based_Infrastructure_and_Service_Design_for_UAM">
+                View GitHub ↗
+              </a>
+            </div>
+            <figure>
+              <img alt="Regional UAM infrastructure search and auction-based service pricing shown as two connected loops" src="../../assets/images/projects/uam/overview.png"/>
+            </figure>
+          </div>
+        </div>
+        <div class="case-narrative">
+          <div class="research-team">
+            <h2>
+              Research Team
+            </h2>
+            <p>
+              <strong>
+                Danial Chekani
+              </strong>
+              , Yeji Jeon, Dr. Pooria Choobchian, and Dr. Ali Shamshiripour
+            </p>
+          </div>
+          <h2>
+            Connecting infrastructure and service design
+          </h2>
+          <p>
+            The framework aims to design shared UAM services around traveler valuations and the costs of providing service. Infrastructure decisions determine which vertiports and depots operate and the feasible travel options between them. Service decisions determine which flights operate, their schedules, passenger assignments, and fares. Flight costs and facility fees connect the two layers. The framework evaluates flight-level cost coverage and daily cost recovery at each active vertiport and depot.
+          </p>
+          <h2>
+            How the framework works
+          </h2>
+          <h3>
+            Infrastructure and demand
+          </h3>
+          <p>
+            The outer layer uses a heuristic beam search to identify promising infrastructure configurations. It starts with a small network and proposes changes to routes, vertiports, and depots. Each candidate configuration changes the feasible door-to-door itineraries available to travelers and their associated travel times and access costs. A preliminary grouping of travelers with compatible time windows estimates ridership and cost recovery, and the strongest candidates advance to the auction.
+          </p>
+          <p>
+            The search retains the network serving the most riders among evaluated networks that cover costs at every active site. If all evaluated networks have deficits, it favors the smallest total daily shortfall. The retained network becomes the starting point for the next search round.
+          </p>
+          <h3>
+            Auction and facility pricing
+          </h3>
+          <p>
+            For each shortlisted network, the inner layer builds feasible shared flights from travelers with compatible itineraries and departure and arrival windows. An ascending-price auction selects flights, assigns passengers, determines schedules, and sets the fare paid by each served passenger. A flight is selected when passenger payments cover its modeled cost, including facility fees, and each fare remains within the passenger’s bid.
+          </p>
+          <p>
+            The selected flights determine projected use of each vertiport and depot. When a site falls short of its daily cost, the facility-pricing loop adjusts its fee and reruns the auction. The resulting ridership, fees, and site balances feed back into the infrastructure search. Cost recovery is evaluated under the modeled demand and cost assumptions; an evaluated network may still have a shortfall.
+          </p>
+          <p>
+            After the configured search iterations, the auction is run once more for the retained network and final facility fees. This final run identifies the passengers receiving service, their assigned flights, departure and arrival times, and fares. The image below summarizes how traveler requests become service assignments or remain unserved.
+          </p>
+          <figure class="research-figure uam-figure uam-auction-figure">
+            <img alt="Traveler requests enter the auction and receive either an assigned itinerary and fare or no service" loading="lazy" src="../../assets/images/projects/uam/auction-service.png"/>
+            <figcaption>
+              Auction-based service allocation and pricing using traveler itineraries, time windows, and bids.
+            </figcaption>
+          </figure>
+          <h2>
+            Numerical example: Northeast and Mid-Atlantic
+          </h2>
+          <p>
+            The numerical example is based on drive-alone and two-person carpool commuters in the Northeast and Mid-Atlantic United States, including major cities such as Boston, New York City, Philadelphia, and Washington, D.C. The example combines commuting inputs, road access, and candidate vertiport and depot locations. ACS Public Use Microdata Sample (PUMS) records support geographically matched household-income distributions.
+          </p>
+          <figure class="research-figure uam-figure">
+            <img alt="Candidate origin and destination vertiports, depots, and the driving road network across the Northeast and Mid-Atlantic" loading="lazy" src="../../assets/images/projects/uam/study-network.png"/>
+            <figcaption>
+              Study-area network showing candidate facilities and road connections for the drive-alone and two-person carpool subset.
+            </figcaption>
+          </figure>
+          <h3>
+            Representing willingness to pay
+          </h3>
+          <p>
+            For the numerical example, modeled traveler valuations provide the bids supplied to the auction.
+          </p>
+          <p>
+            Traveler valuations combine the current monetary cost of commuting by car with the monetized door-to-door time savings offered by the UAM itinerary. Current commute costs include fuel, maintenance, parking, and applicable toll assumptions, with cost sharing for two-person carpools.
+          </p>
+          <p>
+            Door-to-door UAM travel time includes access to the origin vertiport, the flight and terminal time, and travel from the destination vertiport to the final destination. The time difference relative to the current driving commute is valued using an income-dependent value of time derived from the assigned household income. Income therefore affects the monetary value of time savings, not the physical travel-time difference.
+          </p>
+          <p>
+            Ground-access and destination-transfer expenses are also represented as passenger costs. These assumptions connect infrastructure choices to the attractiveness of service and the bids available to support flight and facility costs.
+          </p>
+          <h2>
+            Presentation
+          </h2>
+          <article class="output-entry">
+            <h3>
+              Market-Based Allocation and Pricing for Regional Urban Air Mobility Services
+            </h3>
+            <p class="output-authors">
+              <strong>
+                D. Chekani
+              </strong>
+              , Y. Jeon, P. Choobchian, A. Shamshiripour
+            </p>
+            <ul class="output-venues">
+              <li>
+                <span>
+                  Transportation Research Board (TRB) Annual Meeting
+                </span>
+                <span class="venue-year">
+                  2027
+                </span>
+              </li>
+            </ul>
+          </article>
+          <h2>
+            Resources
+          </h2>
+          <p>
+            <a href="https://github.com/Urban-Ecosystems-Lab/Market_Based_Infrastructure_and_Service_Design_for_UAM">
+              Framework repository, study inputs documentation, and numerical example ↗
+            </a>
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>
+        Danial Chekani
+      </span>
+      <a href="mailto:danialchekani@arizona.edu">
+        Get in touch ↗
+      </a>
+      <a href="https://github.com/danial-ch">
+        GitHub ↗
+      </a>
+    </footer>
+  </body>
+</html>

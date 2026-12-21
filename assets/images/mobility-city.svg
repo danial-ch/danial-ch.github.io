@@ -1,0 +1,2678 @@
+<?xml version="1.0" ?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 330">
+  <style>@media (prefers-reduced-motion: reduce) { .traveler { display: none; } }</style>
+  <defs>
+    <path id="car-0" d="M110,-34L325,56L239,92L669,272"/>
+    <path id="car-1" d="M626,2L368,110L282,74L-148,254"/>
+    <path id="car-2" d="M24,2L411,164L325,200L583,308"/>
+    <path id="car-3" d="M540,-34L196,110L110,74L-234,218"/>
+    <path id="car-4" d="M-62,38L239,164L153,200L497,344"/>
+    <path id="car-5" d="M712,38L497,128L411,92L-62,290"/>
+    <path id="car-6" d="M67,-16L282,74L196,110L626,290"/>
+    <path id="car-7" d="M626,2L325,128L239,92L-148,254"/>
+    <path id="car-8" d="M-19,20L368,182L282,218L540,326"/>
+    <path id="air-a" d="M153 156 Q325 85 497 161"/>
+    <path id="air-b" d="M497 161 Q411 90 325 238"/>
+    <clipPath id="city-cutout">
+      <path d="M28 171C30 155 54 149 73 139L93 124L122 121C144 123 157 116 178 113L204 103L231 102C252 93 266 91 287 89L307 83L335 88C359 86 371 94 393 98L420 99L438 105C458 89 475 98 492 110L519 111L531 129C553 137 577 140 592 156L613 164L608 182C627 198 598 214 576 221L564 239L535 242C513 259 494 260 474 270L445 269L427 287C402 288 387 302 362 297L339 306L313 296C288 298 271 282 249 281L225 282L211 268C187 263 165 258 146 246L121 244L109 229C87 222 71 213 56 202L35 198L40 183Z"/>
+    </clipPath>
+    <filter id="cutout-shadow" x="-20%" y="-30%" width="140%" height="170%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#38584b" flood-opacity=".14"/>
+    </filter>
+    <mask id="ground-visibility" maskUnits="userSpaceOnUse" x="0" y="0" width="650" height="330">
+      <rect width="650" height="330" fill="white"/>
+      <polygon points="393.8,70 368,80.8 368,102.8 393.8,92" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="342.2,70 368,80.8 368,102.8 342.2,92" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="368,59.2 393.8,70 368,80.8 342.2,70" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="307.8,75 282,85.8 282,102.8 307.8,92" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="256.2,75 282,85.8 282,102.8 256.2,92" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="282,64.2 307.8,75 282,85.8 256.2,75" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="350.8,83 325,93.8 325,120.8 350.8,110" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="299.2,83 325,93.8 325,120.8 299.2,110" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="325,72.2 350.8,83 325,93.8 299.2,83" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="436.8,78 411,88.8 411,120.8 436.8,110" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="385.2,78 411,88.8 411,120.8 385.2,110" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="411,67.2 436.8,78 411,88.8 385.2,78" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="264.8,88 239,98.8 239,120.8 264.8,110" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="213.2,88 239,98.8 239,120.8 213.2,110" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="239,77.2 264.8,88 239,98.8 213.2,88" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="479.8,111 454,121.8 454,138.8 479.8,128" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="428.2,111 454,121.8 454,138.8 428.2,128" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="454,100.2 479.8,111 454,121.8 428.2,111" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="393.8,88 368,98.8 368,138.8 393.8,128" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="342.2,88 368,98.8 368,138.8 342.2,128" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="368,77.2 393.8,88 368,98.8 342.2,88" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="221.8,101 196,111.8 196,138.8 221.8,128" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="170.2,101 196,111.8 196,138.8 170.2,128" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="196,90.2 221.8,101 196,111.8 170.2,101" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="507.75,112.7 481.95,123.5 481.95,150.5 507.75,139.7" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="471.2,119 481.95,123.5 481.95,150.5 471.2,146" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="497,108.2 507.75,112.7 481.95,123.5 471.2,119" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="421.75,117.7 395.95,128.5 395.95,150.5 421.75,139.7" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="385.2,124 395.95,128.5 395.95,150.5 385.2,146" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="411,113.2 421.75,117.7 395.95,128.5 385.2,124" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="335.75,122.7 309.95,133.5 309.95,150.5 335.75,139.7" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="299.2,129 309.95,133.5 309.95,150.5 299.2,146" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="325,118.2 335.75,122.7 309.95,133.5 299.2,129" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="249.75,127.7 223.95,138.5 223.95,150.5 249.75,139.7" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="213.2,134 223.95,138.5 223.95,150.5 213.2,146" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="239,123.2 249.75,127.7 223.95,138.5 213.2,134" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="163.75,107.7 137.95,118.5 137.95,150.5 163.75,139.7" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="127.2,114 137.95,118.5 137.95,150.5 127.2,146" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="153,103.2 163.75,107.7 137.95,118.5 127.2,114" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="522.8,119 497,129.8 497,156.8 522.8,146" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="486.25,125.3 497,129.8 497,156.8 486.25,152.3" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="512.05,114.5 522.8,119 497,129.8 486.25,125.3" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="436.8,124 411,134.8 411,156.8 436.8,146" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="400.25,130.3 411,134.8 411,156.8 400.25,152.3" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="426.05,119.5 436.8,124 411,134.8 400.25,130.3" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="350.8,101 325,111.8 325,156.8 350.8,146" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="314.25,107.3 325,111.8 325,156.8 314.25,152.3" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="340.05,96.5 350.8,101 325,111.8 314.25,107.3" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="264.8,134 239,144.8 239,156.8 264.8,146" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="228.25,140.3 239,144.8 239,156.8 228.25,152.3" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="254.05,129.5 264.8,134 239,144.8 228.25,140.3" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="178.8,114 153,124.8 153,156.8 178.8,146" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="142.25,120.3 153,124.8 153,156.8 142.25,152.3" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="168.05,109.5 178.8,114 153,124.8 142.25,120.3" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="565.8,152 540,162.8 540,174.8 565.8,164" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="514.2,152 540,162.8 540,174.8 514.2,164" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="540,141.2 565.8,152 540,162.8 514.2,152" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="479.8,132 454,142.8 454,174.8 479.8,164" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="428.2,132 454,142.8 454,174.8 428.2,164" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="454,121.2 479.8,132 454,142.8 428.2,132" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="307.8,114 282,124.8 282,174.8 307.8,164" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="256.2,114 282,124.8 282,174.8 256.2,164" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="282,103.2 307.8,114 282,124.8 256.2,114" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="221.8,147 196,157.8 196,174.8 221.8,164" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="170.2,147 196,157.8 196,174.8 170.2,164" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="196,136.2 221.8,147 196,157.8 170.2,147" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="135.8,152 110,162.8 110,174.8 135.8,164" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="84.2,152 110,162.8 110,174.8 84.2,164" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="110,141.2 135.8,152 110,162.8 84.2,152" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="522.8,165 497,175.8 497,192.8 522.8,182" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="471.2,165 497,175.8 497,192.8 471.2,182" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="497,154.2 522.8,165 497,175.8 471.2,165" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="436.8,170 411,180.8 411,192.8 436.8,182" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="385.2,170 411,180.8 411,192.8 385.2,182" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="411,159.2 436.8,170 411,180.8 385.2,170" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="350.8,150 325,160.8 325,192.8 350.8,182" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="299.2,150 325,160.8 325,192.8 299.2,182" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="325,139.2 350.8,150 325,160.8 299.2,150" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="178.8,160 153,170.8 153,192.8 178.8,182" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="127.2,160 153,170.8 153,192.8 127.2,182" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="153,149.2 178.8,160 153,170.8 127.2,160" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="565.8,173 540,183.8 540,210.8 565.8,200" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="514.2,173 540,183.8 540,210.8 514.2,200" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="540,162.2 565.8,173 540,183.8 514.2,173" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="479.8,178 454,188.8 454,210.8 479.8,200" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="428.2,178 454,188.8 454,210.8 428.2,200" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="454,167.2 479.8,178 454,188.8 428.2,178" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="393.8,183 368,193.8 368,210.8 393.8,200" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="342.2,183 368,193.8 368,210.8 342.2,200" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="368,172.2 393.8,183 368,193.8 342.2,183" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="307.8,188 282,198.8 282,210.8 307.8,200" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="256.2,188 282,198.8 282,210.8 256.2,200" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="282,177.2 307.8,188 282,198.8 256.2,188" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="221.8,168 196,178.8 196,210.8 221.8,200" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="170.2,168 196,178.8 196,210.8 170.2,200" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="196,157.2 221.8,168 196,178.8 170.2,168" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="135.8,173 110,183.8 110,210.8 135.8,200" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="84.2,173 110,183.8 110,210.8 84.2,200" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="110,162.2 135.8,173 110,183.8 84.2,173" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="507.75,179.7 481.95,190.5 481.95,222.5 507.75,211.7" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="471.2,186 481.95,190.5 481.95,222.5 471.2,218" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="497,175.2 507.75,179.7 481.95,190.5 471.2,186" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="421.75,184.7 395.95,195.5 395.95,222.5 421.75,211.7" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="385.2,191 395.95,195.5 395.95,222.5 385.2,218" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="411,180.2 421.75,184.7 395.95,195.5 385.2,191" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="335.75,189.7 309.95,200.5 309.95,222.5 335.75,211.7" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="299.2,196 309.95,200.5 309.95,222.5 299.2,218" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="325,185.2 335.75,189.7 309.95,200.5 299.2,196" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="249.75,194.7 223.95,205.5 223.95,222.5 249.75,211.7" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="213.2,201 223.95,205.5 223.95,222.5 213.2,218" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="239,190.2 249.75,194.7 223.95,205.5 213.2,201" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="163.75,199.7 137.95,210.5 137.95,222.5 163.75,211.7" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="127.2,206 137.95,210.5 137.95,222.5 127.2,218" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="153,195.2 163.75,199.7 137.95,210.5 127.2,206" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="522.8,186 497,196.8 497,228.8 522.8,218" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="486.25,192.3 497,196.8 497,228.8 486.25,224.3" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="512.05,181.5 522.8,186 497,196.8 486.25,192.3" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="436.8,191 411,201.8 411,228.8 436.8,218" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="400.25,197.3 411,201.8 411,228.8 400.25,224.3" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="426.05,186.5 436.8,191 411,201.8 400.25,197.3" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="350.8,196 325,206.8 325,228.8 350.8,218" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="314.25,202.3 325,206.8 325,228.8 314.25,224.3" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="340.05,191.5 350.8,196 325,206.8 314.25,202.3" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="264.8,201 239,211.8 239,228.8 264.8,218" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="228.25,207.3 239,211.8 239,228.8 228.25,224.3" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="254.05,196.5 264.8,201 239,211.8 228.25,207.3" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="178.8,206 153,216.8 153,228.8 178.8,218" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="142.25,212.3 153,216.8 153,228.8 142.25,224.3" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="168.05,201.5 178.8,206 153,216.8 142.25,212.3" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="479.8,224 454,234.8 454,246.8 479.8,236" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="428.2,224 454,234.8 454,246.8 428.2,236" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="454,213.2 479.8,224 454,234.8 428.2,224" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="393.8,204 368,214.8 368,246.8 393.8,236" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="342.2,204 368,214.8 368,246.8 342.2,236" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="368,193.2 393.8,204 368,214.8 342.2,204" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="307.8,209 282,219.8 282,246.8 307.8,236" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="256.2,209 282,219.8 282,246.8 256.2,236" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="282,198.2 307.8,209 282,219.8 256.2,209" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="436.8,237 411,247.8 411,264.8 436.8,254" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="385.2,237 411,247.8 411,264.8 385.2,254" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="411,226.2 436.8,237 411,247.8 385.2,237" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="350.8,242 325,252.8 325,264.8 350.8,254" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="299.2,242 325,252.8 325,264.8 299.2,254" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="325,231.2 350.8,242 325,252.8 299.2,242" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="264.8,222 239,232.8 239,264.8 264.8,254" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="213.2,222 239,232.8 239,264.8 213.2,254" fill="black" stroke="black" stroke-width=".3"/>
+      <polygon points="239,211.2 264.8,222 239,232.8 213.2,222" fill="black" stroke="black" stroke-width=".3"/>
+    </mask>
+    <path id="car-9" d="M-62,254L196,146L325,200L712,38"/>
+    <path id="car-10" d="M67,308L411,164L239,92L540,-34"/>
+    <path id="car-11" d="M-19,272L282,146L411,200L755,56"/>
+    <path id="car-12" d="M-62,38L282,182L454,110L755,236"/>
+    <path id="car-extra-0" d="M110,254L282,182L153,128L368,38"/>
+    <path id="car-extra-1" d="M239,272L411,200L239,128L411,56"/>
+    <path id="car-extra-2" d="M24,218L153,164L282,218L540,110"/>
+    <path id="car-extra-3" d="M325,272L497,200L325,128L454,74"/>
+    <path id="car-extra-4" d="M67,236L282,146L110,74"/>
+    <path id="car-extra-5" d="M196,254L454,146L196,38"/>
+    <path id="car-extra-6" d="M24,182L153,128L368,218L540,146"/>
+    <path id="car-extra-7" d="M411,272L239,200L454,110"/>
+    <path id="car-extra-8" d="M282,254L110,182L282,110L454,182"/>
+    <path id="car-extra-9" d="M110,218L411,92L540,146"/>
+  </defs>
+  <path d="M28 171C30 155 54 149 73 139L93 124L122 121C144 123 157 116 178 113L204 103L231 102C252 93 266 91 287 89L307 83L335 88C359 86 371 94 393 98L420 99L438 105C458 89 475 98 492 110L519 111L531 129C553 137 577 140 592 156L613 164L608 182C627 198 598 214 576 221L564 239L535 242C513 259 494 260 474 270L445 269L427 287C402 288 387 302 362 297L339 306L313 296C288 298 271 282 249 281L225 282L211 268C187 263 165 258 146 246L121 244L109 229C87 222 71 213 56 202L35 198L40 183Z" fill="#f4f6f6" stroke="#e0e6e5" filter="url(#cutout-shadow)"/>
+  <g clip-path="url(#city-cutout)">
+    <g fill="none" stroke="#dde5e4" stroke-width="10">
+      <path d="M368,-142L-406,182"/>
+      <path d="M282,-142L1056,182"/>
+      <path d="M411,-124L-363,200"/>
+      <path d="M239,-124L1013,200"/>
+      <path d="M454,-106L-320,218"/>
+      <path d="M196,-106L970,218"/>
+      <path d="M497,-88L-277,236"/>
+      <path d="M153,-88L927,236"/>
+      <path d="M540,-70L-234,254"/>
+      <path d="M110,-70L884,254"/>
+      <path d="M583,-52L-191,272"/>
+      <path d="M67,-52L841,272"/>
+      <path d="M626,-34L-148,290"/>
+      <path d="M24,-34L798,290"/>
+      <path d="M669,-16L-105,308"/>
+      <path d="M-19,-16L755,308"/>
+      <path d="M712,2L-62,326"/>
+      <path d="M-62,2L712,326"/>
+      <path d="M755,20L-19,344"/>
+      <path d="M-105,20L669,344"/>
+      <path d="M798,38L24,362"/>
+      <path d="M-148,38L626,362"/>
+      <path d="M841,56L67,380"/>
+      <path d="M-191,56L583,380"/>
+      <path d="M884,74L110,398"/>
+      <path d="M-234,74L540,398"/>
+      <path d="M927,92L153,416"/>
+      <path d="M-277,92L497,416"/>
+      <path d="M970,110L196,434"/>
+      <path d="M-320,110L454,434"/>
+      <path d="M1013,128L239,452"/>
+      <path d="M-363,128L411,452"/>
+      <path d="M1056,146L282,470"/>
+      <path d="M-406,146L368,470"/>
+    </g>
+  </g>
+  <g clip-path="url(#city-cutout)">
+    <polygon points="411,62.12 439.38,74 411,85.88 382.62,74" fill="#d6dfe0"/>
+    <path d="M411.86,64.28L402.4,68.24M395.52,71.12L387.35,74.54" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M417.88,66.8L408.42,70.76M401.54,73.64L393.37,77.06" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M423.9,69.32L414.44,73.28M407.56,76.16L399.39,79.58" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M429.92,71.84L420.46,75.8M413.58,78.68L405.41,82.1" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <polygon points="411,66.44 414.44,67.88 408.85,70.22 405.41,68.78" fill="#9aadb4"/>
+    <polygon points="407.56,78.32 411,79.76 405.41,82.1 401.97,80.66" fill="#b3bcb3"/>
+    <polygon points="454,80.12 482.38,92 454,103.88 425.62,92" fill="#cfe1cd"/>
+    <path d="M434.65,89.3Q460.02,90.2 471.2,95.6" fill="none" stroke="#edf1df" stroke-width="2"/>
+    <ellipse cx="454.14" cy="86.16" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="453.14" cy="84.16" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="454.14" cy="97.68" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="453.14" cy="95.68" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="472.63" cy="91.74" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="471.63" cy="89.74" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <polygon points="497,98.12 525.38,110 497,121.88 468.62,110" fill="#cfe1cd"/>
+    <path d="M477.65,107.3Q503.02,108.2 514.2,113.6" fill="none" stroke="#edf1df" stroke-width="2"/>
+    <ellipse cx="497.14" cy="104.16" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="496.14" cy="102.16" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="497.14" cy="115.68" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="496.14" cy="113.68" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="515.63" cy="109.74" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="514.63" cy="107.74" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <polygon points="540,116.12 568.38,128 540,139.88 511.62,128" fill="#d6dfe0"/>
+    <path d="M540.86,118.28L531.4,122.24M524.52,125.12L516.35,128.54" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M546.88,120.8L537.42,124.76M530.54,127.64L522.37,131.06" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M552.9,123.32L543.44,127.28M536.56,130.16L528.39,133.58" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M558.92,125.84L549.46,129.8M542.58,132.68L534.41,136.1" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <polygon points="540,120.44 543.44,121.88 537.85,124.22 534.41,122.78" fill="#9aadb4"/>
+    <polygon points="536.56,132.32 540,133.76 534.41,136.1 530.97,134.66" fill="#b3bcb3"/>
+    <polygon points="583,134.12 611.38,146 583,157.88 554.62,146" fill="#cfe1cd"/>
+    <path d="M563.65,143.3Q589.02,144.2 600.2,149.6" fill="none" stroke="#edf1df" stroke-width="2"/>
+    <ellipse cx="583.14" cy="140.16" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="582.14" cy="138.16" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="583.14" cy="151.68" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="582.14" cy="149.68" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="601.63" cy="145.74" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="600.63" cy="143.74" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <polygon points="325,62.12 353.38,74 325,85.88 296.62,74" fill="#d6dfe0"/>
+    <path d="M325.86,64.28L316.4,68.24M309.52,71.12L301.35,74.54" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M331.88,66.8L322.42,70.76M315.54,73.64L307.37,77.06" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M337.9,69.32L328.44,73.28M321.56,76.16L313.39,79.58" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M343.92,71.84L334.46,75.8M327.58,78.68L319.41,82.1" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <polygon points="325,66.44 328.44,67.88 322.85,70.22 319.41,68.78" fill="#9aadb4"/>
+    <polygon points="321.56,78.32 325,79.76 319.41,82.1 315.97,80.66" fill="#b3bcb3"/>
+    <polygon points="583,170.12 611.38,182 583,193.88 554.62,182" fill="#d6dfe0"/>
+    <path d="M583.86,172.28L574.4,176.24M567.52,179.12L559.35,182.54" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M589.88,174.8L580.42,178.76M573.54,181.64L565.37,185.06" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M595.9,177.32L586.44,181.28M579.56,184.16L571.39,187.58" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M601.92,179.84L592.46,183.8M585.58,186.68L577.41,190.1" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <polygon points="583,174.44 586.44,175.88 580.85,178.22 577.41,176.78" fill="#9aadb4"/>
+    <polygon points="579.56,186.32 583,187.76 577.41,190.1 573.97,188.66" fill="#b3bcb3"/>
+    <polygon points="239,62.12 267.38,74 239,85.88 210.62,74" fill="#d6dfe0"/>
+    <path d="M239.86,64.28L230.4,68.24M223.52,71.12L215.35,74.54" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M245.88,66.8L236.42,70.76M229.54,73.64L221.37,77.06" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M251.9,69.32L242.44,73.28M235.56,76.16L227.39,79.58" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M257.92,71.84L248.46,75.8M241.58,78.68L233.41,82.1" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <polygon points="239,66.44 242.44,67.88 236.85,70.22 233.41,68.78" fill="#9aadb4"/>
+    <polygon points="235.56,78.32 239,79.76 233.41,82.1 229.97,80.66" fill="#b3bcb3"/>
+    <polygon points="583,206.12 611.38,218 583,229.88 554.62,218" fill="#cfe1cd"/>
+    <path d="M563.65,215.3Q589.02,216.2 600.2,221.6" fill="none" stroke="#edf1df" stroke-width="2"/>
+    <ellipse cx="583.14" cy="212.16" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="582.14" cy="210.16" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="583.14" cy="223.68" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="582.14" cy="221.68" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="601.63" cy="217.74" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="600.63" cy="215.74" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <polygon points="196,80.12 224.38,92 196,103.88 167.62,92" fill="#cfe1cd"/>
+    <path d="M176.65,89.3Q202.02,90.2 213.2,95.6" fill="none" stroke="#edf1df" stroke-width="2"/>
+    <ellipse cx="196.14" cy="86.16" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="195.14" cy="84.16" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="196.14" cy="97.68" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="195.14" cy="95.68" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="214.63" cy="91.74" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="213.63" cy="89.74" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <polygon points="282,116.12 310.38,128 282,139.88 253.62,128" fill="#d6dfe0"/>
+    <path d="M282.86,118.28L273.4,122.24M266.52,125.12L258.35,128.54" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M288.88,120.8L279.42,124.76M272.54,127.64L264.37,131.06" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M294.9,123.32L285.44,127.28M278.56,130.16L270.39,133.58" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M300.92,125.84L291.46,129.8M284.58,132.68L276.41,136.1" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <polygon points="282,120.44 285.44,121.88 279.85,124.22 276.41,122.78" fill="#9aadb4"/>
+    <polygon points="278.56,132.32 282,133.76 276.41,136.1 272.97,134.66" fill="#b3bcb3"/>
+    <polygon points="368,152.12 396.38,164 368,175.88 339.62,164" fill="#d6dfe0"/>
+    <path d="M368.86,154.28L359.4,158.24M352.52,161.12L344.35,164.54" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M374.88,156.8L365.42,160.76M358.54,163.64L350.37,167.06" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M380.9,159.32L371.44,163.28M364.56,166.16L356.39,169.58" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M386.92,161.84L377.46,165.8M370.58,168.68L362.41,172.1" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <polygon points="368,156.44 371.44,157.88 365.85,160.22 362.41,158.78" fill="#9aadb4"/>
+    <polygon points="364.56,168.32 368,169.76 362.41,172.1 358.97,170.66" fill="#b3bcb3"/>
+    <polygon points="540,224.12 568.38,236 540,247.88 511.62,236" fill="#d6dfe0"/>
+    <path d="M540.86,226.28L531.4,230.24M524.52,233.12L516.35,236.54" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M546.88,228.8L537.42,232.76M530.54,235.64L522.37,239.06" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M552.9,231.32L543.44,235.28M536.56,238.16L528.39,241.58" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M558.92,233.84L549.46,237.8M542.58,240.68L534.41,244.1" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <polygon points="540,228.44 543.44,229.88 537.85,232.22 534.41,230.78" fill="#9aadb4"/>
+    <polygon points="536.56,240.32 540,241.76 534.41,244.1 530.97,242.66" fill="#b3bcb3"/>
+    <polygon points="153,98.12 181.38,110 153,121.88 124.62,110" fill="#cfe1cd"/>
+    <path d="M133.65,107.3Q159.02,108.2 170.2,113.6" fill="none" stroke="#edf1df" stroke-width="2"/>
+    <ellipse cx="153.14" cy="104.16" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="152.14" cy="102.16" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="153.14" cy="115.68" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="152.14" cy="113.68" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="171.63" cy="109.74" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="170.63" cy="107.74" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <polygon points="497,242.12 525.38,254 497,265.88 468.62,254" fill="#cfe1cd"/>
+    <path d="M477.65,251.3Q503.02,252.2 514.2,257.6" fill="none" stroke="#edf1df" stroke-width="2"/>
+    <ellipse cx="497.14" cy="248.16" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="496.14" cy="246.16" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="497.14" cy="259.68" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="496.14" cy="257.68" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="515.63" cy="253.74" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="514.63" cy="251.74" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <polygon points="110,116.12 138.38,128 110,139.88 81.62,128" fill="#d6dfe0"/>
+    <path d="M110.86,118.28L101.4,122.24M94.52,125.12L86.35,128.54" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M116.88,120.8L107.42,124.76M100.54,127.64L92.37,131.06" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M122.9,123.32L113.44,127.28M106.56,130.16L98.39,133.58" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M128.92,125.84L119.46,129.8M112.58,132.68L104.41,136.1" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <polygon points="110,120.44 113.44,121.88 107.85,124.22 104.41,122.78" fill="#9aadb4"/>
+    <polygon points="106.56,132.32 110,133.76 104.41,136.1 100.97,134.66" fill="#b3bcb3"/>
+    <polygon points="239,170.12 267.38,182 239,193.88 210.62,182" fill="#d6dfe0"/>
+    <path d="M239.86,172.28L230.4,176.24M223.52,179.12L215.35,182.54" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M245.88,174.8L236.42,178.76M229.54,181.64L221.37,185.06" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M251.9,177.32L242.44,181.28M235.56,184.16L227.39,187.58" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M257.92,179.84L248.46,183.8M241.58,186.68L233.41,190.1" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <polygon points="239,174.44 242.44,175.88 236.85,178.22 233.41,176.78" fill="#9aadb4"/>
+    <polygon points="235.56,186.32 239,187.76 233.41,190.1 229.97,188.66" fill="#b3bcb3"/>
+    <polygon points="454,260.12 482.38,272 454,283.88 425.62,272" fill="#cfe1cd"/>
+    <path d="M434.65,269.3Q460.02,270.2 471.2,275.6" fill="none" stroke="#edf1df" stroke-width="2"/>
+    <ellipse cx="454.14" cy="266.16" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="453.14" cy="264.16" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="454.14" cy="277.68" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="453.14" cy="275.68" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="472.63" cy="271.74" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="471.63" cy="269.74" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <polygon points="67,134.12 95.38,146 67,157.88 38.62,146" fill="#cfe1cd"/>
+    <path d="M47.65,143.3Q73.02,144.2 84.2,149.6" fill="none" stroke="#edf1df" stroke-width="2"/>
+    <ellipse cx="67.14" cy="140.16" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="66.14" cy="138.16" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="67.14" cy="151.68" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="66.14" cy="149.68" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="85.63" cy="145.74" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="84.63" cy="143.74" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <polygon points="368,260.12 396.38,272 368,283.88 339.62,272" fill="#cfe1cd"/>
+    <path d="M348.65,269.3Q374.02,270.2 385.2,275.6" fill="none" stroke="#edf1df" stroke-width="2"/>
+    <ellipse cx="368.14" cy="266.16" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="367.14" cy="264.16" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="368.14" cy="277.68" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="367.14" cy="275.68" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="386.63" cy="271.74" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="385.63" cy="269.74" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <polygon points="411,278.12 439.38,290 411,301.88 382.62,290" fill="#d6dfe0"/>
+    <path d="M411.86,280.28L402.4,284.24M395.52,287.12L387.35,290.54" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M417.88,282.8L408.42,286.76M401.54,289.64L393.37,293.06" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M423.9,285.32L414.44,289.28M407.56,292.16L399.39,295.58" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M429.92,287.84L420.46,291.8M413.58,294.68L405.41,298.1" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <polygon points="411,282.44 414.44,283.88 408.85,286.22 405.41,284.78" fill="#9aadb4"/>
+    <polygon points="407.56,294.32 411,295.76 405.41,298.1 401.97,296.66" fill="#b3bcb3"/>
+    <polygon points="67,170.12 95.38,182 67,193.88 38.62,182" fill="#d6dfe0"/>
+    <path d="M67.86,172.28L58.4,176.24M51.52,179.12L43.35,182.54" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M73.88,174.8L64.42,178.76M57.54,181.64L49.37,185.06" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M79.9,177.32L70.44,181.28M63.56,184.16L55.39,187.58" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M85.92,179.84L76.46,183.8M69.58,186.68L61.41,190.1" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <polygon points="67,174.44 70.44,175.88 64.85,178.22 61.41,176.78" fill="#9aadb4"/>
+    <polygon points="63.56,186.32 67,187.76 61.41,190.1 57.97,188.66" fill="#b3bcb3"/>
+    <polygon points="196,224.12 224.38,236 196,247.88 167.62,236" fill="#d6dfe0"/>
+    <path d="M196.86,226.28L187.4,230.24M180.52,233.12L172.35,236.54" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M202.88,228.8L193.42,232.76M186.54,235.64L178.37,239.06" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M208.9,231.32L199.44,235.28M192.56,238.16L184.39,241.58" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M214.92,233.84L205.46,237.8M198.58,240.68L190.41,244.1" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <polygon points="196,228.44 199.44,229.88 193.85,232.22 190.41,230.78" fill="#9aadb4"/>
+    <polygon points="192.56,240.32 196,241.76 190.41,244.1 186.97,242.66" fill="#b3bcb3"/>
+    <polygon points="282,260.12 310.38,272 282,283.88 253.62,272" fill="#cfe1cd"/>
+    <path d="M262.65,269.3Q288.02,270.2 299.2,275.6" fill="none" stroke="#edf1df" stroke-width="2"/>
+    <ellipse cx="282.14" cy="266.16" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="281.14" cy="264.16" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="282.14" cy="277.68" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="281.14" cy="275.68" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="300.63" cy="271.74" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="299.63" cy="269.74" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <polygon points="325,278.12 353.38,290 325,301.88 296.62,290" fill="#d6dfe0"/>
+    <path d="M325.86,280.28L316.4,284.24M309.52,287.12L301.35,290.54" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M331.88,282.8L322.42,286.76M315.54,289.64L307.37,293.06" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M337.9,285.32L328.44,289.28M321.56,292.16L313.39,295.58" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M343.92,287.84L334.46,291.8M327.58,294.68L319.41,298.1" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <polygon points="325,282.44 328.44,283.88 322.85,286.22 319.41,284.78" fill="#9aadb4"/>
+    <polygon points="321.56,294.32 325,295.76 319.41,298.1 315.97,296.66" fill="#b3bcb3"/>
+    <polygon points="67,206.12 95.38,218 67,229.88 38.62,218" fill="#cfe1cd"/>
+    <path d="M47.65,215.3Q73.02,216.2 84.2,221.6" fill="none" stroke="#edf1df" stroke-width="2"/>
+    <ellipse cx="67.14" cy="212.16" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="66.14" cy="210.16" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="67.14" cy="223.68" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="66.14" cy="221.68" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="85.63" cy="217.74" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="84.63" cy="215.74" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <polygon points="110,224.12 138.38,236 110,247.88 81.62,236" fill="#d6dfe0"/>
+    <path d="M110.86,226.28L101.4,230.24M94.52,233.12L86.35,236.54" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M116.88,228.8L107.42,232.76M100.54,235.64L92.37,239.06" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M122.9,231.32L113.44,235.28M106.56,238.16L98.39,241.58" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M128.92,233.84L119.46,237.8M112.58,240.68L104.41,244.1" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <polygon points="110,228.44 113.44,229.88 107.85,232.22 104.41,230.78" fill="#9aadb4"/>
+    <polygon points="106.56,240.32 110,241.76 104.41,244.1 100.97,242.66" fill="#b3bcb3"/>
+    <polygon points="153,242.12 181.38,254 153,265.88 124.62,254" fill="#cfe1cd"/>
+    <path d="M133.65,251.3Q159.02,252.2 170.2,257.6" fill="none" stroke="#edf1df" stroke-width="2"/>
+    <ellipse cx="153.14" cy="248.16" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="152.14" cy="246.16" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="153.14" cy="259.68" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="152.14" cy="257.68" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="171.63" cy="253.74" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="170.63" cy="251.74" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <polygon points="196,260.12 224.38,272 196,283.88 167.62,272" fill="#cfe1cd"/>
+    <path d="M176.65,269.3Q202.02,270.2 213.2,275.6" fill="none" stroke="#edf1df" stroke-width="2"/>
+    <ellipse cx="196.14" cy="266.16" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="195.14" cy="264.16" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="196.14" cy="277.68" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="195.14" cy="275.68" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <ellipse cx="214.63" cy="271.74" rx="4" ry="2" fill="#809e84" opacity=".16"/>
+    <ellipse cx="213.63" cy="269.74" rx="3.8" ry="2.7" fill="#9ebf9e"/>
+    <polygon points="239,278.12 267.38,290 239,301.88 210.62,290" fill="#d6dfe0"/>
+    <path d="M239.86,280.28L230.4,284.24M223.52,287.12L215.35,290.54" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M245.88,282.8L236.42,286.76M229.54,289.64L221.37,293.06" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M251.9,285.32L242.44,289.28M235.56,292.16L227.39,295.58" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <path d="M257.92,287.84L248.46,291.8M241.58,294.68L233.41,298.1" fill="none" stroke="#f9fbfa" stroke-width=".8"/>
+    <polygon points="239,282.44 242.44,283.88 236.85,286.22 233.41,284.78" fill="#9aadb4"/>
+    <polygon points="235.56,294.32 239,295.76 233.41,298.1 229.97,296.66" fill="#b3bcb3"/>
+  </g>
+  <g clip-path="url(#city-cutout)" fill="#6d8b81" opacity=".1">
+    <polygon points="393.8,92 368,102.8 377.24,105.11 403.04,94.31"/>
+    <polygon points="307.8,92 282,102.8 289.14,104.585 314.94,93.785"/>
+    <polygon points="350.8,110 325,120.8 336.34,123.635 362.14,112.835"/>
+    <polygon points="436.8,110 411,120.8 424.44,124.16 450.24,113.36"/>
+    <polygon points="264.8,110 239,120.8 248.24,123.11 274.04,112.31"/>
+    <polygon points="479.8,128 454,138.8 461.14,140.585 486.94,129.785"/>
+    <polygon points="393.8,128 368,138.8 384.8,143 410.6,132.2"/>
+    <polygon points="221.8,128 196,138.8 207.34,141.635 233.14,130.835"/>
+    <polygon points="507.75,139.7 481.95,150.5 493.29,153.335 519.09,142.535"/>
+    <polygon points="421.75,139.7 395.95,150.5 405.19,152.81 430.99,142.01"/>
+    <polygon points="335.75,139.7 309.95,150.5 317.09,152.285 342.89,141.485"/>
+    <polygon points="249.75,139.7 223.95,150.5 228.99,151.76 254.79,140.96"/>
+    <polygon points="163.75,139.7 137.95,150.5 151.39,153.86 177.19,143.06"/>
+    <polygon points="522.8,146 497,156.8 508.34,159.635 534.14,148.835"/>
+    <polygon points="436.8,146 411,156.8 420.24,159.11 446.04,148.31"/>
+    <polygon points="350.8,146 325,156.8 342,161.05 367.8,150.25"/>
+    <polygon points="264.8,146 239,156.8 244.04,158.06 269.84,147.26"/>
+    <polygon points="178.8,146 153,156.8 166.44,160.16 192.24,149.36"/>
+    <polygon points="565.8,164 540,174.8 545.04,176.06 570.84,165.26"/>
+    <polygon points="479.8,164 454,174.8 467.44,178.16 493.24,167.36"/>
+    <polygon points="307.8,164 282,174.8 299,179.05 324.8,168.25"/>
+    <polygon points="221.8,164 196,174.8 203.14,176.585 228.94,165.785"/>
+    <polygon points="135.8,164 110,174.8 115.04,176.06 140.84,165.26"/>
+    <polygon points="522.8,182 497,192.8 504.14,194.585 529.94,183.785"/>
+    <polygon points="436.8,182 411,192.8 416.04,194.06 441.84,183.26"/>
+    <polygon points="350.8,182 325,192.8 338.44,196.16 364.24,185.36"/>
+    <polygon points="178.8,182 153,192.8 162.24,195.11 188.04,184.31"/>
+    <polygon points="565.8,200 540,210.8 551.34,213.635 577.14,202.835"/>
+    <polygon points="479.8,200 454,210.8 463.24,213.11 489.04,202.31"/>
+    <polygon points="393.8,200 368,210.8 375.14,212.585 400.94,201.785"/>
+    <polygon points="307.8,200 282,210.8 287.04,212.06 312.84,201.26"/>
+    <polygon points="221.8,200 196,210.8 209.44,214.16 235.24,203.36"/>
+    <polygon points="135.8,200 110,210.8 121.34,213.635 147.14,202.835"/>
+    <polygon points="507.75,211.7 481.95,222.5 495.39,225.86 521.19,215.06"/>
+    <polygon points="421.75,211.7 395.95,222.5 407.29,225.335 433.09,214.535"/>
+    <polygon points="335.75,211.7 309.95,222.5 319.19,224.81 344.99,214.01"/>
+    <polygon points="249.75,211.7 223.95,222.5 231.09,224.285 256.89,213.485"/>
+    <polygon points="163.75,211.7 137.95,222.5 142.99,223.76 168.79,212.96"/>
+    <polygon points="522.8,218 497,228.8 510.44,232.16 536.24,221.36"/>
+    <polygon points="436.8,218 411,228.8 422.34,231.635 448.14,220.835"/>
+    <polygon points="350.8,218 325,228.8 334.24,231.11 360.04,220.31"/>
+    <polygon points="264.8,218 239,228.8 246.14,230.585 271.94,219.785"/>
+    <polygon points="178.8,218 153,228.8 158.04,230.06 183.84,219.26"/>
+    <polygon points="479.8,236 454,246.8 459.04,248.06 484.84,237.26"/>
+    <polygon points="393.8,236 368,246.8 381.44,250.16 407.24,239.36"/>
+    <polygon points="307.8,236 282,246.8 293.34,249.635 319.14,238.835"/>
+    <polygon points="436.8,254 411,264.8 418.14,266.585 443.94,255.785"/>
+    <polygon points="350.8,254 325,264.8 330.04,266.06 355.84,255.26"/>
+    <polygon points="264.8,254 239,264.8 252.44,268.16 278.24,257.36"/>
+  </g>
+  <polygon points="393.8,70 368,80.8 368,102.8 393.8,92" fill="#adc6bd"/>
+  <polygon points="342.2,70 368,80.8 368,102.8 342.2,92" fill="#c4d8ce"/>
+  <polygon points="368,59.2 393.8,70 368,80.8 342.2,70" fill="#eaf2eb"/>
+  <polygon points="307.8,75 282,85.8 282,102.8 307.8,92" fill="#adc6bd"/>
+  <polygon points="256.2,75 282,85.8 282,102.8 256.2,92" fill="#c4d8ce"/>
+  <polygon points="282,64.2 307.8,75 282,85.8 256.2,75" fill="#eaf2eb"/>
+  <polygon points="350.8,83 325,93.8 325,120.8 350.8,110" fill="#adc6bd"/>
+  <polygon points="299.2,83 325,93.8 325,120.8 299.2,110" fill="#c4d8ce"/>
+  <polygon points="325,72.2 350.8,83 325,93.8 299.2,83" fill="#eaf2eb"/>
+  <polygon points="436.8,78 411,88.8 411,120.8 436.8,110" fill="#adc6bd"/>
+  <polygon points="385.2,78 411,88.8 411,120.8 385.2,110" fill="#c4d8ce"/>
+  <polygon points="411,67.2 436.8,78 411,88.8 385.2,78" fill="#eaf2eb"/>
+  <polygon points="264.8,88 239,98.8 239,120.8 264.8,110" fill="#adc6bd"/>
+  <polygon points="213.2,88 239,98.8 239,120.8 213.2,110" fill="#c4d8ce"/>
+  <polygon points="239,77.2 264.8,88 239,98.8 213.2,88" fill="#eaf2eb"/>
+  <polygon points="479.8,111 454,121.8 454,138.8 479.8,128" fill="#adc6bd"/>
+  <polygon points="428.2,111 454,121.8 454,138.8 428.2,128" fill="#c4d8ce"/>
+  <polygon points="454,100.2 479.8,111 454,121.8 428.2,111" fill="#eaf2eb"/>
+  <polygon points="393.8,88 368,98.8 368,138.8 393.8,128" fill="#adc6bd"/>
+  <polygon points="342.2,88 368,98.8 368,138.8 342.2,128" fill="#c4d8ce"/>
+  <polygon points="368,77.2 393.8,88 368,98.8 342.2,88" fill="#eaf2eb"/>
+  <polygon points="221.8,101 196,111.8 196,138.8 221.8,128" fill="#adc6bd"/>
+  <polygon points="170.2,101 196,111.8 196,138.8 170.2,128" fill="#c4d8ce"/>
+  <polygon points="196,90.2 221.8,101 196,111.8 170.2,101" fill="#eaf2eb"/>
+  <polygon points="507.75,112.7 481.95,123.5 481.95,150.5 507.75,139.7" fill="#adc6bd"/>
+  <polygon points="471.2,119 481.95,123.5 481.95,150.5 471.2,146" fill="#c4d8ce"/>
+  <polygon points="497,108.2 507.75,112.7 481.95,123.5 471.2,119" fill="#eaf2eb"/>
+  <polygon points="421.75,117.7 395.95,128.5 395.95,150.5 421.75,139.7" fill="#adc6bd"/>
+  <polygon points="385.2,124 395.95,128.5 395.95,150.5 385.2,146" fill="#c4d8ce"/>
+  <polygon points="411,113.2 421.75,117.7 395.95,128.5 385.2,124" fill="#eaf2eb"/>
+  <polygon points="335.75,122.7 309.95,133.5 309.95,150.5 335.75,139.7" fill="#adc6bd"/>
+  <polygon points="299.2,129 309.95,133.5 309.95,150.5 299.2,146" fill="#c4d8ce"/>
+  <polygon points="325,118.2 335.75,122.7 309.95,133.5 299.2,129" fill="#eaf2eb"/>
+  <polygon points="249.75,127.7 223.95,138.5 223.95,150.5 249.75,139.7" fill="#adc6bd"/>
+  <polygon points="213.2,134 223.95,138.5 223.95,150.5 213.2,146" fill="#c4d8ce"/>
+  <polygon points="239,123.2 249.75,127.7 223.95,138.5 213.2,134" fill="#eaf2eb"/>
+  <polygon points="163.75,107.7 137.95,118.5 137.95,150.5 163.75,139.7" fill="#adc6bd"/>
+  <polygon points="127.2,114 137.95,118.5 137.95,150.5 127.2,146" fill="#c4d8ce"/>
+  <polygon points="153,103.2 163.75,107.7 137.95,118.5 127.2,114" fill="#eaf2eb"/>
+  <polygon points="522.8,119 497,129.8 497,156.8 522.8,146" fill="#adc6bd"/>
+  <polygon points="486.25,125.3 497,129.8 497,156.8 486.25,152.3" fill="#c4d8ce"/>
+  <polygon points="512.05,114.5 522.8,119 497,129.8 486.25,125.3" fill="#eaf2eb"/>
+  <polygon points="436.8,124 411,134.8 411,156.8 436.8,146" fill="#adc6bd"/>
+  <polygon points="400.25,130.3 411,134.8 411,156.8 400.25,152.3" fill="#c4d8ce"/>
+  <polygon points="426.05,119.5 436.8,124 411,134.8 400.25,130.3" fill="#eaf2eb"/>
+  <polygon points="350.8,101 325,111.8 325,156.8 350.8,146" fill="#adc6bd"/>
+  <polygon points="314.25,107.3 325,111.8 325,156.8 314.25,152.3" fill="#c4d8ce"/>
+  <polygon points="340.05,96.5 350.8,101 325,111.8 314.25,107.3" fill="#eaf2eb"/>
+  <polygon points="264.8,134 239,144.8 239,156.8 264.8,146" fill="#adc6bd"/>
+  <polygon points="228.25,140.3 239,144.8 239,156.8 228.25,152.3" fill="#c4d8ce"/>
+  <polygon points="254.05,129.5 264.8,134 239,144.8 228.25,140.3" fill="#eaf2eb"/>
+  <polygon points="178.8,114 153,124.8 153,156.8 178.8,146" fill="#adc6bd"/>
+  <polygon points="142.25,120.3 153,124.8 153,156.8 142.25,152.3" fill="#c4d8ce"/>
+  <polygon points="168.05,109.5 178.8,114 153,124.8 142.25,120.3" fill="#eaf2eb"/>
+  <polygon points="565.8,152 540,162.8 540,174.8 565.8,164" fill="#adc6bd"/>
+  <polygon points="514.2,152 540,162.8 540,174.8 514.2,164" fill="#c4d8ce"/>
+  <polygon points="540,141.2 565.8,152 540,162.8 514.2,152" fill="#eaf2eb"/>
+  <polygon points="479.8,132 454,142.8 454,174.8 479.8,164" fill="#adc6bd"/>
+  <polygon points="428.2,132 454,142.8 454,174.8 428.2,164" fill="#c4d8ce"/>
+  <polygon points="454,121.2 479.8,132 454,142.8 428.2,132" fill="#eaf2eb"/>
+  <polygon points="307.8,114 282,124.8 282,174.8 307.8,164" fill="#adc6bd"/>
+  <polygon points="256.2,114 282,124.8 282,174.8 256.2,164" fill="#c4d8ce"/>
+  <polygon points="282,103.2 307.8,114 282,124.8 256.2,114" fill="#eaf2eb"/>
+  <polygon points="221.8,147 196,157.8 196,174.8 221.8,164" fill="#adc6bd"/>
+  <polygon points="170.2,147 196,157.8 196,174.8 170.2,164" fill="#c4d8ce"/>
+  <polygon points="196,136.2 221.8,147 196,157.8 170.2,147" fill="#eaf2eb"/>
+  <polygon points="135.8,152 110,162.8 110,174.8 135.8,164" fill="#adc6bd"/>
+  <polygon points="84.2,152 110,162.8 110,174.8 84.2,164" fill="#c4d8ce"/>
+  <polygon points="110,141.2 135.8,152 110,162.8 84.2,152" fill="#eaf2eb"/>
+  <polygon points="522.8,165 497,175.8 497,192.8 522.8,182" fill="#adc6bd"/>
+  <polygon points="471.2,165 497,175.8 497,192.8 471.2,182" fill="#c4d8ce"/>
+  <polygon points="497,154.2 522.8,165 497,175.8 471.2,165" fill="#eaf2eb"/>
+  <polygon points="436.8,170 411,180.8 411,192.8 436.8,182" fill="#adc6bd"/>
+  <polygon points="385.2,170 411,180.8 411,192.8 385.2,182" fill="#c4d8ce"/>
+  <polygon points="411,159.2 436.8,170 411,180.8 385.2,170" fill="#eaf2eb"/>
+  <polygon points="350.8,150 325,160.8 325,192.8 350.8,182" fill="#adc6bd"/>
+  <polygon points="299.2,150 325,160.8 325,192.8 299.2,182" fill="#c4d8ce"/>
+  <polygon points="325,139.2 350.8,150 325,160.8 299.2,150" fill="#eaf2eb"/>
+  <polygon points="178.8,160 153,170.8 153,192.8 178.8,182" fill="#adc6bd"/>
+  <polygon points="127.2,160 153,170.8 153,192.8 127.2,182" fill="#c4d8ce"/>
+  <polygon points="153,149.2 178.8,160 153,170.8 127.2,160" fill="#eaf2eb"/>
+  <polygon points="565.8,173 540,183.8 540,210.8 565.8,200" fill="#adc6bd"/>
+  <polygon points="514.2,173 540,183.8 540,210.8 514.2,200" fill="#c4d8ce"/>
+  <polygon points="540,162.2 565.8,173 540,183.8 514.2,173" fill="#eaf2eb"/>
+  <polygon points="479.8,178 454,188.8 454,210.8 479.8,200" fill="#adc6bd"/>
+  <polygon points="428.2,178 454,188.8 454,210.8 428.2,200" fill="#c4d8ce"/>
+  <polygon points="454,167.2 479.8,178 454,188.8 428.2,178" fill="#eaf2eb"/>
+  <polygon points="393.8,183 368,193.8 368,210.8 393.8,200" fill="#adc6bd"/>
+  <polygon points="342.2,183 368,193.8 368,210.8 342.2,200" fill="#c4d8ce"/>
+  <polygon points="368,172.2 393.8,183 368,193.8 342.2,183" fill="#eaf2eb"/>
+  <polygon points="307.8,188 282,198.8 282,210.8 307.8,200" fill="#adc6bd"/>
+  <polygon points="256.2,188 282,198.8 282,210.8 256.2,200" fill="#c4d8ce"/>
+  <polygon points="282,177.2 307.8,188 282,198.8 256.2,188" fill="#eaf2eb"/>
+  <polygon points="221.8,168 196,178.8 196,210.8 221.8,200" fill="#adc6bd"/>
+  <polygon points="170.2,168 196,178.8 196,210.8 170.2,200" fill="#c4d8ce"/>
+  <polygon points="196,157.2 221.8,168 196,178.8 170.2,168" fill="#eaf2eb"/>
+  <polygon points="135.8,173 110,183.8 110,210.8 135.8,200" fill="#adc6bd"/>
+  <polygon points="84.2,173 110,183.8 110,210.8 84.2,200" fill="#c4d8ce"/>
+  <polygon points="110,162.2 135.8,173 110,183.8 84.2,173" fill="#eaf2eb"/>
+  <polygon points="507.75,179.7 481.95,190.5 481.95,222.5 507.75,211.7" fill="#adc6bd"/>
+  <polygon points="471.2,186 481.95,190.5 481.95,222.5 471.2,218" fill="#c4d8ce"/>
+  <polygon points="497,175.2 507.75,179.7 481.95,190.5 471.2,186" fill="#eaf2eb"/>
+  <polygon points="421.75,184.7 395.95,195.5 395.95,222.5 421.75,211.7" fill="#adc6bd"/>
+  <polygon points="385.2,191 395.95,195.5 395.95,222.5 385.2,218" fill="#c4d8ce"/>
+  <polygon points="411,180.2 421.75,184.7 395.95,195.5 385.2,191" fill="#eaf2eb"/>
+  <polygon points="335.75,189.7 309.95,200.5 309.95,222.5 335.75,211.7" fill="#adc6bd"/>
+  <polygon points="299.2,196 309.95,200.5 309.95,222.5 299.2,218" fill="#c4d8ce"/>
+  <polygon points="325,185.2 335.75,189.7 309.95,200.5 299.2,196" fill="#eaf2eb"/>
+  <polygon points="249.75,194.7 223.95,205.5 223.95,222.5 249.75,211.7" fill="#adc6bd"/>
+  <polygon points="213.2,201 223.95,205.5 223.95,222.5 213.2,218" fill="#c4d8ce"/>
+  <polygon points="239,190.2 249.75,194.7 223.95,205.5 213.2,201" fill="#eaf2eb"/>
+  <polygon points="163.75,199.7 137.95,210.5 137.95,222.5 163.75,211.7" fill="#adc6bd"/>
+  <polygon points="127.2,206 137.95,210.5 137.95,222.5 127.2,218" fill="#c4d8ce"/>
+  <polygon points="153,195.2 163.75,199.7 137.95,210.5 127.2,206" fill="#eaf2eb"/>
+  <polygon points="522.8,186 497,196.8 497,228.8 522.8,218" fill="#adc6bd"/>
+  <polygon points="486.25,192.3 497,196.8 497,228.8 486.25,224.3" fill="#c4d8ce"/>
+  <polygon points="512.05,181.5 522.8,186 497,196.8 486.25,192.3" fill="#eaf2eb"/>
+  <polygon points="436.8,191 411,201.8 411,228.8 436.8,218" fill="#adc6bd"/>
+  <polygon points="400.25,197.3 411,201.8 411,228.8 400.25,224.3" fill="#c4d8ce"/>
+  <polygon points="426.05,186.5 436.8,191 411,201.8 400.25,197.3" fill="#eaf2eb"/>
+  <polygon points="350.8,196 325,206.8 325,228.8 350.8,218" fill="#adc6bd"/>
+  <polygon points="314.25,202.3 325,206.8 325,228.8 314.25,224.3" fill="#c4d8ce"/>
+  <polygon points="340.05,191.5 350.8,196 325,206.8 314.25,202.3" fill="#eaf2eb"/>
+  <polygon points="264.8,201 239,211.8 239,228.8 264.8,218" fill="#adc6bd"/>
+  <polygon points="228.25,207.3 239,211.8 239,228.8 228.25,224.3" fill="#c4d8ce"/>
+  <polygon points="254.05,196.5 264.8,201 239,211.8 228.25,207.3" fill="#eaf2eb"/>
+  <polygon points="178.8,206 153,216.8 153,228.8 178.8,218" fill="#adc6bd"/>
+  <polygon points="142.25,212.3 153,216.8 153,228.8 142.25,224.3" fill="#c4d8ce"/>
+  <polygon points="168.05,201.5 178.8,206 153,216.8 142.25,212.3" fill="#eaf2eb"/>
+  <polygon points="479.8,224 454,234.8 454,246.8 479.8,236" fill="#adc6bd"/>
+  <polygon points="428.2,224 454,234.8 454,246.8 428.2,236" fill="#c4d8ce"/>
+  <polygon points="454,213.2 479.8,224 454,234.8 428.2,224" fill="#eaf2eb"/>
+  <polygon points="393.8,204 368,214.8 368,246.8 393.8,236" fill="#adc6bd"/>
+  <polygon points="342.2,204 368,214.8 368,246.8 342.2,236" fill="#c4d8ce"/>
+  <polygon points="368,193.2 393.8,204 368,214.8 342.2,204" fill="#eaf2eb"/>
+  <polygon points="307.8,209 282,219.8 282,246.8 307.8,236" fill="#adc6bd"/>
+  <polygon points="256.2,209 282,219.8 282,246.8 256.2,236" fill="#c4d8ce"/>
+  <polygon points="282,198.2 307.8,209 282,219.8 256.2,209" fill="#eaf2eb"/>
+  <polygon points="436.8,237 411,247.8 411,264.8 436.8,254" fill="#adc6bd"/>
+  <polygon points="385.2,237 411,247.8 411,264.8 385.2,254" fill="#c4d8ce"/>
+  <polygon points="411,226.2 436.8,237 411,247.8 385.2,237" fill="#eaf2eb"/>
+  <polygon points="350.8,242 325,252.8 325,264.8 350.8,254" fill="#adc6bd"/>
+  <polygon points="299.2,242 325,252.8 325,264.8 299.2,254" fill="#c4d8ce"/>
+  <polygon points="325,231.2 350.8,242 325,252.8 299.2,242" fill="#eaf2eb"/>
+  <polygon points="264.8,222 239,232.8 239,264.8 264.8,254" fill="#adc6bd"/>
+  <polygon points="213.2,222 239,232.8 239,264.8 213.2,254" fill="#c4d8ce"/>
+  <polygon points="239,211.2 264.8,222 239,232.8 213.2,222" fill="#eaf2eb"/>
+  <g fill="none" stroke="#72958e" stroke-width=".7" opacity=".85">
+    <ellipse cx="153" cy="160" rx="7" ry="3" fill="#dce9e2"/>
+    <path d="M151 158.7v2.6M155 158.7v2.6M151 160h4"/>
+    <ellipse cx="497" cy="165" rx="7" ry="3" fill="#dce9e2"/>
+    <path d="M495 163.7v2.6M499 163.7v2.6M495 165h4"/>
+    <ellipse cx="325" cy="242" rx="7" ry="3" fill="#dce9e2"/>
+    <path d="M323 240.7v2.6M327 240.7v2.6M323 242h4"/>
+  </g>
+  <use href="#air-a" fill="none" stroke="#7385b7" stroke-width=".8" stroke-dasharray="3 6" opacity=".35"/>
+  <circle class="traveler" r="1.18" fill="#7385b7" opacity="0.015">
+    <animateMotion dur="9s" begin="0.24s" repeatCount="indefinite">
+      <mpath href="#air-a"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.22" fill="#7385b7" opacity="0.034">
+    <animateMotion dur="9s" begin="0.06s" repeatCount="indefinite">
+      <mpath href="#air-a"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.26" fill="#7385b7" opacity="0.055">
+    <animateMotion dur="9s" begin="-0.12s" repeatCount="indefinite">
+      <mpath href="#air-a"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.30" fill="#7385b7" opacity="0.077">
+    <animateMotion dur="9s" begin="-0.30s" repeatCount="indefinite">
+      <mpath href="#air-a"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.34" fill="#7385b7" opacity="0.101">
+    <animateMotion dur="9s" begin="-0.48s" repeatCount="indefinite">
+      <mpath href="#air-a"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.38" fill="#7385b7" opacity="0.125">
+    <animateMotion dur="9s" begin="-0.66s" repeatCount="indefinite">
+      <mpath href="#air-a"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.42" fill="#7385b7" opacity="0.151">
+    <animateMotion dur="9s" begin="-0.84s" repeatCount="indefinite">
+      <mpath href="#air-a"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.46" fill="#7385b7" opacity="0.177">
+    <animateMotion dur="9s" begin="-1.02s" repeatCount="indefinite">
+      <mpath href="#air-a"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.50" fill="#7385b7" opacity="0.204">
+    <animateMotion dur="9s" begin="-1.20s" repeatCount="indefinite">
+      <mpath href="#air-a"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.54" fill="#7385b7" opacity="0.231">
+    <animateMotion dur="9s" begin="-1.38s" repeatCount="indefinite">
+      <mpath href="#air-a"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.58" fill="#7385b7" opacity="0.259">
+    <animateMotion dur="9s" begin="-1.56s" repeatCount="indefinite">
+      <mpath href="#air-a"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.62" fill="#7385b7" opacity="0.288">
+    <animateMotion dur="9s" begin="-1.74s" repeatCount="indefinite">
+      <mpath href="#air-a"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.66" fill="#7385b7" opacity="0.317">
+    <animateMotion dur="9s" begin="-1.92s" repeatCount="indefinite">
+      <mpath href="#air-a"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.70" fill="#7385b7" opacity="0.347">
+    <animateMotion dur="9s" begin="-2.10s" repeatCount="indefinite">
+      <mpath href="#air-a"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.74" fill="#7385b7" opacity="0.377">
+    <animateMotion dur="9s" begin="-2.28s" repeatCount="indefinite">
+      <mpath href="#air-a"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.78" fill="#7385b7" opacity="0.407">
+    <animateMotion dur="9s" begin="-2.46s" repeatCount="indefinite">
+      <mpath href="#air-a"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.82" fill="#7385b7" opacity="0.438">
+    <animateMotion dur="9s" begin="-2.64s" repeatCount="indefinite">
+      <mpath href="#air-a"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.86" fill="#7385b7" opacity="0.469">
+    <animateMotion dur="9s" begin="-2.82s" repeatCount="indefinite">
+      <mpath href="#air-a"/>
+    </animateMotion>
+  </circle>
+  <g class="traveler">
+    <path d="M7 0Q-1-1-6-3Q-3 0-6 3Q-1 1 7 0Z" fill="#526b84"/>
+    <animateMotion rotate="auto" dur="9s" begin="-3.00s" repeatCount="indefinite">
+      <mpath href="#air-a"/>
+    </animateMotion>
+  </g>
+  <use href="#air-b" fill="none" stroke="#9e87ac" stroke-width=".8" stroke-dasharray="3 6" opacity=".35"/>
+  <circle class="traveler" r="1.18" fill="#9e87ac" opacity="0.015">
+    <animateMotion dur="11s" begin="-3.76s" repeatCount="indefinite">
+      <mpath href="#air-b"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.22" fill="#9e87ac" opacity="0.034">
+    <animateMotion dur="11s" begin="-3.94s" repeatCount="indefinite">
+      <mpath href="#air-b"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.26" fill="#9e87ac" opacity="0.055">
+    <animateMotion dur="11s" begin="-4.12s" repeatCount="indefinite">
+      <mpath href="#air-b"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.30" fill="#9e87ac" opacity="0.077">
+    <animateMotion dur="11s" begin="-4.30s" repeatCount="indefinite">
+      <mpath href="#air-b"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.34" fill="#9e87ac" opacity="0.101">
+    <animateMotion dur="11s" begin="-4.48s" repeatCount="indefinite">
+      <mpath href="#air-b"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.38" fill="#9e87ac" opacity="0.125">
+    <animateMotion dur="11s" begin="-4.66s" repeatCount="indefinite">
+      <mpath href="#air-b"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.42" fill="#9e87ac" opacity="0.151">
+    <animateMotion dur="11s" begin="-4.84s" repeatCount="indefinite">
+      <mpath href="#air-b"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.46" fill="#9e87ac" opacity="0.177">
+    <animateMotion dur="11s" begin="-5.02s" repeatCount="indefinite">
+      <mpath href="#air-b"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.50" fill="#9e87ac" opacity="0.204">
+    <animateMotion dur="11s" begin="-5.20s" repeatCount="indefinite">
+      <mpath href="#air-b"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.54" fill="#9e87ac" opacity="0.231">
+    <animateMotion dur="11s" begin="-5.38s" repeatCount="indefinite">
+      <mpath href="#air-b"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.58" fill="#9e87ac" opacity="0.259">
+    <animateMotion dur="11s" begin="-5.56s" repeatCount="indefinite">
+      <mpath href="#air-b"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.62" fill="#9e87ac" opacity="0.288">
+    <animateMotion dur="11s" begin="-5.74s" repeatCount="indefinite">
+      <mpath href="#air-b"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.66" fill="#9e87ac" opacity="0.317">
+    <animateMotion dur="11s" begin="-5.92s" repeatCount="indefinite">
+      <mpath href="#air-b"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.70" fill="#9e87ac" opacity="0.347">
+    <animateMotion dur="11s" begin="-6.10s" repeatCount="indefinite">
+      <mpath href="#air-b"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.74" fill="#9e87ac" opacity="0.377">
+    <animateMotion dur="11s" begin="-6.28s" repeatCount="indefinite">
+      <mpath href="#air-b"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.78" fill="#9e87ac" opacity="0.407">
+    <animateMotion dur="11s" begin="-6.46s" repeatCount="indefinite">
+      <mpath href="#air-b"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.82" fill="#9e87ac" opacity="0.438">
+    <animateMotion dur="11s" begin="-6.64s" repeatCount="indefinite">
+      <mpath href="#air-b"/>
+    </animateMotion>
+  </circle>
+  <circle class="traveler" r="1.86" fill="#9e87ac" opacity="0.469">
+    <animateMotion dur="11s" begin="-6.82s" repeatCount="indefinite">
+      <mpath href="#air-b"/>
+    </animateMotion>
+  </circle>
+  <g class="traveler">
+    <path d="M7 0Q-1-1-6-3Q-3 0-6 3Q-1 1 7 0Z" fill="#526b84"/>
+    <animateMotion rotate="auto" dur="11s" begin="-7.00s" repeatCount="indefinite">
+      <mpath href="#air-b"/>
+    </animateMotion>
+  </g>
+  <g clip-path="url(#city-cutout)">
+    <g mask="url(#ground-visibility)">
+      <circle class="traveler" r="0.90" fill="#a97468" opacity="0.010">
+        <animateMotion dur="58s" begin="-13.50s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="0.94" fill="#a97468" opacity="0.023">
+        <animateMotion dur="58s" begin="-13.68s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="0.98" fill="#a97468" opacity="0.037">
+        <animateMotion dur="58s" begin="-13.86s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.02" fill="#a97468" opacity="0.053">
+        <animateMotion dur="58s" begin="-14.04s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.06" fill="#a97468" opacity="0.069">
+        <animateMotion dur="58s" begin="-14.22s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.10" fill="#a97468" opacity="0.086">
+        <animateMotion dur="58s" begin="-14.40s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.14" fill="#a97468" opacity="0.104">
+        <animateMotion dur="58s" begin="-14.58s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.18" fill="#a97468" opacity="0.122">
+        <animateMotion dur="58s" begin="-14.76s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.22" fill="#a97468" opacity="0.140">
+        <animateMotion dur="58s" begin="-14.94s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.26" fill="#a97468" opacity="0.159">
+        <animateMotion dur="58s" begin="-15.12s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.30" fill="#a97468" opacity="0.178">
+        <animateMotion dur="58s" begin="-15.30s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.34" fill="#a97468" opacity="0.198">
+        <animateMotion dur="58s" begin="-15.48s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.38" fill="#a97468" opacity="0.218">
+        <animateMotion dur="58s" begin="-15.66s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.42" fill="#a97468" opacity="0.238">
+        <animateMotion dur="58s" begin="-15.84s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.46" fill="#a97468" opacity="0.258">
+        <animateMotion dur="58s" begin="-16.02s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.50" fill="#a97468" opacity="0.279">
+        <animateMotion dur="58s" begin="-16.20s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.54" fill="#a97468" opacity="0.300">
+        <animateMotion dur="58s" begin="-16.38s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.58" fill="#a97468" opacity="0.322">
+        <animateMotion dur="58s" begin="-16.56s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.62" fill="#a97468" opacity="0.343">
+        <animateMotion dur="58s" begin="-16.74s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.66" fill="#a97468" opacity="0.365">
+        <animateMotion dur="58s" begin="-16.92s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.70" fill="#a97468" opacity="0.387">
+        <animateMotion dur="58s" begin="-17.10s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.74" fill="#a97468" opacity="0.409">
+        <animateMotion dur="58s" begin="-17.28s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.78" fill="#a97468" opacity="0.432">
+        <animateMotion dur="58s" begin="-17.46s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.82" fill="#a97468" opacity="0.454">
+        <animateMotion dur="58s" begin="-17.64s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.86" fill="#a97468" opacity="0.477">
+        <animateMotion dur="58s" begin="-17.82s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="2.30" fill="#a97468" opacity="1.000">
+        <animateMotion dur="58s" begin="-18.00s" repeatCount="indefinite">
+          <mpath href="#car-9"/>
+        </animateMotion>
+      </circle>
+    </g>
+  </g>
+  <g clip-path="url(#city-cutout)">
+    <g mask="url(#ground-visibility)">
+      <circle class="traveler" r="0.90" fill="#7187af" opacity="0.010">
+        <animateMotion dur="62s" begin="-25.50s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="0.94" fill="#7187af" opacity="0.023">
+        <animateMotion dur="62s" begin="-25.68s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="0.98" fill="#7187af" opacity="0.037">
+        <animateMotion dur="62s" begin="-25.86s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.02" fill="#7187af" opacity="0.053">
+        <animateMotion dur="62s" begin="-26.04s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.06" fill="#7187af" opacity="0.069">
+        <animateMotion dur="62s" begin="-26.22s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.10" fill="#7187af" opacity="0.086">
+        <animateMotion dur="62s" begin="-26.40s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.14" fill="#7187af" opacity="0.104">
+        <animateMotion dur="62s" begin="-26.58s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.18" fill="#7187af" opacity="0.122">
+        <animateMotion dur="62s" begin="-26.76s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.22" fill="#7187af" opacity="0.140">
+        <animateMotion dur="62s" begin="-26.94s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.26" fill="#7187af" opacity="0.159">
+        <animateMotion dur="62s" begin="-27.12s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.30" fill="#7187af" opacity="0.178">
+        <animateMotion dur="62s" begin="-27.30s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.34" fill="#7187af" opacity="0.198">
+        <animateMotion dur="62s" begin="-27.48s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.38" fill="#7187af" opacity="0.218">
+        <animateMotion dur="62s" begin="-27.66s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.42" fill="#7187af" opacity="0.238">
+        <animateMotion dur="62s" begin="-27.84s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.46" fill="#7187af" opacity="0.258">
+        <animateMotion dur="62s" begin="-28.02s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.50" fill="#7187af" opacity="0.279">
+        <animateMotion dur="62s" begin="-28.20s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.54" fill="#7187af" opacity="0.300">
+        <animateMotion dur="62s" begin="-28.38s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.58" fill="#7187af" opacity="0.322">
+        <animateMotion dur="62s" begin="-28.56s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.62" fill="#7187af" opacity="0.343">
+        <animateMotion dur="62s" begin="-28.74s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.66" fill="#7187af" opacity="0.365">
+        <animateMotion dur="62s" begin="-28.92s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.70" fill="#7187af" opacity="0.387">
+        <animateMotion dur="62s" begin="-29.10s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.74" fill="#7187af" opacity="0.409">
+        <animateMotion dur="62s" begin="-29.28s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.78" fill="#7187af" opacity="0.432">
+        <animateMotion dur="62s" begin="-29.46s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.82" fill="#7187af" opacity="0.454">
+        <animateMotion dur="62s" begin="-29.64s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.86" fill="#7187af" opacity="0.477">
+        <animateMotion dur="62s" begin="-29.82s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="2.30" fill="#7187af" opacity="1.000">
+        <animateMotion dur="62s" begin="-30.00s" repeatCount="indefinite">
+          <mpath href="#car-10"/>
+        </animateMotion>
+      </circle>
+    </g>
+  </g>
+  <g clip-path="url(#city-cutout)">
+    <g mask="url(#ground-visibility)">
+      <circle class="traveler" r="0.90" fill="#9a8b52" opacity="0.010">
+        <animateMotion dur="57s" begin="-3.50s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="0.94" fill="#9a8b52" opacity="0.023">
+        <animateMotion dur="57s" begin="-3.68s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="0.98" fill="#9a8b52" opacity="0.037">
+        <animateMotion dur="57s" begin="-3.86s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.02" fill="#9a8b52" opacity="0.053">
+        <animateMotion dur="57s" begin="-4.04s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.06" fill="#9a8b52" opacity="0.069">
+        <animateMotion dur="57s" begin="-4.22s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.10" fill="#9a8b52" opacity="0.086">
+        <animateMotion dur="57s" begin="-4.40s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.14" fill="#9a8b52" opacity="0.104">
+        <animateMotion dur="57s" begin="-4.58s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.18" fill="#9a8b52" opacity="0.122">
+        <animateMotion dur="57s" begin="-4.76s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.22" fill="#9a8b52" opacity="0.140">
+        <animateMotion dur="57s" begin="-4.94s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.26" fill="#9a8b52" opacity="0.159">
+        <animateMotion dur="57s" begin="-5.12s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.30" fill="#9a8b52" opacity="0.178">
+        <animateMotion dur="57s" begin="-5.30s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.34" fill="#9a8b52" opacity="0.198">
+        <animateMotion dur="57s" begin="-5.48s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.38" fill="#9a8b52" opacity="0.218">
+        <animateMotion dur="57s" begin="-5.66s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.42" fill="#9a8b52" opacity="0.238">
+        <animateMotion dur="57s" begin="-5.84s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.46" fill="#9a8b52" opacity="0.258">
+        <animateMotion dur="57s" begin="-6.02s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.50" fill="#9a8b52" opacity="0.279">
+        <animateMotion dur="57s" begin="-6.20s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.54" fill="#9a8b52" opacity="0.300">
+        <animateMotion dur="57s" begin="-6.38s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.58" fill="#9a8b52" opacity="0.322">
+        <animateMotion dur="57s" begin="-6.56s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.62" fill="#9a8b52" opacity="0.343">
+        <animateMotion dur="57s" begin="-6.74s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.66" fill="#9a8b52" opacity="0.365">
+        <animateMotion dur="57s" begin="-6.92s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.70" fill="#9a8b52" opacity="0.387">
+        <animateMotion dur="57s" begin="-7.10s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.74" fill="#9a8b52" opacity="0.409">
+        <animateMotion dur="57s" begin="-7.28s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.78" fill="#9a8b52" opacity="0.432">
+        <animateMotion dur="57s" begin="-7.46s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.82" fill="#9a8b52" opacity="0.454">
+        <animateMotion dur="57s" begin="-7.64s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.86" fill="#9a8b52" opacity="0.477">
+        <animateMotion dur="57s" begin="-7.82s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="2.30" fill="#9a8b52" opacity="1.000">
+        <animateMotion dur="57s" begin="-8.00s" repeatCount="indefinite">
+          <mpath href="#car-11"/>
+        </animateMotion>
+      </circle>
+    </g>
+  </g>
+  <g clip-path="url(#city-cutout)">
+    <g mask="url(#ground-visibility)">
+      <circle class="traveler" r="0.90" fill="#729a94" opacity="0.010">
+        <animateMotion dur="60s" begin="-37.50s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="0.94" fill="#729a94" opacity="0.023">
+        <animateMotion dur="60s" begin="-37.68s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="0.98" fill="#729a94" opacity="0.037">
+        <animateMotion dur="60s" begin="-37.86s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.02" fill="#729a94" opacity="0.053">
+        <animateMotion dur="60s" begin="-38.04s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.06" fill="#729a94" opacity="0.069">
+        <animateMotion dur="60s" begin="-38.22s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.10" fill="#729a94" opacity="0.086">
+        <animateMotion dur="60s" begin="-38.40s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.14" fill="#729a94" opacity="0.104">
+        <animateMotion dur="60s" begin="-38.58s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.18" fill="#729a94" opacity="0.122">
+        <animateMotion dur="60s" begin="-38.76s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.22" fill="#729a94" opacity="0.140">
+        <animateMotion dur="60s" begin="-38.94s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.26" fill="#729a94" opacity="0.159">
+        <animateMotion dur="60s" begin="-39.12s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.30" fill="#729a94" opacity="0.178">
+        <animateMotion dur="60s" begin="-39.30s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.34" fill="#729a94" opacity="0.198">
+        <animateMotion dur="60s" begin="-39.48s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.38" fill="#729a94" opacity="0.218">
+        <animateMotion dur="60s" begin="-39.66s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.42" fill="#729a94" opacity="0.238">
+        <animateMotion dur="60s" begin="-39.84s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.46" fill="#729a94" opacity="0.258">
+        <animateMotion dur="60s" begin="-40.02s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.50" fill="#729a94" opacity="0.279">
+        <animateMotion dur="60s" begin="-40.20s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.54" fill="#729a94" opacity="0.300">
+        <animateMotion dur="60s" begin="-40.38s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.58" fill="#729a94" opacity="0.322">
+        <animateMotion dur="60s" begin="-40.56s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.62" fill="#729a94" opacity="0.343">
+        <animateMotion dur="60s" begin="-40.74s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.66" fill="#729a94" opacity="0.365">
+        <animateMotion dur="60s" begin="-40.92s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.70" fill="#729a94" opacity="0.387">
+        <animateMotion dur="60s" begin="-41.10s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.74" fill="#729a94" opacity="0.409">
+        <animateMotion dur="60s" begin="-41.28s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.78" fill="#729a94" opacity="0.432">
+        <animateMotion dur="60s" begin="-41.46s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.82" fill="#729a94" opacity="0.454">
+        <animateMotion dur="60s" begin="-41.64s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.86" fill="#729a94" opacity="0.477">
+        <animateMotion dur="60s" begin="-41.82s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="2.30" fill="#729a94" opacity="1.000">
+        <animateMotion dur="60s" begin="-42.00s" repeatCount="indefinite">
+          <mpath href="#car-12"/>
+        </animateMotion>
+      </circle>
+    </g>
+  </g>
+  <g clip-path="url(#city-cutout)">
+    <g mask="url(#ground-visibility)">
+      <circle class="traveler" r="0.94" fill="#3987ac" opacity="0.011">
+        <animateMotion dur="29s" begin="-4.16s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="0.98" fill="#3987ac" opacity="0.024">
+        <animateMotion dur="29s" begin="-4.32s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.02" fill="#3987ac" opacity="0.039">
+        <animateMotion dur="29s" begin="-4.48s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.06" fill="#3987ac" opacity="0.055">
+        <animateMotion dur="29s" begin="-4.64s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.10" fill="#3987ac" opacity="0.072">
+        <animateMotion dur="29s" begin="-4.80s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.14" fill="#3987ac" opacity="0.090">
+        <animateMotion dur="29s" begin="-4.96s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.18" fill="#3987ac" opacity="0.109">
+        <animateMotion dur="29s" begin="-5.12s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.22" fill="#3987ac" opacity="0.127">
+        <animateMotion dur="29s" begin="-5.28s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.26" fill="#3987ac" opacity="0.147">
+        <animateMotion dur="29s" begin="-5.44s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.30" fill="#3987ac" opacity="0.167">
+        <animateMotion dur="29s" begin="-5.60s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.34" fill="#3987ac" opacity="0.187">
+        <animateMotion dur="29s" begin="-5.76s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.38" fill="#3987ac" opacity="0.207">
+        <animateMotion dur="29s" begin="-5.92s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.42" fill="#3987ac" opacity="0.228">
+        <animateMotion dur="29s" begin="-6.08s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.46" fill="#3987ac" opacity="0.249">
+        <animateMotion dur="29s" begin="-6.24s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.50" fill="#3987ac" opacity="0.271">
+        <animateMotion dur="29s" begin="-6.40s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.54" fill="#3987ac" opacity="0.293">
+        <animateMotion dur="29s" begin="-6.56s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.58" fill="#3987ac" opacity="0.315">
+        <animateMotion dur="29s" begin="-6.72s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.62" fill="#3987ac" opacity="0.337">
+        <animateMotion dur="29s" begin="-6.88s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.66" fill="#3987ac" opacity="0.360">
+        <animateMotion dur="29s" begin="-7.04s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.70" fill="#3987ac" opacity="0.383">
+        <animateMotion dur="29s" begin="-7.20s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.74" fill="#3987ac" opacity="0.406">
+        <animateMotion dur="29s" begin="-7.36s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.78" fill="#3987ac" opacity="0.429">
+        <animateMotion dur="29s" begin="-7.52s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.82" fill="#3987ac" opacity="0.452">
+        <animateMotion dur="29s" begin="-7.68s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.86" fill="#3987ac" opacity="0.476">
+        <animateMotion dur="29s" begin="-7.84s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="2.30" fill="#3987ac" opacity="1.000">
+        <animateMotion dur="29s" begin="-8.00s" repeatCount="indefinite">
+          <mpath href="#car-extra-0"/>
+        </animateMotion>
+      </circle>
+    </g>
+  </g>
+  <g clip-path="url(#city-cutout)">
+    <g mask="url(#ground-visibility)">
+      <circle class="traveler" r="0.94" fill="#b78d48" opacity="0.011">
+        <animateMotion dur="32s" begin="-7.86s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="0.98" fill="#b78d48" opacity="0.024">
+        <animateMotion dur="32s" begin="-8.02s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.02" fill="#b78d48" opacity="0.039">
+        <animateMotion dur="32s" begin="-8.18s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.06" fill="#b78d48" opacity="0.055">
+        <animateMotion dur="32s" begin="-8.34s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.10" fill="#b78d48" opacity="0.072">
+        <animateMotion dur="32s" begin="-8.50s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.14" fill="#b78d48" opacity="0.090">
+        <animateMotion dur="32s" begin="-8.66s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.18" fill="#b78d48" opacity="0.109">
+        <animateMotion dur="32s" begin="-8.82s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.22" fill="#b78d48" opacity="0.127">
+        <animateMotion dur="32s" begin="-8.98s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.26" fill="#b78d48" opacity="0.147">
+        <animateMotion dur="32s" begin="-9.14s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.30" fill="#b78d48" opacity="0.167">
+        <animateMotion dur="32s" begin="-9.30s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.34" fill="#b78d48" opacity="0.187">
+        <animateMotion dur="32s" begin="-9.46s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.38" fill="#b78d48" opacity="0.207">
+        <animateMotion dur="32s" begin="-9.62s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.42" fill="#b78d48" opacity="0.228">
+        <animateMotion dur="32s" begin="-9.78s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.46" fill="#b78d48" opacity="0.249">
+        <animateMotion dur="32s" begin="-9.94s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.50" fill="#b78d48" opacity="0.271">
+        <animateMotion dur="32s" begin="-10.10s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.54" fill="#b78d48" opacity="0.293">
+        <animateMotion dur="32s" begin="-10.26s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.58" fill="#b78d48" opacity="0.315">
+        <animateMotion dur="32s" begin="-10.42s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.62" fill="#b78d48" opacity="0.337">
+        <animateMotion dur="32s" begin="-10.58s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.66" fill="#b78d48" opacity="0.360">
+        <animateMotion dur="32s" begin="-10.74s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.70" fill="#b78d48" opacity="0.383">
+        <animateMotion dur="32s" begin="-10.90s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.74" fill="#b78d48" opacity="0.406">
+        <animateMotion dur="32s" begin="-11.06s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.78" fill="#b78d48" opacity="0.429">
+        <animateMotion dur="32s" begin="-11.22s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.82" fill="#b78d48" opacity="0.452">
+        <animateMotion dur="32s" begin="-11.38s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.86" fill="#b78d48" opacity="0.476">
+        <animateMotion dur="32s" begin="-11.54s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="2.30" fill="#b78d48" opacity="1.000">
+        <animateMotion dur="32s" begin="-11.70s" repeatCount="indefinite">
+          <mpath href="#car-extra-1"/>
+        </animateMotion>
+      </circle>
+    </g>
+  </g>
+  <g clip-path="url(#city-cutout)">
+    <g mask="url(#ground-visibility)">
+      <circle class="traveler" r="0.94" fill="#398a74" opacity="0.011">
+        <animateMotion dur="35s" begin="-11.56s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="0.98" fill="#398a74" opacity="0.024">
+        <animateMotion dur="35s" begin="-11.72s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.02" fill="#398a74" opacity="0.039">
+        <animateMotion dur="35s" begin="-11.88s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.06" fill="#398a74" opacity="0.055">
+        <animateMotion dur="35s" begin="-12.04s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.10" fill="#398a74" opacity="0.072">
+        <animateMotion dur="35s" begin="-12.20s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.14" fill="#398a74" opacity="0.090">
+        <animateMotion dur="35s" begin="-12.36s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.18" fill="#398a74" opacity="0.109">
+        <animateMotion dur="35s" begin="-12.52s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.22" fill="#398a74" opacity="0.127">
+        <animateMotion dur="35s" begin="-12.68s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.26" fill="#398a74" opacity="0.147">
+        <animateMotion dur="35s" begin="-12.84s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.30" fill="#398a74" opacity="0.167">
+        <animateMotion dur="35s" begin="-13.00s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.34" fill="#398a74" opacity="0.187">
+        <animateMotion dur="35s" begin="-13.16s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.38" fill="#398a74" opacity="0.207">
+        <animateMotion dur="35s" begin="-13.32s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.42" fill="#398a74" opacity="0.228">
+        <animateMotion dur="35s" begin="-13.48s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.46" fill="#398a74" opacity="0.249">
+        <animateMotion dur="35s" begin="-13.64s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.50" fill="#398a74" opacity="0.271">
+        <animateMotion dur="35s" begin="-13.80s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.54" fill="#398a74" opacity="0.293">
+        <animateMotion dur="35s" begin="-13.96s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.58" fill="#398a74" opacity="0.315">
+        <animateMotion dur="35s" begin="-14.12s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.62" fill="#398a74" opacity="0.337">
+        <animateMotion dur="35s" begin="-14.28s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.66" fill="#398a74" opacity="0.360">
+        <animateMotion dur="35s" begin="-14.44s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.70" fill="#398a74" opacity="0.383">
+        <animateMotion dur="35s" begin="-14.60s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.74" fill="#398a74" opacity="0.406">
+        <animateMotion dur="35s" begin="-14.76s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.78" fill="#398a74" opacity="0.429">
+        <animateMotion dur="35s" begin="-14.92s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.82" fill="#398a74" opacity="0.452">
+        <animateMotion dur="35s" begin="-15.08s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.86" fill="#398a74" opacity="0.476">
+        <animateMotion dur="35s" begin="-15.24s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="2.30" fill="#398a74" opacity="1.000">
+        <animateMotion dur="35s" begin="-15.40s" repeatCount="indefinite">
+          <mpath href="#car-extra-2"/>
+        </animateMotion>
+      </circle>
+    </g>
+  </g>
+  <g clip-path="url(#city-cutout)">
+    <g mask="url(#ground-visibility)">
+      <circle class="traveler" r="0.94" fill="#a97468" opacity="0.011">
+        <animateMotion dur="38s" begin="-15.26s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="0.98" fill="#a97468" opacity="0.024">
+        <animateMotion dur="38s" begin="-15.42s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.02" fill="#a97468" opacity="0.039">
+        <animateMotion dur="38s" begin="-15.58s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.06" fill="#a97468" opacity="0.055">
+        <animateMotion dur="38s" begin="-15.74s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.10" fill="#a97468" opacity="0.072">
+        <animateMotion dur="38s" begin="-15.90s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.14" fill="#a97468" opacity="0.090">
+        <animateMotion dur="38s" begin="-16.06s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.18" fill="#a97468" opacity="0.109">
+        <animateMotion dur="38s" begin="-16.22s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.22" fill="#a97468" opacity="0.127">
+        <animateMotion dur="38s" begin="-16.38s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.26" fill="#a97468" opacity="0.147">
+        <animateMotion dur="38s" begin="-16.54s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.30" fill="#a97468" opacity="0.167">
+        <animateMotion dur="38s" begin="-16.70s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.34" fill="#a97468" opacity="0.187">
+        <animateMotion dur="38s" begin="-16.86s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.38" fill="#a97468" opacity="0.207">
+        <animateMotion dur="38s" begin="-17.02s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.42" fill="#a97468" opacity="0.228">
+        <animateMotion dur="38s" begin="-17.18s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.46" fill="#a97468" opacity="0.249">
+        <animateMotion dur="38s" begin="-17.34s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.50" fill="#a97468" opacity="0.271">
+        <animateMotion dur="38s" begin="-17.50s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.54" fill="#a97468" opacity="0.293">
+        <animateMotion dur="38s" begin="-17.66s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.58" fill="#a97468" opacity="0.315">
+        <animateMotion dur="38s" begin="-17.82s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.62" fill="#a97468" opacity="0.337">
+        <animateMotion dur="38s" begin="-17.98s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.66" fill="#a97468" opacity="0.360">
+        <animateMotion dur="38s" begin="-18.14s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.70" fill="#a97468" opacity="0.383">
+        <animateMotion dur="38s" begin="-18.30s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.74" fill="#a97468" opacity="0.406">
+        <animateMotion dur="38s" begin="-18.46s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.78" fill="#a97468" opacity="0.429">
+        <animateMotion dur="38s" begin="-18.62s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.82" fill="#a97468" opacity="0.452">
+        <animateMotion dur="38s" begin="-18.78s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.86" fill="#a97468" opacity="0.476">
+        <animateMotion dur="38s" begin="-18.94s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="2.30" fill="#a97468" opacity="1.000">
+        <animateMotion dur="38s" begin="-19.10s" repeatCount="indefinite">
+          <mpath href="#car-extra-3"/>
+        </animateMotion>
+      </circle>
+    </g>
+  </g>
+  <g clip-path="url(#city-cutout)">
+    <g mask="url(#ground-visibility)">
+      <circle class="traveler" r="0.94" fill="#7187af" opacity="0.011">
+        <animateMotion dur="29s" begin="-18.96s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="0.98" fill="#7187af" opacity="0.024">
+        <animateMotion dur="29s" begin="-19.12s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.02" fill="#7187af" opacity="0.039">
+        <animateMotion dur="29s" begin="-19.28s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.06" fill="#7187af" opacity="0.055">
+        <animateMotion dur="29s" begin="-19.44s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.10" fill="#7187af" opacity="0.072">
+        <animateMotion dur="29s" begin="-19.60s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.14" fill="#7187af" opacity="0.090">
+        <animateMotion dur="29s" begin="-19.76s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.18" fill="#7187af" opacity="0.109">
+        <animateMotion dur="29s" begin="-19.92s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.22" fill="#7187af" opacity="0.127">
+        <animateMotion dur="29s" begin="-20.08s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.26" fill="#7187af" opacity="0.147">
+        <animateMotion dur="29s" begin="-20.24s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.30" fill="#7187af" opacity="0.167">
+        <animateMotion dur="29s" begin="-20.40s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.34" fill="#7187af" opacity="0.187">
+        <animateMotion dur="29s" begin="-20.56s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.38" fill="#7187af" opacity="0.207">
+        <animateMotion dur="29s" begin="-20.72s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.42" fill="#7187af" opacity="0.228">
+        <animateMotion dur="29s" begin="-20.88s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.46" fill="#7187af" opacity="0.249">
+        <animateMotion dur="29s" begin="-21.04s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.50" fill="#7187af" opacity="0.271">
+        <animateMotion dur="29s" begin="-21.20s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.54" fill="#7187af" opacity="0.293">
+        <animateMotion dur="29s" begin="-21.36s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.58" fill="#7187af" opacity="0.315">
+        <animateMotion dur="29s" begin="-21.52s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.62" fill="#7187af" opacity="0.337">
+        <animateMotion dur="29s" begin="-21.68s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.66" fill="#7187af" opacity="0.360">
+        <animateMotion dur="29s" begin="-21.84s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.70" fill="#7187af" opacity="0.383">
+        <animateMotion dur="29s" begin="-22.00s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.74" fill="#7187af" opacity="0.406">
+        <animateMotion dur="29s" begin="-22.16s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.78" fill="#7187af" opacity="0.429">
+        <animateMotion dur="29s" begin="-22.32s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.82" fill="#7187af" opacity="0.452">
+        <animateMotion dur="29s" begin="-22.48s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.86" fill="#7187af" opacity="0.476">
+        <animateMotion dur="29s" begin="-22.64s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="2.30" fill="#7187af" opacity="1.000">
+        <animateMotion dur="29s" begin="-22.80s" repeatCount="indefinite">
+          <mpath href="#car-extra-4"/>
+        </animateMotion>
+      </circle>
+    </g>
+  </g>
+  <g clip-path="url(#city-cutout)">
+    <g mask="url(#ground-visibility)">
+      <circle class="traveler" r="0.94" fill="#729a94" opacity="0.011">
+        <animateMotion dur="32s" begin="-22.66s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="0.98" fill="#729a94" opacity="0.024">
+        <animateMotion dur="32s" begin="-22.82s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.02" fill="#729a94" opacity="0.039">
+        <animateMotion dur="32s" begin="-22.98s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.06" fill="#729a94" opacity="0.055">
+        <animateMotion dur="32s" begin="-23.14s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.10" fill="#729a94" opacity="0.072">
+        <animateMotion dur="32s" begin="-23.30s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.14" fill="#729a94" opacity="0.090">
+        <animateMotion dur="32s" begin="-23.46s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.18" fill="#729a94" opacity="0.109">
+        <animateMotion dur="32s" begin="-23.62s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.22" fill="#729a94" opacity="0.127">
+        <animateMotion dur="32s" begin="-23.78s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.26" fill="#729a94" opacity="0.147">
+        <animateMotion dur="32s" begin="-23.94s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.30" fill="#729a94" opacity="0.167">
+        <animateMotion dur="32s" begin="-24.10s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.34" fill="#729a94" opacity="0.187">
+        <animateMotion dur="32s" begin="-24.26s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.38" fill="#729a94" opacity="0.207">
+        <animateMotion dur="32s" begin="-24.42s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.42" fill="#729a94" opacity="0.228">
+        <animateMotion dur="32s" begin="-24.58s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.46" fill="#729a94" opacity="0.249">
+        <animateMotion dur="32s" begin="-24.74s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.50" fill="#729a94" opacity="0.271">
+        <animateMotion dur="32s" begin="-24.90s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.54" fill="#729a94" opacity="0.293">
+        <animateMotion dur="32s" begin="-25.06s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.58" fill="#729a94" opacity="0.315">
+        <animateMotion dur="32s" begin="-25.22s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.62" fill="#729a94" opacity="0.337">
+        <animateMotion dur="32s" begin="-25.38s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.66" fill="#729a94" opacity="0.360">
+        <animateMotion dur="32s" begin="-25.54s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.70" fill="#729a94" opacity="0.383">
+        <animateMotion dur="32s" begin="-25.70s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.74" fill="#729a94" opacity="0.406">
+        <animateMotion dur="32s" begin="-25.86s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.78" fill="#729a94" opacity="0.429">
+        <animateMotion dur="32s" begin="-26.02s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.82" fill="#729a94" opacity="0.452">
+        <animateMotion dur="32s" begin="-26.18s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.86" fill="#729a94" opacity="0.476">
+        <animateMotion dur="32s" begin="-26.34s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="2.30" fill="#729a94" opacity="1.000">
+        <animateMotion dur="32s" begin="-26.50s" repeatCount="indefinite">
+          <mpath href="#car-extra-5"/>
+        </animateMotion>
+      </circle>
+    </g>
+  </g>
+  <g clip-path="url(#city-cutout)">
+    <g mask="url(#ground-visibility)">
+      <circle class="traveler" r="0.94" fill="#3987ac" opacity="0.011">
+        <animateMotion dur="35s" begin="-26.36s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="0.98" fill="#3987ac" opacity="0.024">
+        <animateMotion dur="35s" begin="-26.52s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.02" fill="#3987ac" opacity="0.039">
+        <animateMotion dur="35s" begin="-26.68s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.06" fill="#3987ac" opacity="0.055">
+        <animateMotion dur="35s" begin="-26.84s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.10" fill="#3987ac" opacity="0.072">
+        <animateMotion dur="35s" begin="-27.00s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.14" fill="#3987ac" opacity="0.090">
+        <animateMotion dur="35s" begin="-27.16s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.18" fill="#3987ac" opacity="0.109">
+        <animateMotion dur="35s" begin="-27.32s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.22" fill="#3987ac" opacity="0.127">
+        <animateMotion dur="35s" begin="-27.48s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.26" fill="#3987ac" opacity="0.147">
+        <animateMotion dur="35s" begin="-27.64s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.30" fill="#3987ac" opacity="0.167">
+        <animateMotion dur="35s" begin="-27.80s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.34" fill="#3987ac" opacity="0.187">
+        <animateMotion dur="35s" begin="-27.96s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.38" fill="#3987ac" opacity="0.207">
+        <animateMotion dur="35s" begin="-28.12s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.42" fill="#3987ac" opacity="0.228">
+        <animateMotion dur="35s" begin="-28.28s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.46" fill="#3987ac" opacity="0.249">
+        <animateMotion dur="35s" begin="-28.44s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.50" fill="#3987ac" opacity="0.271">
+        <animateMotion dur="35s" begin="-28.60s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.54" fill="#3987ac" opacity="0.293">
+        <animateMotion dur="35s" begin="-28.76s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.58" fill="#3987ac" opacity="0.315">
+        <animateMotion dur="35s" begin="-28.92s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.62" fill="#3987ac" opacity="0.337">
+        <animateMotion dur="35s" begin="-29.08s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.66" fill="#3987ac" opacity="0.360">
+        <animateMotion dur="35s" begin="-29.24s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.70" fill="#3987ac" opacity="0.383">
+        <animateMotion dur="35s" begin="-29.40s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.74" fill="#3987ac" opacity="0.406">
+        <animateMotion dur="35s" begin="-29.56s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.78" fill="#3987ac" opacity="0.429">
+        <animateMotion dur="35s" begin="-29.72s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.82" fill="#3987ac" opacity="0.452">
+        <animateMotion dur="35s" begin="-29.88s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.86" fill="#3987ac" opacity="0.476">
+        <animateMotion dur="35s" begin="-30.04s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="2.30" fill="#3987ac" opacity="1.000">
+        <animateMotion dur="35s" begin="-30.20s" repeatCount="indefinite">
+          <mpath href="#car-extra-6"/>
+        </animateMotion>
+      </circle>
+    </g>
+  </g>
+  <g clip-path="url(#city-cutout)">
+    <g mask="url(#ground-visibility)">
+      <circle class="traveler" r="0.94" fill="#b78d48" opacity="0.011">
+        <animateMotion dur="38s" begin="-30.06s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="0.98" fill="#b78d48" opacity="0.024">
+        <animateMotion dur="38s" begin="-30.22s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.02" fill="#b78d48" opacity="0.039">
+        <animateMotion dur="38s" begin="-30.38s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.06" fill="#b78d48" opacity="0.055">
+        <animateMotion dur="38s" begin="-30.54s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.10" fill="#b78d48" opacity="0.072">
+        <animateMotion dur="38s" begin="-30.70s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.14" fill="#b78d48" opacity="0.090">
+        <animateMotion dur="38s" begin="-30.86s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.18" fill="#b78d48" opacity="0.109">
+        <animateMotion dur="38s" begin="-31.02s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.22" fill="#b78d48" opacity="0.127">
+        <animateMotion dur="38s" begin="-31.18s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.26" fill="#b78d48" opacity="0.147">
+        <animateMotion dur="38s" begin="-31.34s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.30" fill="#b78d48" opacity="0.167">
+        <animateMotion dur="38s" begin="-31.50s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.34" fill="#b78d48" opacity="0.187">
+        <animateMotion dur="38s" begin="-31.66s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.38" fill="#b78d48" opacity="0.207">
+        <animateMotion dur="38s" begin="-31.82s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.42" fill="#b78d48" opacity="0.228">
+        <animateMotion dur="38s" begin="-31.98s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.46" fill="#b78d48" opacity="0.249">
+        <animateMotion dur="38s" begin="-32.14s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.50" fill="#b78d48" opacity="0.271">
+        <animateMotion dur="38s" begin="-32.30s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.54" fill="#b78d48" opacity="0.293">
+        <animateMotion dur="38s" begin="-32.46s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.58" fill="#b78d48" opacity="0.315">
+        <animateMotion dur="38s" begin="-32.62s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.62" fill="#b78d48" opacity="0.337">
+        <animateMotion dur="38s" begin="-32.78s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.66" fill="#b78d48" opacity="0.360">
+        <animateMotion dur="38s" begin="-32.94s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.70" fill="#b78d48" opacity="0.383">
+        <animateMotion dur="38s" begin="-33.10s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.74" fill="#b78d48" opacity="0.406">
+        <animateMotion dur="38s" begin="-33.26s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.78" fill="#b78d48" opacity="0.429">
+        <animateMotion dur="38s" begin="-33.42s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.82" fill="#b78d48" opacity="0.452">
+        <animateMotion dur="38s" begin="-33.58s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.86" fill="#b78d48" opacity="0.476">
+        <animateMotion dur="38s" begin="-33.74s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="2.30" fill="#b78d48" opacity="1.000">
+        <animateMotion dur="38s" begin="-33.90s" repeatCount="indefinite">
+          <mpath href="#car-extra-7"/>
+        </animateMotion>
+      </circle>
+    </g>
+  </g>
+  <g clip-path="url(#city-cutout)">
+    <g mask="url(#ground-visibility)">
+      <circle class="traveler" r="0.94" fill="#398a74" opacity="0.011">
+        <animateMotion dur="29s" begin="-33.76s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="0.98" fill="#398a74" opacity="0.024">
+        <animateMotion dur="29s" begin="-33.92s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.02" fill="#398a74" opacity="0.039">
+        <animateMotion dur="29s" begin="-34.08s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.06" fill="#398a74" opacity="0.055">
+        <animateMotion dur="29s" begin="-34.24s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.10" fill="#398a74" opacity="0.072">
+        <animateMotion dur="29s" begin="-34.40s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.14" fill="#398a74" opacity="0.090">
+        <animateMotion dur="29s" begin="-34.56s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.18" fill="#398a74" opacity="0.109">
+        <animateMotion dur="29s" begin="-34.72s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.22" fill="#398a74" opacity="0.127">
+        <animateMotion dur="29s" begin="-34.88s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.26" fill="#398a74" opacity="0.147">
+        <animateMotion dur="29s" begin="-35.04s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.30" fill="#398a74" opacity="0.167">
+        <animateMotion dur="29s" begin="-35.20s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.34" fill="#398a74" opacity="0.187">
+        <animateMotion dur="29s" begin="-35.36s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.38" fill="#398a74" opacity="0.207">
+        <animateMotion dur="29s" begin="-35.52s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.42" fill="#398a74" opacity="0.228">
+        <animateMotion dur="29s" begin="-35.68s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.46" fill="#398a74" opacity="0.249">
+        <animateMotion dur="29s" begin="-35.84s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.50" fill="#398a74" opacity="0.271">
+        <animateMotion dur="29s" begin="-36.00s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.54" fill="#398a74" opacity="0.293">
+        <animateMotion dur="29s" begin="-36.16s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.58" fill="#398a74" opacity="0.315">
+        <animateMotion dur="29s" begin="-36.32s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.62" fill="#398a74" opacity="0.337">
+        <animateMotion dur="29s" begin="-36.48s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.66" fill="#398a74" opacity="0.360">
+        <animateMotion dur="29s" begin="-36.64s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.70" fill="#398a74" opacity="0.383">
+        <animateMotion dur="29s" begin="-36.80s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.74" fill="#398a74" opacity="0.406">
+        <animateMotion dur="29s" begin="-36.96s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.78" fill="#398a74" opacity="0.429">
+        <animateMotion dur="29s" begin="-37.12s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.82" fill="#398a74" opacity="0.452">
+        <animateMotion dur="29s" begin="-37.28s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.86" fill="#398a74" opacity="0.476">
+        <animateMotion dur="29s" begin="-37.44s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="2.30" fill="#398a74" opacity="1.000">
+        <animateMotion dur="29s" begin="-37.60s" repeatCount="indefinite">
+          <mpath href="#car-extra-8"/>
+        </animateMotion>
+      </circle>
+    </g>
+  </g>
+  <g clip-path="url(#city-cutout)">
+    <g mask="url(#ground-visibility)">
+      <circle class="traveler" r="0.94" fill="#a97468" opacity="0.011">
+        <animateMotion dur="32s" begin="-37.46s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="0.98" fill="#a97468" opacity="0.024">
+        <animateMotion dur="32s" begin="-37.62s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.02" fill="#a97468" opacity="0.039">
+        <animateMotion dur="32s" begin="-37.78s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.06" fill="#a97468" opacity="0.055">
+        <animateMotion dur="32s" begin="-37.94s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.10" fill="#a97468" opacity="0.072">
+        <animateMotion dur="32s" begin="-38.10s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.14" fill="#a97468" opacity="0.090">
+        <animateMotion dur="32s" begin="-38.26s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.18" fill="#a97468" opacity="0.109">
+        <animateMotion dur="32s" begin="-38.42s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.22" fill="#a97468" opacity="0.127">
+        <animateMotion dur="32s" begin="-38.58s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.26" fill="#a97468" opacity="0.147">
+        <animateMotion dur="32s" begin="-38.74s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.30" fill="#a97468" opacity="0.167">
+        <animateMotion dur="32s" begin="-38.90s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.34" fill="#a97468" opacity="0.187">
+        <animateMotion dur="32s" begin="-39.06s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.38" fill="#a97468" opacity="0.207">
+        <animateMotion dur="32s" begin="-39.22s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.42" fill="#a97468" opacity="0.228">
+        <animateMotion dur="32s" begin="-39.38s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.46" fill="#a97468" opacity="0.249">
+        <animateMotion dur="32s" begin="-39.54s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.50" fill="#a97468" opacity="0.271">
+        <animateMotion dur="32s" begin="-39.70s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.54" fill="#a97468" opacity="0.293">
+        <animateMotion dur="32s" begin="-39.86s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.58" fill="#a97468" opacity="0.315">
+        <animateMotion dur="32s" begin="-40.02s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.62" fill="#a97468" opacity="0.337">
+        <animateMotion dur="32s" begin="-40.18s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.66" fill="#a97468" opacity="0.360">
+        <animateMotion dur="32s" begin="-40.34s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.70" fill="#a97468" opacity="0.383">
+        <animateMotion dur="32s" begin="-40.50s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.74" fill="#a97468" opacity="0.406">
+        <animateMotion dur="32s" begin="-40.66s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.78" fill="#a97468" opacity="0.429">
+        <animateMotion dur="32s" begin="-40.82s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.82" fill="#a97468" opacity="0.452">
+        <animateMotion dur="32s" begin="-40.98s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="1.86" fill="#a97468" opacity="0.476">
+        <animateMotion dur="32s" begin="-41.14s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+      <circle class="traveler" r="2.30" fill="#a97468" opacity="1.000">
+        <animateMotion dur="32s" begin="-41.30s" repeatCount="indefinite">
+          <mpath href="#car-extra-9"/>
+        </animateMotion>
+      </circle>
+    </g>
+  </g>
+</svg>
