@@ -1,10 +1,13 @@
 <?xml version="1.0" ?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 330">
   <style>
-    /* Keep the city visible; reveal traffic after the initial rendering settles. */
+    /* Introduce complete routes in four waves, keeping each vehicle and its trail together. */
     .city-motion-layer {
-      animation: city-motion-arrive 350ms ease-out 1000ms backwards;
+      animation: city-motion-arrive 350ms ease-out backwards;
     }
+    .city-stage-1 { animation-delay: 300ms; }
+    .city-stage-2 { animation-delay: 600ms; }
+    .city-stage-3 { animation-delay: 900ms; }
     @keyframes city-motion-arrive {
       from { opacity: 0; }
       to { opacity: 1; }
@@ -669,7 +672,7 @@
     <path d="M323 240.7v2.6M327 240.7v2.6M323 242h4"/>
   </g>
   <use href="#air-a" fill="none" stroke="#7385b7" stroke-width=".8" stroke-dasharray="3 6" opacity=".35"/>
-  <g class="city-motion-layer">
+  <g class="city-motion-layer city-stage-0">
     <circle class="traveler" r="1.18" fill="#7385b7" opacity="0.015">
       <animateMotion dur="9s" begin="0.24s" repeatCount="indefinite">
         <mpath href="#air-a"/>
@@ -768,7 +771,7 @@
     </g>
   </g>
   <use href="#air-b" fill="none" stroke="#9e87ac" stroke-width=".8" stroke-dasharray="3 6" opacity=".35"/>
-  <g class="city-motion-layer">
+  <g class="city-motion-layer city-stage-1">
     <circle class="traveler" r="1.18" fill="#9e87ac" opacity="0.015">
       <animateMotion dur="11s" begin="-3.76s" repeatCount="indefinite">
         <mpath href="#air-b"/>
@@ -868,7 +871,7 @@
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <g class="city-motion-layer">
+      <g class="city-motion-layer city-stage-2">
         <circle class="traveler" r="0.90" fill="#a97468" opacity="0.010">
           <animateMotion dur="58s" begin="-13.50s" repeatCount="indefinite">
             <mpath href="#car-9"/>
@@ -1004,7 +1007,7 @@
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <g class="city-motion-layer">
+      <g class="city-motion-layer city-stage-3">
         <circle class="traveler" r="0.90" fill="#7187af" opacity="0.010">
           <animateMotion dur="62s" begin="-25.50s" repeatCount="indefinite">
             <mpath href="#car-10"/>
@@ -1140,7 +1143,7 @@
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <g class="city-motion-layer">
+      <g class="city-motion-layer city-stage-0">
         <circle class="traveler" r="0.90" fill="#9a8b52" opacity="0.010">
           <animateMotion dur="57s" begin="-3.50s" repeatCount="indefinite">
             <mpath href="#car-11"/>
@@ -1276,7 +1279,7 @@
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <g class="city-motion-layer">
+      <g class="city-motion-layer city-stage-1">
         <circle class="traveler" r="0.90" fill="#729a94" opacity="0.010">
           <animateMotion dur="60s" begin="-37.50s" repeatCount="indefinite">
             <mpath href="#car-12"/>
@@ -1412,7 +1415,7 @@
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <g class="city-motion-layer">
+      <g class="city-motion-layer city-stage-2">
         <circle class="traveler" r="0.94" fill="#3987ac" opacity="0.011">
           <animateMotion dur="29s" begin="-4.16s" repeatCount="indefinite">
             <mpath href="#car-extra-0"/>
@@ -1543,7 +1546,7 @@
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <g class="city-motion-layer">
+      <g class="city-motion-layer city-stage-3">
         <circle class="traveler" r="0.94" fill="#b78d48" opacity="0.011">
           <animateMotion dur="32s" begin="-7.86s" repeatCount="indefinite">
             <mpath href="#car-extra-1"/>
@@ -1674,7 +1677,7 @@
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <g class="city-motion-layer">
+      <g class="city-motion-layer city-stage-0">
         <circle class="traveler" r="0.94" fill="#398a74" opacity="0.011">
           <animateMotion dur="35s" begin="-11.56s" repeatCount="indefinite">
             <mpath href="#car-extra-2"/>
@@ -1805,7 +1808,7 @@
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <g class="city-motion-layer">
+      <g class="city-motion-layer city-stage-1">
         <circle class="traveler" r="0.94" fill="#a97468" opacity="0.011">
           <animateMotion dur="38s" begin="-15.26s" repeatCount="indefinite">
             <mpath href="#car-extra-3"/>
@@ -1936,7 +1939,7 @@
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <g class="city-motion-layer">
+      <g class="city-motion-layer city-stage-2">
         <circle class="traveler" r="0.94" fill="#7187af" opacity="0.011">
           <animateMotion dur="29s" begin="-18.96s" repeatCount="indefinite">
             <mpath href="#car-extra-4"/>
@@ -2067,7 +2070,7 @@
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <g class="city-motion-layer">
+      <g class="city-motion-layer city-stage-3">
         <circle class="traveler" r="0.94" fill="#729a94" opacity="0.011">
           <animateMotion dur="32s" begin="-22.66s" repeatCount="indefinite">
             <mpath href="#car-extra-5"/>
@@ -2198,7 +2201,7 @@
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <g class="city-motion-layer">
+      <g class="city-motion-layer city-stage-0">
         <circle class="traveler" r="0.94" fill="#3987ac" opacity="0.011">
           <animateMotion dur="35s" begin="-26.36s" repeatCount="indefinite">
             <mpath href="#car-extra-6"/>
@@ -2329,7 +2332,7 @@
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <g class="city-motion-layer">
+      <g class="city-motion-layer city-stage-1">
         <circle class="traveler" r="0.94" fill="#b78d48" opacity="0.011">
           <animateMotion dur="38s" begin="-30.06s" repeatCount="indefinite">
             <mpath href="#car-extra-7"/>
@@ -2460,7 +2463,7 @@
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <g class="city-motion-layer">
+      <g class="city-motion-layer city-stage-2">
         <circle class="traveler" r="0.94" fill="#398a74" opacity="0.011">
           <animateMotion dur="29s" begin="-33.76s" repeatCount="indefinite">
             <mpath href="#car-extra-8"/>
@@ -2591,7 +2594,7 @@
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <g class="city-motion-layer">
+      <g class="city-motion-layer city-stage-3">
         <circle class="traveler" r="0.94" fill="#a97468" opacity="0.011">
           <animateMotion dur="32s" begin="-37.46s" repeatCount="indefinite">
             <mpath href="#car-extra-9"/>
