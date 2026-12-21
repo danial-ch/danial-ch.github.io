@@ -1,6 +1,19 @@
 <?xml version="1.0" ?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 330">
-  <style>@media (prefers-reduced-motion: reduce) { .traveler { display: none; } }</style>
+  <style>
+    /* Keep the city visible; reveal traffic after the initial rendering settles. */
+    .city-motion-layer {
+      animation: city-motion-arrive 350ms ease-out 500ms backwards;
+    }
+    @keyframes city-motion-arrive {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .city-motion-layer { animation: none; }
+      .traveler { display: none; }
+    }
+  </style>
   <defs>
     <path id="car-0" d="M110,-34L325,56L239,92L669,272"/>
     <path id="car-1" d="M626,2L368,110L282,74L-148,254"/>
@@ -656,2023 +669,2055 @@
     <path d="M323 240.7v2.6M327 240.7v2.6M323 242h4"/>
   </g>
   <use href="#air-a" fill="none" stroke="#7385b7" stroke-width=".8" stroke-dasharray="3 6" opacity=".35"/>
-  <circle class="traveler" r="1.18" fill="#7385b7" opacity="0.015">
-    <animateMotion dur="9s" begin="0.24s" repeatCount="indefinite">
-      <mpath href="#air-a"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.22" fill="#7385b7" opacity="0.034">
-    <animateMotion dur="9s" begin="0.06s" repeatCount="indefinite">
-      <mpath href="#air-a"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.26" fill="#7385b7" opacity="0.055">
-    <animateMotion dur="9s" begin="-0.12s" repeatCount="indefinite">
-      <mpath href="#air-a"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.30" fill="#7385b7" opacity="0.077">
-    <animateMotion dur="9s" begin="-0.30s" repeatCount="indefinite">
-      <mpath href="#air-a"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.34" fill="#7385b7" opacity="0.101">
-    <animateMotion dur="9s" begin="-0.48s" repeatCount="indefinite">
-      <mpath href="#air-a"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.38" fill="#7385b7" opacity="0.125">
-    <animateMotion dur="9s" begin="-0.66s" repeatCount="indefinite">
-      <mpath href="#air-a"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.42" fill="#7385b7" opacity="0.151">
-    <animateMotion dur="9s" begin="-0.84s" repeatCount="indefinite">
-      <mpath href="#air-a"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.46" fill="#7385b7" opacity="0.177">
-    <animateMotion dur="9s" begin="-1.02s" repeatCount="indefinite">
-      <mpath href="#air-a"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.50" fill="#7385b7" opacity="0.204">
-    <animateMotion dur="9s" begin="-1.20s" repeatCount="indefinite">
-      <mpath href="#air-a"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.54" fill="#7385b7" opacity="0.231">
-    <animateMotion dur="9s" begin="-1.38s" repeatCount="indefinite">
-      <mpath href="#air-a"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.58" fill="#7385b7" opacity="0.259">
-    <animateMotion dur="9s" begin="-1.56s" repeatCount="indefinite">
-      <mpath href="#air-a"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.62" fill="#7385b7" opacity="0.288">
-    <animateMotion dur="9s" begin="-1.74s" repeatCount="indefinite">
-      <mpath href="#air-a"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.66" fill="#7385b7" opacity="0.317">
-    <animateMotion dur="9s" begin="-1.92s" repeatCount="indefinite">
-      <mpath href="#air-a"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.70" fill="#7385b7" opacity="0.347">
-    <animateMotion dur="9s" begin="-2.10s" repeatCount="indefinite">
-      <mpath href="#air-a"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.74" fill="#7385b7" opacity="0.377">
-    <animateMotion dur="9s" begin="-2.28s" repeatCount="indefinite">
-      <mpath href="#air-a"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.78" fill="#7385b7" opacity="0.407">
-    <animateMotion dur="9s" begin="-2.46s" repeatCount="indefinite">
-      <mpath href="#air-a"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.82" fill="#7385b7" opacity="0.438">
-    <animateMotion dur="9s" begin="-2.64s" repeatCount="indefinite">
-      <mpath href="#air-a"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.86" fill="#7385b7" opacity="0.469">
-    <animateMotion dur="9s" begin="-2.82s" repeatCount="indefinite">
-      <mpath href="#air-a"/>
-    </animateMotion>
-  </circle>
-  <g class="traveler">
-    <path d="M7 0Q-1-1-6-3Q-3 0-6 3Q-1 1 7 0Z" fill="#526b84"/>
-    <animateMotion rotate="auto" dur="9s" begin="-3.00s" repeatCount="indefinite">
-      <mpath href="#air-a"/>
-    </animateMotion>
+  <g class="city-motion-layer">
+    <circle class="traveler" r="1.18" fill="#7385b7" opacity="0.015">
+      <animateMotion dur="9s" begin="0.24s" repeatCount="indefinite">
+        <mpath href="#air-a"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.22" fill="#7385b7" opacity="0.034">
+      <animateMotion dur="9s" begin="0.06s" repeatCount="indefinite">
+        <mpath href="#air-a"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.26" fill="#7385b7" opacity="0.055">
+      <animateMotion dur="9s" begin="-0.12s" repeatCount="indefinite">
+        <mpath href="#air-a"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.30" fill="#7385b7" opacity="0.077">
+      <animateMotion dur="9s" begin="-0.30s" repeatCount="indefinite">
+        <mpath href="#air-a"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.34" fill="#7385b7" opacity="0.101">
+      <animateMotion dur="9s" begin="-0.48s" repeatCount="indefinite">
+        <mpath href="#air-a"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.38" fill="#7385b7" opacity="0.125">
+      <animateMotion dur="9s" begin="-0.66s" repeatCount="indefinite">
+        <mpath href="#air-a"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.42" fill="#7385b7" opacity="0.151">
+      <animateMotion dur="9s" begin="-0.84s" repeatCount="indefinite">
+        <mpath href="#air-a"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.46" fill="#7385b7" opacity="0.177">
+      <animateMotion dur="9s" begin="-1.02s" repeatCount="indefinite">
+        <mpath href="#air-a"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.50" fill="#7385b7" opacity="0.204">
+      <animateMotion dur="9s" begin="-1.20s" repeatCount="indefinite">
+        <mpath href="#air-a"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.54" fill="#7385b7" opacity="0.231">
+      <animateMotion dur="9s" begin="-1.38s" repeatCount="indefinite">
+        <mpath href="#air-a"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.58" fill="#7385b7" opacity="0.259">
+      <animateMotion dur="9s" begin="-1.56s" repeatCount="indefinite">
+        <mpath href="#air-a"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.62" fill="#7385b7" opacity="0.288">
+      <animateMotion dur="9s" begin="-1.74s" repeatCount="indefinite">
+        <mpath href="#air-a"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.66" fill="#7385b7" opacity="0.317">
+      <animateMotion dur="9s" begin="-1.92s" repeatCount="indefinite">
+        <mpath href="#air-a"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.70" fill="#7385b7" opacity="0.347">
+      <animateMotion dur="9s" begin="-2.10s" repeatCount="indefinite">
+        <mpath href="#air-a"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.74" fill="#7385b7" opacity="0.377">
+      <animateMotion dur="9s" begin="-2.28s" repeatCount="indefinite">
+        <mpath href="#air-a"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.78" fill="#7385b7" opacity="0.407">
+      <animateMotion dur="9s" begin="-2.46s" repeatCount="indefinite">
+        <mpath href="#air-a"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.82" fill="#7385b7" opacity="0.438">
+      <animateMotion dur="9s" begin="-2.64s" repeatCount="indefinite">
+        <mpath href="#air-a"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.86" fill="#7385b7" opacity="0.469">
+      <animateMotion dur="9s" begin="-2.82s" repeatCount="indefinite">
+        <mpath href="#air-a"/>
+      </animateMotion>
+    </circle>
+    <g class="traveler">
+      <path d="M7 0Q-1-1-6-3Q-3 0-6 3Q-1 1 7 0Z" fill="#526b84"/>
+      <animateMotion rotate="auto" dur="9s" begin="-3.00s" repeatCount="indefinite">
+        <mpath href="#air-a"/>
+      </animateMotion>
+    </g>
   </g>
   <use href="#air-b" fill="none" stroke="#9e87ac" stroke-width=".8" stroke-dasharray="3 6" opacity=".35"/>
-  <circle class="traveler" r="1.18" fill="#9e87ac" opacity="0.015">
-    <animateMotion dur="11s" begin="-3.76s" repeatCount="indefinite">
-      <mpath href="#air-b"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.22" fill="#9e87ac" opacity="0.034">
-    <animateMotion dur="11s" begin="-3.94s" repeatCount="indefinite">
-      <mpath href="#air-b"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.26" fill="#9e87ac" opacity="0.055">
-    <animateMotion dur="11s" begin="-4.12s" repeatCount="indefinite">
-      <mpath href="#air-b"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.30" fill="#9e87ac" opacity="0.077">
-    <animateMotion dur="11s" begin="-4.30s" repeatCount="indefinite">
-      <mpath href="#air-b"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.34" fill="#9e87ac" opacity="0.101">
-    <animateMotion dur="11s" begin="-4.48s" repeatCount="indefinite">
-      <mpath href="#air-b"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.38" fill="#9e87ac" opacity="0.125">
-    <animateMotion dur="11s" begin="-4.66s" repeatCount="indefinite">
-      <mpath href="#air-b"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.42" fill="#9e87ac" opacity="0.151">
-    <animateMotion dur="11s" begin="-4.84s" repeatCount="indefinite">
-      <mpath href="#air-b"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.46" fill="#9e87ac" opacity="0.177">
-    <animateMotion dur="11s" begin="-5.02s" repeatCount="indefinite">
-      <mpath href="#air-b"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.50" fill="#9e87ac" opacity="0.204">
-    <animateMotion dur="11s" begin="-5.20s" repeatCount="indefinite">
-      <mpath href="#air-b"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.54" fill="#9e87ac" opacity="0.231">
-    <animateMotion dur="11s" begin="-5.38s" repeatCount="indefinite">
-      <mpath href="#air-b"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.58" fill="#9e87ac" opacity="0.259">
-    <animateMotion dur="11s" begin="-5.56s" repeatCount="indefinite">
-      <mpath href="#air-b"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.62" fill="#9e87ac" opacity="0.288">
-    <animateMotion dur="11s" begin="-5.74s" repeatCount="indefinite">
-      <mpath href="#air-b"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.66" fill="#9e87ac" opacity="0.317">
-    <animateMotion dur="11s" begin="-5.92s" repeatCount="indefinite">
-      <mpath href="#air-b"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.70" fill="#9e87ac" opacity="0.347">
-    <animateMotion dur="11s" begin="-6.10s" repeatCount="indefinite">
-      <mpath href="#air-b"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.74" fill="#9e87ac" opacity="0.377">
-    <animateMotion dur="11s" begin="-6.28s" repeatCount="indefinite">
-      <mpath href="#air-b"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.78" fill="#9e87ac" opacity="0.407">
-    <animateMotion dur="11s" begin="-6.46s" repeatCount="indefinite">
-      <mpath href="#air-b"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.82" fill="#9e87ac" opacity="0.438">
-    <animateMotion dur="11s" begin="-6.64s" repeatCount="indefinite">
-      <mpath href="#air-b"/>
-    </animateMotion>
-  </circle>
-  <circle class="traveler" r="1.86" fill="#9e87ac" opacity="0.469">
-    <animateMotion dur="11s" begin="-6.82s" repeatCount="indefinite">
-      <mpath href="#air-b"/>
-    </animateMotion>
-  </circle>
-  <g class="traveler">
-    <path d="M7 0Q-1-1-6-3Q-3 0-6 3Q-1 1 7 0Z" fill="#526b84"/>
-    <animateMotion rotate="auto" dur="11s" begin="-7.00s" repeatCount="indefinite">
-      <mpath href="#air-b"/>
-    </animateMotion>
-  </g>
-  <g clip-path="url(#city-cutout)">
-    <g mask="url(#ground-visibility)">
-      <circle class="traveler" r="0.90" fill="#a97468" opacity="0.010">
-        <animateMotion dur="58s" begin="-13.50s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="0.94" fill="#a97468" opacity="0.023">
-        <animateMotion dur="58s" begin="-13.68s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="0.98" fill="#a97468" opacity="0.037">
-        <animateMotion dur="58s" begin="-13.86s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.02" fill="#a97468" opacity="0.053">
-        <animateMotion dur="58s" begin="-14.04s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.06" fill="#a97468" opacity="0.069">
-        <animateMotion dur="58s" begin="-14.22s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.10" fill="#a97468" opacity="0.086">
-        <animateMotion dur="58s" begin="-14.40s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.14" fill="#a97468" opacity="0.104">
-        <animateMotion dur="58s" begin="-14.58s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.18" fill="#a97468" opacity="0.122">
-        <animateMotion dur="58s" begin="-14.76s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.22" fill="#a97468" opacity="0.140">
-        <animateMotion dur="58s" begin="-14.94s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.26" fill="#a97468" opacity="0.159">
-        <animateMotion dur="58s" begin="-15.12s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.30" fill="#a97468" opacity="0.178">
-        <animateMotion dur="58s" begin="-15.30s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.34" fill="#a97468" opacity="0.198">
-        <animateMotion dur="58s" begin="-15.48s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.38" fill="#a97468" opacity="0.218">
-        <animateMotion dur="58s" begin="-15.66s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.42" fill="#a97468" opacity="0.238">
-        <animateMotion dur="58s" begin="-15.84s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.46" fill="#a97468" opacity="0.258">
-        <animateMotion dur="58s" begin="-16.02s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.50" fill="#a97468" opacity="0.279">
-        <animateMotion dur="58s" begin="-16.20s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.54" fill="#a97468" opacity="0.300">
-        <animateMotion dur="58s" begin="-16.38s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.58" fill="#a97468" opacity="0.322">
-        <animateMotion dur="58s" begin="-16.56s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.62" fill="#a97468" opacity="0.343">
-        <animateMotion dur="58s" begin="-16.74s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.66" fill="#a97468" opacity="0.365">
-        <animateMotion dur="58s" begin="-16.92s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.70" fill="#a97468" opacity="0.387">
-        <animateMotion dur="58s" begin="-17.10s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.74" fill="#a97468" opacity="0.409">
-        <animateMotion dur="58s" begin="-17.28s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.78" fill="#a97468" opacity="0.432">
-        <animateMotion dur="58s" begin="-17.46s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.82" fill="#a97468" opacity="0.454">
-        <animateMotion dur="58s" begin="-17.64s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.86" fill="#a97468" opacity="0.477">
-        <animateMotion dur="58s" begin="-17.82s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="2.30" fill="#a97468" opacity="1.000">
-        <animateMotion dur="58s" begin="-18.00s" repeatCount="indefinite">
-          <mpath href="#car-9"/>
-        </animateMotion>
-      </circle>
+  <g class="city-motion-layer">
+    <circle class="traveler" r="1.18" fill="#9e87ac" opacity="0.015">
+      <animateMotion dur="11s" begin="-3.76s" repeatCount="indefinite">
+        <mpath href="#air-b"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.22" fill="#9e87ac" opacity="0.034">
+      <animateMotion dur="11s" begin="-3.94s" repeatCount="indefinite">
+        <mpath href="#air-b"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.26" fill="#9e87ac" opacity="0.055">
+      <animateMotion dur="11s" begin="-4.12s" repeatCount="indefinite">
+        <mpath href="#air-b"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.30" fill="#9e87ac" opacity="0.077">
+      <animateMotion dur="11s" begin="-4.30s" repeatCount="indefinite">
+        <mpath href="#air-b"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.34" fill="#9e87ac" opacity="0.101">
+      <animateMotion dur="11s" begin="-4.48s" repeatCount="indefinite">
+        <mpath href="#air-b"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.38" fill="#9e87ac" opacity="0.125">
+      <animateMotion dur="11s" begin="-4.66s" repeatCount="indefinite">
+        <mpath href="#air-b"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.42" fill="#9e87ac" opacity="0.151">
+      <animateMotion dur="11s" begin="-4.84s" repeatCount="indefinite">
+        <mpath href="#air-b"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.46" fill="#9e87ac" opacity="0.177">
+      <animateMotion dur="11s" begin="-5.02s" repeatCount="indefinite">
+        <mpath href="#air-b"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.50" fill="#9e87ac" opacity="0.204">
+      <animateMotion dur="11s" begin="-5.20s" repeatCount="indefinite">
+        <mpath href="#air-b"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.54" fill="#9e87ac" opacity="0.231">
+      <animateMotion dur="11s" begin="-5.38s" repeatCount="indefinite">
+        <mpath href="#air-b"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.58" fill="#9e87ac" opacity="0.259">
+      <animateMotion dur="11s" begin="-5.56s" repeatCount="indefinite">
+        <mpath href="#air-b"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.62" fill="#9e87ac" opacity="0.288">
+      <animateMotion dur="11s" begin="-5.74s" repeatCount="indefinite">
+        <mpath href="#air-b"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.66" fill="#9e87ac" opacity="0.317">
+      <animateMotion dur="11s" begin="-5.92s" repeatCount="indefinite">
+        <mpath href="#air-b"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.70" fill="#9e87ac" opacity="0.347">
+      <animateMotion dur="11s" begin="-6.10s" repeatCount="indefinite">
+        <mpath href="#air-b"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.74" fill="#9e87ac" opacity="0.377">
+      <animateMotion dur="11s" begin="-6.28s" repeatCount="indefinite">
+        <mpath href="#air-b"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.78" fill="#9e87ac" opacity="0.407">
+      <animateMotion dur="11s" begin="-6.46s" repeatCount="indefinite">
+        <mpath href="#air-b"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.82" fill="#9e87ac" opacity="0.438">
+      <animateMotion dur="11s" begin="-6.64s" repeatCount="indefinite">
+        <mpath href="#air-b"/>
+      </animateMotion>
+    </circle>
+    <circle class="traveler" r="1.86" fill="#9e87ac" opacity="0.469">
+      <animateMotion dur="11s" begin="-6.82s" repeatCount="indefinite">
+        <mpath href="#air-b"/>
+      </animateMotion>
+    </circle>
+    <g class="traveler">
+      <path d="M7 0Q-1-1-6-3Q-3 0-6 3Q-1 1 7 0Z" fill="#526b84"/>
+      <animateMotion rotate="auto" dur="11s" begin="-7.00s" repeatCount="indefinite">
+        <mpath href="#air-b"/>
+      </animateMotion>
     </g>
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <circle class="traveler" r="0.90" fill="#7187af" opacity="0.010">
-        <animateMotion dur="62s" begin="-25.50s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="0.94" fill="#7187af" opacity="0.023">
-        <animateMotion dur="62s" begin="-25.68s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="0.98" fill="#7187af" opacity="0.037">
-        <animateMotion dur="62s" begin="-25.86s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.02" fill="#7187af" opacity="0.053">
-        <animateMotion dur="62s" begin="-26.04s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.06" fill="#7187af" opacity="0.069">
-        <animateMotion dur="62s" begin="-26.22s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.10" fill="#7187af" opacity="0.086">
-        <animateMotion dur="62s" begin="-26.40s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.14" fill="#7187af" opacity="0.104">
-        <animateMotion dur="62s" begin="-26.58s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.18" fill="#7187af" opacity="0.122">
-        <animateMotion dur="62s" begin="-26.76s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.22" fill="#7187af" opacity="0.140">
-        <animateMotion dur="62s" begin="-26.94s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.26" fill="#7187af" opacity="0.159">
-        <animateMotion dur="62s" begin="-27.12s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.30" fill="#7187af" opacity="0.178">
-        <animateMotion dur="62s" begin="-27.30s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.34" fill="#7187af" opacity="0.198">
-        <animateMotion dur="62s" begin="-27.48s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.38" fill="#7187af" opacity="0.218">
-        <animateMotion dur="62s" begin="-27.66s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.42" fill="#7187af" opacity="0.238">
-        <animateMotion dur="62s" begin="-27.84s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.46" fill="#7187af" opacity="0.258">
-        <animateMotion dur="62s" begin="-28.02s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.50" fill="#7187af" opacity="0.279">
-        <animateMotion dur="62s" begin="-28.20s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.54" fill="#7187af" opacity="0.300">
-        <animateMotion dur="62s" begin="-28.38s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.58" fill="#7187af" opacity="0.322">
-        <animateMotion dur="62s" begin="-28.56s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.62" fill="#7187af" opacity="0.343">
-        <animateMotion dur="62s" begin="-28.74s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.66" fill="#7187af" opacity="0.365">
-        <animateMotion dur="62s" begin="-28.92s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.70" fill="#7187af" opacity="0.387">
-        <animateMotion dur="62s" begin="-29.10s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.74" fill="#7187af" opacity="0.409">
-        <animateMotion dur="62s" begin="-29.28s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.78" fill="#7187af" opacity="0.432">
-        <animateMotion dur="62s" begin="-29.46s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.82" fill="#7187af" opacity="0.454">
-        <animateMotion dur="62s" begin="-29.64s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.86" fill="#7187af" opacity="0.477">
-        <animateMotion dur="62s" begin="-29.82s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="2.30" fill="#7187af" opacity="1.000">
-        <animateMotion dur="62s" begin="-30.00s" repeatCount="indefinite">
-          <mpath href="#car-10"/>
-        </animateMotion>
-      </circle>
+      <g class="city-motion-layer">
+        <circle class="traveler" r="0.90" fill="#a97468" opacity="0.010">
+          <animateMotion dur="58s" begin="-13.50s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="0.94" fill="#a97468" opacity="0.023">
+          <animateMotion dur="58s" begin="-13.68s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="0.98" fill="#a97468" opacity="0.037">
+          <animateMotion dur="58s" begin="-13.86s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.02" fill="#a97468" opacity="0.053">
+          <animateMotion dur="58s" begin="-14.04s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.06" fill="#a97468" opacity="0.069">
+          <animateMotion dur="58s" begin="-14.22s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.10" fill="#a97468" opacity="0.086">
+          <animateMotion dur="58s" begin="-14.40s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.14" fill="#a97468" opacity="0.104">
+          <animateMotion dur="58s" begin="-14.58s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.18" fill="#a97468" opacity="0.122">
+          <animateMotion dur="58s" begin="-14.76s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.22" fill="#a97468" opacity="0.140">
+          <animateMotion dur="58s" begin="-14.94s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.26" fill="#a97468" opacity="0.159">
+          <animateMotion dur="58s" begin="-15.12s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.30" fill="#a97468" opacity="0.178">
+          <animateMotion dur="58s" begin="-15.30s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.34" fill="#a97468" opacity="0.198">
+          <animateMotion dur="58s" begin="-15.48s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.38" fill="#a97468" opacity="0.218">
+          <animateMotion dur="58s" begin="-15.66s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.42" fill="#a97468" opacity="0.238">
+          <animateMotion dur="58s" begin="-15.84s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.46" fill="#a97468" opacity="0.258">
+          <animateMotion dur="58s" begin="-16.02s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.50" fill="#a97468" opacity="0.279">
+          <animateMotion dur="58s" begin="-16.20s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.54" fill="#a97468" opacity="0.300">
+          <animateMotion dur="58s" begin="-16.38s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.58" fill="#a97468" opacity="0.322">
+          <animateMotion dur="58s" begin="-16.56s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.62" fill="#a97468" opacity="0.343">
+          <animateMotion dur="58s" begin="-16.74s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.66" fill="#a97468" opacity="0.365">
+          <animateMotion dur="58s" begin="-16.92s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.70" fill="#a97468" opacity="0.387">
+          <animateMotion dur="58s" begin="-17.10s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.74" fill="#a97468" opacity="0.409">
+          <animateMotion dur="58s" begin="-17.28s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.78" fill="#a97468" opacity="0.432">
+          <animateMotion dur="58s" begin="-17.46s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.82" fill="#a97468" opacity="0.454">
+          <animateMotion dur="58s" begin="-17.64s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.86" fill="#a97468" opacity="0.477">
+          <animateMotion dur="58s" begin="-17.82s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="2.30" fill="#a97468" opacity="1.000">
+          <animateMotion dur="58s" begin="-18.00s" repeatCount="indefinite">
+            <mpath href="#car-9"/>
+          </animateMotion>
+        </circle>
+      </g>
     </g>
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <circle class="traveler" r="0.90" fill="#9a8b52" opacity="0.010">
-        <animateMotion dur="57s" begin="-3.50s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="0.94" fill="#9a8b52" opacity="0.023">
-        <animateMotion dur="57s" begin="-3.68s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="0.98" fill="#9a8b52" opacity="0.037">
-        <animateMotion dur="57s" begin="-3.86s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.02" fill="#9a8b52" opacity="0.053">
-        <animateMotion dur="57s" begin="-4.04s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.06" fill="#9a8b52" opacity="0.069">
-        <animateMotion dur="57s" begin="-4.22s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.10" fill="#9a8b52" opacity="0.086">
-        <animateMotion dur="57s" begin="-4.40s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.14" fill="#9a8b52" opacity="0.104">
-        <animateMotion dur="57s" begin="-4.58s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.18" fill="#9a8b52" opacity="0.122">
-        <animateMotion dur="57s" begin="-4.76s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.22" fill="#9a8b52" opacity="0.140">
-        <animateMotion dur="57s" begin="-4.94s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.26" fill="#9a8b52" opacity="0.159">
-        <animateMotion dur="57s" begin="-5.12s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.30" fill="#9a8b52" opacity="0.178">
-        <animateMotion dur="57s" begin="-5.30s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.34" fill="#9a8b52" opacity="0.198">
-        <animateMotion dur="57s" begin="-5.48s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.38" fill="#9a8b52" opacity="0.218">
-        <animateMotion dur="57s" begin="-5.66s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.42" fill="#9a8b52" opacity="0.238">
-        <animateMotion dur="57s" begin="-5.84s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.46" fill="#9a8b52" opacity="0.258">
-        <animateMotion dur="57s" begin="-6.02s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.50" fill="#9a8b52" opacity="0.279">
-        <animateMotion dur="57s" begin="-6.20s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.54" fill="#9a8b52" opacity="0.300">
-        <animateMotion dur="57s" begin="-6.38s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.58" fill="#9a8b52" opacity="0.322">
-        <animateMotion dur="57s" begin="-6.56s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.62" fill="#9a8b52" opacity="0.343">
-        <animateMotion dur="57s" begin="-6.74s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.66" fill="#9a8b52" opacity="0.365">
-        <animateMotion dur="57s" begin="-6.92s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.70" fill="#9a8b52" opacity="0.387">
-        <animateMotion dur="57s" begin="-7.10s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.74" fill="#9a8b52" opacity="0.409">
-        <animateMotion dur="57s" begin="-7.28s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.78" fill="#9a8b52" opacity="0.432">
-        <animateMotion dur="57s" begin="-7.46s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.82" fill="#9a8b52" opacity="0.454">
-        <animateMotion dur="57s" begin="-7.64s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.86" fill="#9a8b52" opacity="0.477">
-        <animateMotion dur="57s" begin="-7.82s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="2.30" fill="#9a8b52" opacity="1.000">
-        <animateMotion dur="57s" begin="-8.00s" repeatCount="indefinite">
-          <mpath href="#car-11"/>
-        </animateMotion>
-      </circle>
+      <g class="city-motion-layer">
+        <circle class="traveler" r="0.90" fill="#7187af" opacity="0.010">
+          <animateMotion dur="62s" begin="-25.50s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="0.94" fill="#7187af" opacity="0.023">
+          <animateMotion dur="62s" begin="-25.68s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="0.98" fill="#7187af" opacity="0.037">
+          <animateMotion dur="62s" begin="-25.86s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.02" fill="#7187af" opacity="0.053">
+          <animateMotion dur="62s" begin="-26.04s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.06" fill="#7187af" opacity="0.069">
+          <animateMotion dur="62s" begin="-26.22s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.10" fill="#7187af" opacity="0.086">
+          <animateMotion dur="62s" begin="-26.40s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.14" fill="#7187af" opacity="0.104">
+          <animateMotion dur="62s" begin="-26.58s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.18" fill="#7187af" opacity="0.122">
+          <animateMotion dur="62s" begin="-26.76s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.22" fill="#7187af" opacity="0.140">
+          <animateMotion dur="62s" begin="-26.94s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.26" fill="#7187af" opacity="0.159">
+          <animateMotion dur="62s" begin="-27.12s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.30" fill="#7187af" opacity="0.178">
+          <animateMotion dur="62s" begin="-27.30s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.34" fill="#7187af" opacity="0.198">
+          <animateMotion dur="62s" begin="-27.48s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.38" fill="#7187af" opacity="0.218">
+          <animateMotion dur="62s" begin="-27.66s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.42" fill="#7187af" opacity="0.238">
+          <animateMotion dur="62s" begin="-27.84s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.46" fill="#7187af" opacity="0.258">
+          <animateMotion dur="62s" begin="-28.02s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.50" fill="#7187af" opacity="0.279">
+          <animateMotion dur="62s" begin="-28.20s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.54" fill="#7187af" opacity="0.300">
+          <animateMotion dur="62s" begin="-28.38s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.58" fill="#7187af" opacity="0.322">
+          <animateMotion dur="62s" begin="-28.56s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.62" fill="#7187af" opacity="0.343">
+          <animateMotion dur="62s" begin="-28.74s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.66" fill="#7187af" opacity="0.365">
+          <animateMotion dur="62s" begin="-28.92s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.70" fill="#7187af" opacity="0.387">
+          <animateMotion dur="62s" begin="-29.10s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.74" fill="#7187af" opacity="0.409">
+          <animateMotion dur="62s" begin="-29.28s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.78" fill="#7187af" opacity="0.432">
+          <animateMotion dur="62s" begin="-29.46s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.82" fill="#7187af" opacity="0.454">
+          <animateMotion dur="62s" begin="-29.64s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.86" fill="#7187af" opacity="0.477">
+          <animateMotion dur="62s" begin="-29.82s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="2.30" fill="#7187af" opacity="1.000">
+          <animateMotion dur="62s" begin="-30.00s" repeatCount="indefinite">
+            <mpath href="#car-10"/>
+          </animateMotion>
+        </circle>
+      </g>
     </g>
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <circle class="traveler" r="0.90" fill="#729a94" opacity="0.010">
-        <animateMotion dur="60s" begin="-37.50s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="0.94" fill="#729a94" opacity="0.023">
-        <animateMotion dur="60s" begin="-37.68s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="0.98" fill="#729a94" opacity="0.037">
-        <animateMotion dur="60s" begin="-37.86s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.02" fill="#729a94" opacity="0.053">
-        <animateMotion dur="60s" begin="-38.04s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.06" fill="#729a94" opacity="0.069">
-        <animateMotion dur="60s" begin="-38.22s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.10" fill="#729a94" opacity="0.086">
-        <animateMotion dur="60s" begin="-38.40s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.14" fill="#729a94" opacity="0.104">
-        <animateMotion dur="60s" begin="-38.58s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.18" fill="#729a94" opacity="0.122">
-        <animateMotion dur="60s" begin="-38.76s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.22" fill="#729a94" opacity="0.140">
-        <animateMotion dur="60s" begin="-38.94s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.26" fill="#729a94" opacity="0.159">
-        <animateMotion dur="60s" begin="-39.12s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.30" fill="#729a94" opacity="0.178">
-        <animateMotion dur="60s" begin="-39.30s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.34" fill="#729a94" opacity="0.198">
-        <animateMotion dur="60s" begin="-39.48s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.38" fill="#729a94" opacity="0.218">
-        <animateMotion dur="60s" begin="-39.66s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.42" fill="#729a94" opacity="0.238">
-        <animateMotion dur="60s" begin="-39.84s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.46" fill="#729a94" opacity="0.258">
-        <animateMotion dur="60s" begin="-40.02s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.50" fill="#729a94" opacity="0.279">
-        <animateMotion dur="60s" begin="-40.20s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.54" fill="#729a94" opacity="0.300">
-        <animateMotion dur="60s" begin="-40.38s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.58" fill="#729a94" opacity="0.322">
-        <animateMotion dur="60s" begin="-40.56s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.62" fill="#729a94" opacity="0.343">
-        <animateMotion dur="60s" begin="-40.74s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.66" fill="#729a94" opacity="0.365">
-        <animateMotion dur="60s" begin="-40.92s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.70" fill="#729a94" opacity="0.387">
-        <animateMotion dur="60s" begin="-41.10s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.74" fill="#729a94" opacity="0.409">
-        <animateMotion dur="60s" begin="-41.28s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.78" fill="#729a94" opacity="0.432">
-        <animateMotion dur="60s" begin="-41.46s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.82" fill="#729a94" opacity="0.454">
-        <animateMotion dur="60s" begin="-41.64s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.86" fill="#729a94" opacity="0.477">
-        <animateMotion dur="60s" begin="-41.82s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="2.30" fill="#729a94" opacity="1.000">
-        <animateMotion dur="60s" begin="-42.00s" repeatCount="indefinite">
-          <mpath href="#car-12"/>
-        </animateMotion>
-      </circle>
+      <g class="city-motion-layer">
+        <circle class="traveler" r="0.90" fill="#9a8b52" opacity="0.010">
+          <animateMotion dur="57s" begin="-3.50s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="0.94" fill="#9a8b52" opacity="0.023">
+          <animateMotion dur="57s" begin="-3.68s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="0.98" fill="#9a8b52" opacity="0.037">
+          <animateMotion dur="57s" begin="-3.86s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.02" fill="#9a8b52" opacity="0.053">
+          <animateMotion dur="57s" begin="-4.04s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.06" fill="#9a8b52" opacity="0.069">
+          <animateMotion dur="57s" begin="-4.22s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.10" fill="#9a8b52" opacity="0.086">
+          <animateMotion dur="57s" begin="-4.40s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.14" fill="#9a8b52" opacity="0.104">
+          <animateMotion dur="57s" begin="-4.58s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.18" fill="#9a8b52" opacity="0.122">
+          <animateMotion dur="57s" begin="-4.76s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.22" fill="#9a8b52" opacity="0.140">
+          <animateMotion dur="57s" begin="-4.94s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.26" fill="#9a8b52" opacity="0.159">
+          <animateMotion dur="57s" begin="-5.12s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.30" fill="#9a8b52" opacity="0.178">
+          <animateMotion dur="57s" begin="-5.30s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.34" fill="#9a8b52" opacity="0.198">
+          <animateMotion dur="57s" begin="-5.48s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.38" fill="#9a8b52" opacity="0.218">
+          <animateMotion dur="57s" begin="-5.66s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.42" fill="#9a8b52" opacity="0.238">
+          <animateMotion dur="57s" begin="-5.84s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.46" fill="#9a8b52" opacity="0.258">
+          <animateMotion dur="57s" begin="-6.02s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.50" fill="#9a8b52" opacity="0.279">
+          <animateMotion dur="57s" begin="-6.20s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.54" fill="#9a8b52" opacity="0.300">
+          <animateMotion dur="57s" begin="-6.38s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.58" fill="#9a8b52" opacity="0.322">
+          <animateMotion dur="57s" begin="-6.56s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.62" fill="#9a8b52" opacity="0.343">
+          <animateMotion dur="57s" begin="-6.74s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.66" fill="#9a8b52" opacity="0.365">
+          <animateMotion dur="57s" begin="-6.92s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.70" fill="#9a8b52" opacity="0.387">
+          <animateMotion dur="57s" begin="-7.10s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.74" fill="#9a8b52" opacity="0.409">
+          <animateMotion dur="57s" begin="-7.28s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.78" fill="#9a8b52" opacity="0.432">
+          <animateMotion dur="57s" begin="-7.46s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.82" fill="#9a8b52" opacity="0.454">
+          <animateMotion dur="57s" begin="-7.64s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.86" fill="#9a8b52" opacity="0.477">
+          <animateMotion dur="57s" begin="-7.82s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="2.30" fill="#9a8b52" opacity="1.000">
+          <animateMotion dur="57s" begin="-8.00s" repeatCount="indefinite">
+            <mpath href="#car-11"/>
+          </animateMotion>
+        </circle>
+      </g>
     </g>
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <circle class="traveler" r="0.94" fill="#3987ac" opacity="0.011">
-        <animateMotion dur="29s" begin="-4.16s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="0.98" fill="#3987ac" opacity="0.024">
-        <animateMotion dur="29s" begin="-4.32s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.02" fill="#3987ac" opacity="0.039">
-        <animateMotion dur="29s" begin="-4.48s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.06" fill="#3987ac" opacity="0.055">
-        <animateMotion dur="29s" begin="-4.64s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.10" fill="#3987ac" opacity="0.072">
-        <animateMotion dur="29s" begin="-4.80s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.14" fill="#3987ac" opacity="0.090">
-        <animateMotion dur="29s" begin="-4.96s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.18" fill="#3987ac" opacity="0.109">
-        <animateMotion dur="29s" begin="-5.12s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.22" fill="#3987ac" opacity="0.127">
-        <animateMotion dur="29s" begin="-5.28s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.26" fill="#3987ac" opacity="0.147">
-        <animateMotion dur="29s" begin="-5.44s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.30" fill="#3987ac" opacity="0.167">
-        <animateMotion dur="29s" begin="-5.60s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.34" fill="#3987ac" opacity="0.187">
-        <animateMotion dur="29s" begin="-5.76s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.38" fill="#3987ac" opacity="0.207">
-        <animateMotion dur="29s" begin="-5.92s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.42" fill="#3987ac" opacity="0.228">
-        <animateMotion dur="29s" begin="-6.08s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.46" fill="#3987ac" opacity="0.249">
-        <animateMotion dur="29s" begin="-6.24s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.50" fill="#3987ac" opacity="0.271">
-        <animateMotion dur="29s" begin="-6.40s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.54" fill="#3987ac" opacity="0.293">
-        <animateMotion dur="29s" begin="-6.56s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.58" fill="#3987ac" opacity="0.315">
-        <animateMotion dur="29s" begin="-6.72s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.62" fill="#3987ac" opacity="0.337">
-        <animateMotion dur="29s" begin="-6.88s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.66" fill="#3987ac" opacity="0.360">
-        <animateMotion dur="29s" begin="-7.04s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.70" fill="#3987ac" opacity="0.383">
-        <animateMotion dur="29s" begin="-7.20s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.74" fill="#3987ac" opacity="0.406">
-        <animateMotion dur="29s" begin="-7.36s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.78" fill="#3987ac" opacity="0.429">
-        <animateMotion dur="29s" begin="-7.52s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.82" fill="#3987ac" opacity="0.452">
-        <animateMotion dur="29s" begin="-7.68s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.86" fill="#3987ac" opacity="0.476">
-        <animateMotion dur="29s" begin="-7.84s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="2.30" fill="#3987ac" opacity="1.000">
-        <animateMotion dur="29s" begin="-8.00s" repeatCount="indefinite">
-          <mpath href="#car-extra-0"/>
-        </animateMotion>
-      </circle>
+      <g class="city-motion-layer">
+        <circle class="traveler" r="0.90" fill="#729a94" opacity="0.010">
+          <animateMotion dur="60s" begin="-37.50s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="0.94" fill="#729a94" opacity="0.023">
+          <animateMotion dur="60s" begin="-37.68s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="0.98" fill="#729a94" opacity="0.037">
+          <animateMotion dur="60s" begin="-37.86s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.02" fill="#729a94" opacity="0.053">
+          <animateMotion dur="60s" begin="-38.04s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.06" fill="#729a94" opacity="0.069">
+          <animateMotion dur="60s" begin="-38.22s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.10" fill="#729a94" opacity="0.086">
+          <animateMotion dur="60s" begin="-38.40s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.14" fill="#729a94" opacity="0.104">
+          <animateMotion dur="60s" begin="-38.58s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.18" fill="#729a94" opacity="0.122">
+          <animateMotion dur="60s" begin="-38.76s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.22" fill="#729a94" opacity="0.140">
+          <animateMotion dur="60s" begin="-38.94s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.26" fill="#729a94" opacity="0.159">
+          <animateMotion dur="60s" begin="-39.12s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.30" fill="#729a94" opacity="0.178">
+          <animateMotion dur="60s" begin="-39.30s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.34" fill="#729a94" opacity="0.198">
+          <animateMotion dur="60s" begin="-39.48s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.38" fill="#729a94" opacity="0.218">
+          <animateMotion dur="60s" begin="-39.66s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.42" fill="#729a94" opacity="0.238">
+          <animateMotion dur="60s" begin="-39.84s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.46" fill="#729a94" opacity="0.258">
+          <animateMotion dur="60s" begin="-40.02s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.50" fill="#729a94" opacity="0.279">
+          <animateMotion dur="60s" begin="-40.20s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.54" fill="#729a94" opacity="0.300">
+          <animateMotion dur="60s" begin="-40.38s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.58" fill="#729a94" opacity="0.322">
+          <animateMotion dur="60s" begin="-40.56s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.62" fill="#729a94" opacity="0.343">
+          <animateMotion dur="60s" begin="-40.74s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.66" fill="#729a94" opacity="0.365">
+          <animateMotion dur="60s" begin="-40.92s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.70" fill="#729a94" opacity="0.387">
+          <animateMotion dur="60s" begin="-41.10s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.74" fill="#729a94" opacity="0.409">
+          <animateMotion dur="60s" begin="-41.28s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.78" fill="#729a94" opacity="0.432">
+          <animateMotion dur="60s" begin="-41.46s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.82" fill="#729a94" opacity="0.454">
+          <animateMotion dur="60s" begin="-41.64s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.86" fill="#729a94" opacity="0.477">
+          <animateMotion dur="60s" begin="-41.82s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="2.30" fill="#729a94" opacity="1.000">
+          <animateMotion dur="60s" begin="-42.00s" repeatCount="indefinite">
+            <mpath href="#car-12"/>
+          </animateMotion>
+        </circle>
+      </g>
     </g>
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <circle class="traveler" r="0.94" fill="#b78d48" opacity="0.011">
-        <animateMotion dur="32s" begin="-7.86s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="0.98" fill="#b78d48" opacity="0.024">
-        <animateMotion dur="32s" begin="-8.02s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.02" fill="#b78d48" opacity="0.039">
-        <animateMotion dur="32s" begin="-8.18s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.06" fill="#b78d48" opacity="0.055">
-        <animateMotion dur="32s" begin="-8.34s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.10" fill="#b78d48" opacity="0.072">
-        <animateMotion dur="32s" begin="-8.50s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.14" fill="#b78d48" opacity="0.090">
-        <animateMotion dur="32s" begin="-8.66s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.18" fill="#b78d48" opacity="0.109">
-        <animateMotion dur="32s" begin="-8.82s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.22" fill="#b78d48" opacity="0.127">
-        <animateMotion dur="32s" begin="-8.98s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.26" fill="#b78d48" opacity="0.147">
-        <animateMotion dur="32s" begin="-9.14s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.30" fill="#b78d48" opacity="0.167">
-        <animateMotion dur="32s" begin="-9.30s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.34" fill="#b78d48" opacity="0.187">
-        <animateMotion dur="32s" begin="-9.46s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.38" fill="#b78d48" opacity="0.207">
-        <animateMotion dur="32s" begin="-9.62s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.42" fill="#b78d48" opacity="0.228">
-        <animateMotion dur="32s" begin="-9.78s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.46" fill="#b78d48" opacity="0.249">
-        <animateMotion dur="32s" begin="-9.94s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.50" fill="#b78d48" opacity="0.271">
-        <animateMotion dur="32s" begin="-10.10s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.54" fill="#b78d48" opacity="0.293">
-        <animateMotion dur="32s" begin="-10.26s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.58" fill="#b78d48" opacity="0.315">
-        <animateMotion dur="32s" begin="-10.42s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.62" fill="#b78d48" opacity="0.337">
-        <animateMotion dur="32s" begin="-10.58s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.66" fill="#b78d48" opacity="0.360">
-        <animateMotion dur="32s" begin="-10.74s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.70" fill="#b78d48" opacity="0.383">
-        <animateMotion dur="32s" begin="-10.90s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.74" fill="#b78d48" opacity="0.406">
-        <animateMotion dur="32s" begin="-11.06s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.78" fill="#b78d48" opacity="0.429">
-        <animateMotion dur="32s" begin="-11.22s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.82" fill="#b78d48" opacity="0.452">
-        <animateMotion dur="32s" begin="-11.38s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.86" fill="#b78d48" opacity="0.476">
-        <animateMotion dur="32s" begin="-11.54s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="2.30" fill="#b78d48" opacity="1.000">
-        <animateMotion dur="32s" begin="-11.70s" repeatCount="indefinite">
-          <mpath href="#car-extra-1"/>
-        </animateMotion>
-      </circle>
+      <g class="city-motion-layer">
+        <circle class="traveler" r="0.94" fill="#3987ac" opacity="0.011">
+          <animateMotion dur="29s" begin="-4.16s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="0.98" fill="#3987ac" opacity="0.024">
+          <animateMotion dur="29s" begin="-4.32s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.02" fill="#3987ac" opacity="0.039">
+          <animateMotion dur="29s" begin="-4.48s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.06" fill="#3987ac" opacity="0.055">
+          <animateMotion dur="29s" begin="-4.64s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.10" fill="#3987ac" opacity="0.072">
+          <animateMotion dur="29s" begin="-4.80s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.14" fill="#3987ac" opacity="0.090">
+          <animateMotion dur="29s" begin="-4.96s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.18" fill="#3987ac" opacity="0.109">
+          <animateMotion dur="29s" begin="-5.12s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.22" fill="#3987ac" opacity="0.127">
+          <animateMotion dur="29s" begin="-5.28s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.26" fill="#3987ac" opacity="0.147">
+          <animateMotion dur="29s" begin="-5.44s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.30" fill="#3987ac" opacity="0.167">
+          <animateMotion dur="29s" begin="-5.60s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.34" fill="#3987ac" opacity="0.187">
+          <animateMotion dur="29s" begin="-5.76s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.38" fill="#3987ac" opacity="0.207">
+          <animateMotion dur="29s" begin="-5.92s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.42" fill="#3987ac" opacity="0.228">
+          <animateMotion dur="29s" begin="-6.08s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.46" fill="#3987ac" opacity="0.249">
+          <animateMotion dur="29s" begin="-6.24s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.50" fill="#3987ac" opacity="0.271">
+          <animateMotion dur="29s" begin="-6.40s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.54" fill="#3987ac" opacity="0.293">
+          <animateMotion dur="29s" begin="-6.56s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.58" fill="#3987ac" opacity="0.315">
+          <animateMotion dur="29s" begin="-6.72s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.62" fill="#3987ac" opacity="0.337">
+          <animateMotion dur="29s" begin="-6.88s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.66" fill="#3987ac" opacity="0.360">
+          <animateMotion dur="29s" begin="-7.04s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.70" fill="#3987ac" opacity="0.383">
+          <animateMotion dur="29s" begin="-7.20s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.74" fill="#3987ac" opacity="0.406">
+          <animateMotion dur="29s" begin="-7.36s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.78" fill="#3987ac" opacity="0.429">
+          <animateMotion dur="29s" begin="-7.52s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.82" fill="#3987ac" opacity="0.452">
+          <animateMotion dur="29s" begin="-7.68s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.86" fill="#3987ac" opacity="0.476">
+          <animateMotion dur="29s" begin="-7.84s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="2.30" fill="#3987ac" opacity="1.000">
+          <animateMotion dur="29s" begin="-8.00s" repeatCount="indefinite">
+            <mpath href="#car-extra-0"/>
+          </animateMotion>
+        </circle>
+      </g>
     </g>
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <circle class="traveler" r="0.94" fill="#398a74" opacity="0.011">
-        <animateMotion dur="35s" begin="-11.56s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="0.98" fill="#398a74" opacity="0.024">
-        <animateMotion dur="35s" begin="-11.72s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.02" fill="#398a74" opacity="0.039">
-        <animateMotion dur="35s" begin="-11.88s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.06" fill="#398a74" opacity="0.055">
-        <animateMotion dur="35s" begin="-12.04s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.10" fill="#398a74" opacity="0.072">
-        <animateMotion dur="35s" begin="-12.20s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.14" fill="#398a74" opacity="0.090">
-        <animateMotion dur="35s" begin="-12.36s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.18" fill="#398a74" opacity="0.109">
-        <animateMotion dur="35s" begin="-12.52s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.22" fill="#398a74" opacity="0.127">
-        <animateMotion dur="35s" begin="-12.68s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.26" fill="#398a74" opacity="0.147">
-        <animateMotion dur="35s" begin="-12.84s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.30" fill="#398a74" opacity="0.167">
-        <animateMotion dur="35s" begin="-13.00s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.34" fill="#398a74" opacity="0.187">
-        <animateMotion dur="35s" begin="-13.16s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.38" fill="#398a74" opacity="0.207">
-        <animateMotion dur="35s" begin="-13.32s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.42" fill="#398a74" opacity="0.228">
-        <animateMotion dur="35s" begin="-13.48s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.46" fill="#398a74" opacity="0.249">
-        <animateMotion dur="35s" begin="-13.64s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.50" fill="#398a74" opacity="0.271">
-        <animateMotion dur="35s" begin="-13.80s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.54" fill="#398a74" opacity="0.293">
-        <animateMotion dur="35s" begin="-13.96s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.58" fill="#398a74" opacity="0.315">
-        <animateMotion dur="35s" begin="-14.12s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.62" fill="#398a74" opacity="0.337">
-        <animateMotion dur="35s" begin="-14.28s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.66" fill="#398a74" opacity="0.360">
-        <animateMotion dur="35s" begin="-14.44s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.70" fill="#398a74" opacity="0.383">
-        <animateMotion dur="35s" begin="-14.60s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.74" fill="#398a74" opacity="0.406">
-        <animateMotion dur="35s" begin="-14.76s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.78" fill="#398a74" opacity="0.429">
-        <animateMotion dur="35s" begin="-14.92s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.82" fill="#398a74" opacity="0.452">
-        <animateMotion dur="35s" begin="-15.08s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.86" fill="#398a74" opacity="0.476">
-        <animateMotion dur="35s" begin="-15.24s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="2.30" fill="#398a74" opacity="1.000">
-        <animateMotion dur="35s" begin="-15.40s" repeatCount="indefinite">
-          <mpath href="#car-extra-2"/>
-        </animateMotion>
-      </circle>
+      <g class="city-motion-layer">
+        <circle class="traveler" r="0.94" fill="#b78d48" opacity="0.011">
+          <animateMotion dur="32s" begin="-7.86s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="0.98" fill="#b78d48" opacity="0.024">
+          <animateMotion dur="32s" begin="-8.02s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.02" fill="#b78d48" opacity="0.039">
+          <animateMotion dur="32s" begin="-8.18s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.06" fill="#b78d48" opacity="0.055">
+          <animateMotion dur="32s" begin="-8.34s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.10" fill="#b78d48" opacity="0.072">
+          <animateMotion dur="32s" begin="-8.50s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.14" fill="#b78d48" opacity="0.090">
+          <animateMotion dur="32s" begin="-8.66s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.18" fill="#b78d48" opacity="0.109">
+          <animateMotion dur="32s" begin="-8.82s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.22" fill="#b78d48" opacity="0.127">
+          <animateMotion dur="32s" begin="-8.98s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.26" fill="#b78d48" opacity="0.147">
+          <animateMotion dur="32s" begin="-9.14s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.30" fill="#b78d48" opacity="0.167">
+          <animateMotion dur="32s" begin="-9.30s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.34" fill="#b78d48" opacity="0.187">
+          <animateMotion dur="32s" begin="-9.46s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.38" fill="#b78d48" opacity="0.207">
+          <animateMotion dur="32s" begin="-9.62s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.42" fill="#b78d48" opacity="0.228">
+          <animateMotion dur="32s" begin="-9.78s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.46" fill="#b78d48" opacity="0.249">
+          <animateMotion dur="32s" begin="-9.94s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.50" fill="#b78d48" opacity="0.271">
+          <animateMotion dur="32s" begin="-10.10s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.54" fill="#b78d48" opacity="0.293">
+          <animateMotion dur="32s" begin="-10.26s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.58" fill="#b78d48" opacity="0.315">
+          <animateMotion dur="32s" begin="-10.42s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.62" fill="#b78d48" opacity="0.337">
+          <animateMotion dur="32s" begin="-10.58s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.66" fill="#b78d48" opacity="0.360">
+          <animateMotion dur="32s" begin="-10.74s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.70" fill="#b78d48" opacity="0.383">
+          <animateMotion dur="32s" begin="-10.90s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.74" fill="#b78d48" opacity="0.406">
+          <animateMotion dur="32s" begin="-11.06s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.78" fill="#b78d48" opacity="0.429">
+          <animateMotion dur="32s" begin="-11.22s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.82" fill="#b78d48" opacity="0.452">
+          <animateMotion dur="32s" begin="-11.38s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.86" fill="#b78d48" opacity="0.476">
+          <animateMotion dur="32s" begin="-11.54s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="2.30" fill="#b78d48" opacity="1.000">
+          <animateMotion dur="32s" begin="-11.70s" repeatCount="indefinite">
+            <mpath href="#car-extra-1"/>
+          </animateMotion>
+        </circle>
+      </g>
     </g>
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <circle class="traveler" r="0.94" fill="#a97468" opacity="0.011">
-        <animateMotion dur="38s" begin="-15.26s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="0.98" fill="#a97468" opacity="0.024">
-        <animateMotion dur="38s" begin="-15.42s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.02" fill="#a97468" opacity="0.039">
-        <animateMotion dur="38s" begin="-15.58s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.06" fill="#a97468" opacity="0.055">
-        <animateMotion dur="38s" begin="-15.74s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.10" fill="#a97468" opacity="0.072">
-        <animateMotion dur="38s" begin="-15.90s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.14" fill="#a97468" opacity="0.090">
-        <animateMotion dur="38s" begin="-16.06s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.18" fill="#a97468" opacity="0.109">
-        <animateMotion dur="38s" begin="-16.22s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.22" fill="#a97468" opacity="0.127">
-        <animateMotion dur="38s" begin="-16.38s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.26" fill="#a97468" opacity="0.147">
-        <animateMotion dur="38s" begin="-16.54s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.30" fill="#a97468" opacity="0.167">
-        <animateMotion dur="38s" begin="-16.70s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.34" fill="#a97468" opacity="0.187">
-        <animateMotion dur="38s" begin="-16.86s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.38" fill="#a97468" opacity="0.207">
-        <animateMotion dur="38s" begin="-17.02s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.42" fill="#a97468" opacity="0.228">
-        <animateMotion dur="38s" begin="-17.18s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.46" fill="#a97468" opacity="0.249">
-        <animateMotion dur="38s" begin="-17.34s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.50" fill="#a97468" opacity="0.271">
-        <animateMotion dur="38s" begin="-17.50s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.54" fill="#a97468" opacity="0.293">
-        <animateMotion dur="38s" begin="-17.66s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.58" fill="#a97468" opacity="0.315">
-        <animateMotion dur="38s" begin="-17.82s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.62" fill="#a97468" opacity="0.337">
-        <animateMotion dur="38s" begin="-17.98s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.66" fill="#a97468" opacity="0.360">
-        <animateMotion dur="38s" begin="-18.14s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.70" fill="#a97468" opacity="0.383">
-        <animateMotion dur="38s" begin="-18.30s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.74" fill="#a97468" opacity="0.406">
-        <animateMotion dur="38s" begin="-18.46s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.78" fill="#a97468" opacity="0.429">
-        <animateMotion dur="38s" begin="-18.62s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.82" fill="#a97468" opacity="0.452">
-        <animateMotion dur="38s" begin="-18.78s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.86" fill="#a97468" opacity="0.476">
-        <animateMotion dur="38s" begin="-18.94s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="2.30" fill="#a97468" opacity="1.000">
-        <animateMotion dur="38s" begin="-19.10s" repeatCount="indefinite">
-          <mpath href="#car-extra-3"/>
-        </animateMotion>
-      </circle>
+      <g class="city-motion-layer">
+        <circle class="traveler" r="0.94" fill="#398a74" opacity="0.011">
+          <animateMotion dur="35s" begin="-11.56s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="0.98" fill="#398a74" opacity="0.024">
+          <animateMotion dur="35s" begin="-11.72s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.02" fill="#398a74" opacity="0.039">
+          <animateMotion dur="35s" begin="-11.88s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.06" fill="#398a74" opacity="0.055">
+          <animateMotion dur="35s" begin="-12.04s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.10" fill="#398a74" opacity="0.072">
+          <animateMotion dur="35s" begin="-12.20s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.14" fill="#398a74" opacity="0.090">
+          <animateMotion dur="35s" begin="-12.36s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.18" fill="#398a74" opacity="0.109">
+          <animateMotion dur="35s" begin="-12.52s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.22" fill="#398a74" opacity="0.127">
+          <animateMotion dur="35s" begin="-12.68s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.26" fill="#398a74" opacity="0.147">
+          <animateMotion dur="35s" begin="-12.84s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.30" fill="#398a74" opacity="0.167">
+          <animateMotion dur="35s" begin="-13.00s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.34" fill="#398a74" opacity="0.187">
+          <animateMotion dur="35s" begin="-13.16s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.38" fill="#398a74" opacity="0.207">
+          <animateMotion dur="35s" begin="-13.32s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.42" fill="#398a74" opacity="0.228">
+          <animateMotion dur="35s" begin="-13.48s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.46" fill="#398a74" opacity="0.249">
+          <animateMotion dur="35s" begin="-13.64s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.50" fill="#398a74" opacity="0.271">
+          <animateMotion dur="35s" begin="-13.80s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.54" fill="#398a74" opacity="0.293">
+          <animateMotion dur="35s" begin="-13.96s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.58" fill="#398a74" opacity="0.315">
+          <animateMotion dur="35s" begin="-14.12s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.62" fill="#398a74" opacity="0.337">
+          <animateMotion dur="35s" begin="-14.28s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.66" fill="#398a74" opacity="0.360">
+          <animateMotion dur="35s" begin="-14.44s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.70" fill="#398a74" opacity="0.383">
+          <animateMotion dur="35s" begin="-14.60s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.74" fill="#398a74" opacity="0.406">
+          <animateMotion dur="35s" begin="-14.76s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.78" fill="#398a74" opacity="0.429">
+          <animateMotion dur="35s" begin="-14.92s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.82" fill="#398a74" opacity="0.452">
+          <animateMotion dur="35s" begin="-15.08s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.86" fill="#398a74" opacity="0.476">
+          <animateMotion dur="35s" begin="-15.24s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="2.30" fill="#398a74" opacity="1.000">
+          <animateMotion dur="35s" begin="-15.40s" repeatCount="indefinite">
+            <mpath href="#car-extra-2"/>
+          </animateMotion>
+        </circle>
+      </g>
     </g>
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <circle class="traveler" r="0.94" fill="#7187af" opacity="0.011">
-        <animateMotion dur="29s" begin="-18.96s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="0.98" fill="#7187af" opacity="0.024">
-        <animateMotion dur="29s" begin="-19.12s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.02" fill="#7187af" opacity="0.039">
-        <animateMotion dur="29s" begin="-19.28s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.06" fill="#7187af" opacity="0.055">
-        <animateMotion dur="29s" begin="-19.44s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.10" fill="#7187af" opacity="0.072">
-        <animateMotion dur="29s" begin="-19.60s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.14" fill="#7187af" opacity="0.090">
-        <animateMotion dur="29s" begin="-19.76s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.18" fill="#7187af" opacity="0.109">
-        <animateMotion dur="29s" begin="-19.92s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.22" fill="#7187af" opacity="0.127">
-        <animateMotion dur="29s" begin="-20.08s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.26" fill="#7187af" opacity="0.147">
-        <animateMotion dur="29s" begin="-20.24s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.30" fill="#7187af" opacity="0.167">
-        <animateMotion dur="29s" begin="-20.40s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.34" fill="#7187af" opacity="0.187">
-        <animateMotion dur="29s" begin="-20.56s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.38" fill="#7187af" opacity="0.207">
-        <animateMotion dur="29s" begin="-20.72s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.42" fill="#7187af" opacity="0.228">
-        <animateMotion dur="29s" begin="-20.88s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.46" fill="#7187af" opacity="0.249">
-        <animateMotion dur="29s" begin="-21.04s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.50" fill="#7187af" opacity="0.271">
-        <animateMotion dur="29s" begin="-21.20s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.54" fill="#7187af" opacity="0.293">
-        <animateMotion dur="29s" begin="-21.36s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.58" fill="#7187af" opacity="0.315">
-        <animateMotion dur="29s" begin="-21.52s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.62" fill="#7187af" opacity="0.337">
-        <animateMotion dur="29s" begin="-21.68s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.66" fill="#7187af" opacity="0.360">
-        <animateMotion dur="29s" begin="-21.84s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.70" fill="#7187af" opacity="0.383">
-        <animateMotion dur="29s" begin="-22.00s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.74" fill="#7187af" opacity="0.406">
-        <animateMotion dur="29s" begin="-22.16s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.78" fill="#7187af" opacity="0.429">
-        <animateMotion dur="29s" begin="-22.32s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.82" fill="#7187af" opacity="0.452">
-        <animateMotion dur="29s" begin="-22.48s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.86" fill="#7187af" opacity="0.476">
-        <animateMotion dur="29s" begin="-22.64s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="2.30" fill="#7187af" opacity="1.000">
-        <animateMotion dur="29s" begin="-22.80s" repeatCount="indefinite">
-          <mpath href="#car-extra-4"/>
-        </animateMotion>
-      </circle>
+      <g class="city-motion-layer">
+        <circle class="traveler" r="0.94" fill="#a97468" opacity="0.011">
+          <animateMotion dur="38s" begin="-15.26s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="0.98" fill="#a97468" opacity="0.024">
+          <animateMotion dur="38s" begin="-15.42s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.02" fill="#a97468" opacity="0.039">
+          <animateMotion dur="38s" begin="-15.58s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.06" fill="#a97468" opacity="0.055">
+          <animateMotion dur="38s" begin="-15.74s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.10" fill="#a97468" opacity="0.072">
+          <animateMotion dur="38s" begin="-15.90s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.14" fill="#a97468" opacity="0.090">
+          <animateMotion dur="38s" begin="-16.06s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.18" fill="#a97468" opacity="0.109">
+          <animateMotion dur="38s" begin="-16.22s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.22" fill="#a97468" opacity="0.127">
+          <animateMotion dur="38s" begin="-16.38s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.26" fill="#a97468" opacity="0.147">
+          <animateMotion dur="38s" begin="-16.54s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.30" fill="#a97468" opacity="0.167">
+          <animateMotion dur="38s" begin="-16.70s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.34" fill="#a97468" opacity="0.187">
+          <animateMotion dur="38s" begin="-16.86s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.38" fill="#a97468" opacity="0.207">
+          <animateMotion dur="38s" begin="-17.02s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.42" fill="#a97468" opacity="0.228">
+          <animateMotion dur="38s" begin="-17.18s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.46" fill="#a97468" opacity="0.249">
+          <animateMotion dur="38s" begin="-17.34s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.50" fill="#a97468" opacity="0.271">
+          <animateMotion dur="38s" begin="-17.50s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.54" fill="#a97468" opacity="0.293">
+          <animateMotion dur="38s" begin="-17.66s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.58" fill="#a97468" opacity="0.315">
+          <animateMotion dur="38s" begin="-17.82s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.62" fill="#a97468" opacity="0.337">
+          <animateMotion dur="38s" begin="-17.98s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.66" fill="#a97468" opacity="0.360">
+          <animateMotion dur="38s" begin="-18.14s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.70" fill="#a97468" opacity="0.383">
+          <animateMotion dur="38s" begin="-18.30s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.74" fill="#a97468" opacity="0.406">
+          <animateMotion dur="38s" begin="-18.46s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.78" fill="#a97468" opacity="0.429">
+          <animateMotion dur="38s" begin="-18.62s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.82" fill="#a97468" opacity="0.452">
+          <animateMotion dur="38s" begin="-18.78s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.86" fill="#a97468" opacity="0.476">
+          <animateMotion dur="38s" begin="-18.94s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="2.30" fill="#a97468" opacity="1.000">
+          <animateMotion dur="38s" begin="-19.10s" repeatCount="indefinite">
+            <mpath href="#car-extra-3"/>
+          </animateMotion>
+        </circle>
+      </g>
     </g>
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <circle class="traveler" r="0.94" fill="#729a94" opacity="0.011">
-        <animateMotion dur="32s" begin="-22.66s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="0.98" fill="#729a94" opacity="0.024">
-        <animateMotion dur="32s" begin="-22.82s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.02" fill="#729a94" opacity="0.039">
-        <animateMotion dur="32s" begin="-22.98s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.06" fill="#729a94" opacity="0.055">
-        <animateMotion dur="32s" begin="-23.14s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.10" fill="#729a94" opacity="0.072">
-        <animateMotion dur="32s" begin="-23.30s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.14" fill="#729a94" opacity="0.090">
-        <animateMotion dur="32s" begin="-23.46s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.18" fill="#729a94" opacity="0.109">
-        <animateMotion dur="32s" begin="-23.62s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.22" fill="#729a94" opacity="0.127">
-        <animateMotion dur="32s" begin="-23.78s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.26" fill="#729a94" opacity="0.147">
-        <animateMotion dur="32s" begin="-23.94s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.30" fill="#729a94" opacity="0.167">
-        <animateMotion dur="32s" begin="-24.10s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.34" fill="#729a94" opacity="0.187">
-        <animateMotion dur="32s" begin="-24.26s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.38" fill="#729a94" opacity="0.207">
-        <animateMotion dur="32s" begin="-24.42s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.42" fill="#729a94" opacity="0.228">
-        <animateMotion dur="32s" begin="-24.58s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.46" fill="#729a94" opacity="0.249">
-        <animateMotion dur="32s" begin="-24.74s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.50" fill="#729a94" opacity="0.271">
-        <animateMotion dur="32s" begin="-24.90s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.54" fill="#729a94" opacity="0.293">
-        <animateMotion dur="32s" begin="-25.06s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.58" fill="#729a94" opacity="0.315">
-        <animateMotion dur="32s" begin="-25.22s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.62" fill="#729a94" opacity="0.337">
-        <animateMotion dur="32s" begin="-25.38s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.66" fill="#729a94" opacity="0.360">
-        <animateMotion dur="32s" begin="-25.54s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.70" fill="#729a94" opacity="0.383">
-        <animateMotion dur="32s" begin="-25.70s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.74" fill="#729a94" opacity="0.406">
-        <animateMotion dur="32s" begin="-25.86s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.78" fill="#729a94" opacity="0.429">
-        <animateMotion dur="32s" begin="-26.02s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.82" fill="#729a94" opacity="0.452">
-        <animateMotion dur="32s" begin="-26.18s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.86" fill="#729a94" opacity="0.476">
-        <animateMotion dur="32s" begin="-26.34s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="2.30" fill="#729a94" opacity="1.000">
-        <animateMotion dur="32s" begin="-26.50s" repeatCount="indefinite">
-          <mpath href="#car-extra-5"/>
-        </animateMotion>
-      </circle>
+      <g class="city-motion-layer">
+        <circle class="traveler" r="0.94" fill="#7187af" opacity="0.011">
+          <animateMotion dur="29s" begin="-18.96s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="0.98" fill="#7187af" opacity="0.024">
+          <animateMotion dur="29s" begin="-19.12s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.02" fill="#7187af" opacity="0.039">
+          <animateMotion dur="29s" begin="-19.28s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.06" fill="#7187af" opacity="0.055">
+          <animateMotion dur="29s" begin="-19.44s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.10" fill="#7187af" opacity="0.072">
+          <animateMotion dur="29s" begin="-19.60s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.14" fill="#7187af" opacity="0.090">
+          <animateMotion dur="29s" begin="-19.76s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.18" fill="#7187af" opacity="0.109">
+          <animateMotion dur="29s" begin="-19.92s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.22" fill="#7187af" opacity="0.127">
+          <animateMotion dur="29s" begin="-20.08s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.26" fill="#7187af" opacity="0.147">
+          <animateMotion dur="29s" begin="-20.24s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.30" fill="#7187af" opacity="0.167">
+          <animateMotion dur="29s" begin="-20.40s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.34" fill="#7187af" opacity="0.187">
+          <animateMotion dur="29s" begin="-20.56s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.38" fill="#7187af" opacity="0.207">
+          <animateMotion dur="29s" begin="-20.72s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.42" fill="#7187af" opacity="0.228">
+          <animateMotion dur="29s" begin="-20.88s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.46" fill="#7187af" opacity="0.249">
+          <animateMotion dur="29s" begin="-21.04s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.50" fill="#7187af" opacity="0.271">
+          <animateMotion dur="29s" begin="-21.20s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.54" fill="#7187af" opacity="0.293">
+          <animateMotion dur="29s" begin="-21.36s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.58" fill="#7187af" opacity="0.315">
+          <animateMotion dur="29s" begin="-21.52s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.62" fill="#7187af" opacity="0.337">
+          <animateMotion dur="29s" begin="-21.68s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.66" fill="#7187af" opacity="0.360">
+          <animateMotion dur="29s" begin="-21.84s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.70" fill="#7187af" opacity="0.383">
+          <animateMotion dur="29s" begin="-22.00s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.74" fill="#7187af" opacity="0.406">
+          <animateMotion dur="29s" begin="-22.16s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.78" fill="#7187af" opacity="0.429">
+          <animateMotion dur="29s" begin="-22.32s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.82" fill="#7187af" opacity="0.452">
+          <animateMotion dur="29s" begin="-22.48s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.86" fill="#7187af" opacity="0.476">
+          <animateMotion dur="29s" begin="-22.64s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="2.30" fill="#7187af" opacity="1.000">
+          <animateMotion dur="29s" begin="-22.80s" repeatCount="indefinite">
+            <mpath href="#car-extra-4"/>
+          </animateMotion>
+        </circle>
+      </g>
     </g>
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <circle class="traveler" r="0.94" fill="#3987ac" opacity="0.011">
-        <animateMotion dur="35s" begin="-26.36s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="0.98" fill="#3987ac" opacity="0.024">
-        <animateMotion dur="35s" begin="-26.52s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.02" fill="#3987ac" opacity="0.039">
-        <animateMotion dur="35s" begin="-26.68s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.06" fill="#3987ac" opacity="0.055">
-        <animateMotion dur="35s" begin="-26.84s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.10" fill="#3987ac" opacity="0.072">
-        <animateMotion dur="35s" begin="-27.00s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.14" fill="#3987ac" opacity="0.090">
-        <animateMotion dur="35s" begin="-27.16s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.18" fill="#3987ac" opacity="0.109">
-        <animateMotion dur="35s" begin="-27.32s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.22" fill="#3987ac" opacity="0.127">
-        <animateMotion dur="35s" begin="-27.48s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.26" fill="#3987ac" opacity="0.147">
-        <animateMotion dur="35s" begin="-27.64s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.30" fill="#3987ac" opacity="0.167">
-        <animateMotion dur="35s" begin="-27.80s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.34" fill="#3987ac" opacity="0.187">
-        <animateMotion dur="35s" begin="-27.96s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.38" fill="#3987ac" opacity="0.207">
-        <animateMotion dur="35s" begin="-28.12s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.42" fill="#3987ac" opacity="0.228">
-        <animateMotion dur="35s" begin="-28.28s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.46" fill="#3987ac" opacity="0.249">
-        <animateMotion dur="35s" begin="-28.44s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.50" fill="#3987ac" opacity="0.271">
-        <animateMotion dur="35s" begin="-28.60s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.54" fill="#3987ac" opacity="0.293">
-        <animateMotion dur="35s" begin="-28.76s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.58" fill="#3987ac" opacity="0.315">
-        <animateMotion dur="35s" begin="-28.92s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.62" fill="#3987ac" opacity="0.337">
-        <animateMotion dur="35s" begin="-29.08s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.66" fill="#3987ac" opacity="0.360">
-        <animateMotion dur="35s" begin="-29.24s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.70" fill="#3987ac" opacity="0.383">
-        <animateMotion dur="35s" begin="-29.40s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.74" fill="#3987ac" opacity="0.406">
-        <animateMotion dur="35s" begin="-29.56s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.78" fill="#3987ac" opacity="0.429">
-        <animateMotion dur="35s" begin="-29.72s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.82" fill="#3987ac" opacity="0.452">
-        <animateMotion dur="35s" begin="-29.88s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.86" fill="#3987ac" opacity="0.476">
-        <animateMotion dur="35s" begin="-30.04s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="2.30" fill="#3987ac" opacity="1.000">
-        <animateMotion dur="35s" begin="-30.20s" repeatCount="indefinite">
-          <mpath href="#car-extra-6"/>
-        </animateMotion>
-      </circle>
+      <g class="city-motion-layer">
+        <circle class="traveler" r="0.94" fill="#729a94" opacity="0.011">
+          <animateMotion dur="32s" begin="-22.66s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="0.98" fill="#729a94" opacity="0.024">
+          <animateMotion dur="32s" begin="-22.82s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.02" fill="#729a94" opacity="0.039">
+          <animateMotion dur="32s" begin="-22.98s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.06" fill="#729a94" opacity="0.055">
+          <animateMotion dur="32s" begin="-23.14s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.10" fill="#729a94" opacity="0.072">
+          <animateMotion dur="32s" begin="-23.30s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.14" fill="#729a94" opacity="0.090">
+          <animateMotion dur="32s" begin="-23.46s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.18" fill="#729a94" opacity="0.109">
+          <animateMotion dur="32s" begin="-23.62s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.22" fill="#729a94" opacity="0.127">
+          <animateMotion dur="32s" begin="-23.78s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.26" fill="#729a94" opacity="0.147">
+          <animateMotion dur="32s" begin="-23.94s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.30" fill="#729a94" opacity="0.167">
+          <animateMotion dur="32s" begin="-24.10s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.34" fill="#729a94" opacity="0.187">
+          <animateMotion dur="32s" begin="-24.26s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.38" fill="#729a94" opacity="0.207">
+          <animateMotion dur="32s" begin="-24.42s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.42" fill="#729a94" opacity="0.228">
+          <animateMotion dur="32s" begin="-24.58s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.46" fill="#729a94" opacity="0.249">
+          <animateMotion dur="32s" begin="-24.74s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.50" fill="#729a94" opacity="0.271">
+          <animateMotion dur="32s" begin="-24.90s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.54" fill="#729a94" opacity="0.293">
+          <animateMotion dur="32s" begin="-25.06s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.58" fill="#729a94" opacity="0.315">
+          <animateMotion dur="32s" begin="-25.22s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.62" fill="#729a94" opacity="0.337">
+          <animateMotion dur="32s" begin="-25.38s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.66" fill="#729a94" opacity="0.360">
+          <animateMotion dur="32s" begin="-25.54s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.70" fill="#729a94" opacity="0.383">
+          <animateMotion dur="32s" begin="-25.70s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.74" fill="#729a94" opacity="0.406">
+          <animateMotion dur="32s" begin="-25.86s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.78" fill="#729a94" opacity="0.429">
+          <animateMotion dur="32s" begin="-26.02s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.82" fill="#729a94" opacity="0.452">
+          <animateMotion dur="32s" begin="-26.18s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.86" fill="#729a94" opacity="0.476">
+          <animateMotion dur="32s" begin="-26.34s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="2.30" fill="#729a94" opacity="1.000">
+          <animateMotion dur="32s" begin="-26.50s" repeatCount="indefinite">
+            <mpath href="#car-extra-5"/>
+          </animateMotion>
+        </circle>
+      </g>
     </g>
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <circle class="traveler" r="0.94" fill="#b78d48" opacity="0.011">
-        <animateMotion dur="38s" begin="-30.06s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="0.98" fill="#b78d48" opacity="0.024">
-        <animateMotion dur="38s" begin="-30.22s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.02" fill="#b78d48" opacity="0.039">
-        <animateMotion dur="38s" begin="-30.38s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.06" fill="#b78d48" opacity="0.055">
-        <animateMotion dur="38s" begin="-30.54s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.10" fill="#b78d48" opacity="0.072">
-        <animateMotion dur="38s" begin="-30.70s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.14" fill="#b78d48" opacity="0.090">
-        <animateMotion dur="38s" begin="-30.86s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.18" fill="#b78d48" opacity="0.109">
-        <animateMotion dur="38s" begin="-31.02s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.22" fill="#b78d48" opacity="0.127">
-        <animateMotion dur="38s" begin="-31.18s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.26" fill="#b78d48" opacity="0.147">
-        <animateMotion dur="38s" begin="-31.34s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.30" fill="#b78d48" opacity="0.167">
-        <animateMotion dur="38s" begin="-31.50s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.34" fill="#b78d48" opacity="0.187">
-        <animateMotion dur="38s" begin="-31.66s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.38" fill="#b78d48" opacity="0.207">
-        <animateMotion dur="38s" begin="-31.82s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.42" fill="#b78d48" opacity="0.228">
-        <animateMotion dur="38s" begin="-31.98s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.46" fill="#b78d48" opacity="0.249">
-        <animateMotion dur="38s" begin="-32.14s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.50" fill="#b78d48" opacity="0.271">
-        <animateMotion dur="38s" begin="-32.30s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.54" fill="#b78d48" opacity="0.293">
-        <animateMotion dur="38s" begin="-32.46s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.58" fill="#b78d48" opacity="0.315">
-        <animateMotion dur="38s" begin="-32.62s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.62" fill="#b78d48" opacity="0.337">
-        <animateMotion dur="38s" begin="-32.78s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.66" fill="#b78d48" opacity="0.360">
-        <animateMotion dur="38s" begin="-32.94s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.70" fill="#b78d48" opacity="0.383">
-        <animateMotion dur="38s" begin="-33.10s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.74" fill="#b78d48" opacity="0.406">
-        <animateMotion dur="38s" begin="-33.26s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.78" fill="#b78d48" opacity="0.429">
-        <animateMotion dur="38s" begin="-33.42s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.82" fill="#b78d48" opacity="0.452">
-        <animateMotion dur="38s" begin="-33.58s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.86" fill="#b78d48" opacity="0.476">
-        <animateMotion dur="38s" begin="-33.74s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="2.30" fill="#b78d48" opacity="1.000">
-        <animateMotion dur="38s" begin="-33.90s" repeatCount="indefinite">
-          <mpath href="#car-extra-7"/>
-        </animateMotion>
-      </circle>
+      <g class="city-motion-layer">
+        <circle class="traveler" r="0.94" fill="#3987ac" opacity="0.011">
+          <animateMotion dur="35s" begin="-26.36s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="0.98" fill="#3987ac" opacity="0.024">
+          <animateMotion dur="35s" begin="-26.52s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.02" fill="#3987ac" opacity="0.039">
+          <animateMotion dur="35s" begin="-26.68s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.06" fill="#3987ac" opacity="0.055">
+          <animateMotion dur="35s" begin="-26.84s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.10" fill="#3987ac" opacity="0.072">
+          <animateMotion dur="35s" begin="-27.00s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.14" fill="#3987ac" opacity="0.090">
+          <animateMotion dur="35s" begin="-27.16s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.18" fill="#3987ac" opacity="0.109">
+          <animateMotion dur="35s" begin="-27.32s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.22" fill="#3987ac" opacity="0.127">
+          <animateMotion dur="35s" begin="-27.48s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.26" fill="#3987ac" opacity="0.147">
+          <animateMotion dur="35s" begin="-27.64s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.30" fill="#3987ac" opacity="0.167">
+          <animateMotion dur="35s" begin="-27.80s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.34" fill="#3987ac" opacity="0.187">
+          <animateMotion dur="35s" begin="-27.96s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.38" fill="#3987ac" opacity="0.207">
+          <animateMotion dur="35s" begin="-28.12s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.42" fill="#3987ac" opacity="0.228">
+          <animateMotion dur="35s" begin="-28.28s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.46" fill="#3987ac" opacity="0.249">
+          <animateMotion dur="35s" begin="-28.44s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.50" fill="#3987ac" opacity="0.271">
+          <animateMotion dur="35s" begin="-28.60s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.54" fill="#3987ac" opacity="0.293">
+          <animateMotion dur="35s" begin="-28.76s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.58" fill="#3987ac" opacity="0.315">
+          <animateMotion dur="35s" begin="-28.92s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.62" fill="#3987ac" opacity="0.337">
+          <animateMotion dur="35s" begin="-29.08s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.66" fill="#3987ac" opacity="0.360">
+          <animateMotion dur="35s" begin="-29.24s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.70" fill="#3987ac" opacity="0.383">
+          <animateMotion dur="35s" begin="-29.40s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.74" fill="#3987ac" opacity="0.406">
+          <animateMotion dur="35s" begin="-29.56s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.78" fill="#3987ac" opacity="0.429">
+          <animateMotion dur="35s" begin="-29.72s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.82" fill="#3987ac" opacity="0.452">
+          <animateMotion dur="35s" begin="-29.88s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.86" fill="#3987ac" opacity="0.476">
+          <animateMotion dur="35s" begin="-30.04s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="2.30" fill="#3987ac" opacity="1.000">
+          <animateMotion dur="35s" begin="-30.20s" repeatCount="indefinite">
+            <mpath href="#car-extra-6"/>
+          </animateMotion>
+        </circle>
+      </g>
     </g>
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <circle class="traveler" r="0.94" fill="#398a74" opacity="0.011">
-        <animateMotion dur="29s" begin="-33.76s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="0.98" fill="#398a74" opacity="0.024">
-        <animateMotion dur="29s" begin="-33.92s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.02" fill="#398a74" opacity="0.039">
-        <animateMotion dur="29s" begin="-34.08s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.06" fill="#398a74" opacity="0.055">
-        <animateMotion dur="29s" begin="-34.24s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.10" fill="#398a74" opacity="0.072">
-        <animateMotion dur="29s" begin="-34.40s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.14" fill="#398a74" opacity="0.090">
-        <animateMotion dur="29s" begin="-34.56s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.18" fill="#398a74" opacity="0.109">
-        <animateMotion dur="29s" begin="-34.72s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.22" fill="#398a74" opacity="0.127">
-        <animateMotion dur="29s" begin="-34.88s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.26" fill="#398a74" opacity="0.147">
-        <animateMotion dur="29s" begin="-35.04s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.30" fill="#398a74" opacity="0.167">
-        <animateMotion dur="29s" begin="-35.20s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.34" fill="#398a74" opacity="0.187">
-        <animateMotion dur="29s" begin="-35.36s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.38" fill="#398a74" opacity="0.207">
-        <animateMotion dur="29s" begin="-35.52s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.42" fill="#398a74" opacity="0.228">
-        <animateMotion dur="29s" begin="-35.68s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.46" fill="#398a74" opacity="0.249">
-        <animateMotion dur="29s" begin="-35.84s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.50" fill="#398a74" opacity="0.271">
-        <animateMotion dur="29s" begin="-36.00s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.54" fill="#398a74" opacity="0.293">
-        <animateMotion dur="29s" begin="-36.16s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.58" fill="#398a74" opacity="0.315">
-        <animateMotion dur="29s" begin="-36.32s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.62" fill="#398a74" opacity="0.337">
-        <animateMotion dur="29s" begin="-36.48s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.66" fill="#398a74" opacity="0.360">
-        <animateMotion dur="29s" begin="-36.64s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.70" fill="#398a74" opacity="0.383">
-        <animateMotion dur="29s" begin="-36.80s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.74" fill="#398a74" opacity="0.406">
-        <animateMotion dur="29s" begin="-36.96s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.78" fill="#398a74" opacity="0.429">
-        <animateMotion dur="29s" begin="-37.12s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.82" fill="#398a74" opacity="0.452">
-        <animateMotion dur="29s" begin="-37.28s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.86" fill="#398a74" opacity="0.476">
-        <animateMotion dur="29s" begin="-37.44s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="2.30" fill="#398a74" opacity="1.000">
-        <animateMotion dur="29s" begin="-37.60s" repeatCount="indefinite">
-          <mpath href="#car-extra-8"/>
-        </animateMotion>
-      </circle>
+      <g class="city-motion-layer">
+        <circle class="traveler" r="0.94" fill="#b78d48" opacity="0.011">
+          <animateMotion dur="38s" begin="-30.06s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="0.98" fill="#b78d48" opacity="0.024">
+          <animateMotion dur="38s" begin="-30.22s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.02" fill="#b78d48" opacity="0.039">
+          <animateMotion dur="38s" begin="-30.38s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.06" fill="#b78d48" opacity="0.055">
+          <animateMotion dur="38s" begin="-30.54s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.10" fill="#b78d48" opacity="0.072">
+          <animateMotion dur="38s" begin="-30.70s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.14" fill="#b78d48" opacity="0.090">
+          <animateMotion dur="38s" begin="-30.86s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.18" fill="#b78d48" opacity="0.109">
+          <animateMotion dur="38s" begin="-31.02s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.22" fill="#b78d48" opacity="0.127">
+          <animateMotion dur="38s" begin="-31.18s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.26" fill="#b78d48" opacity="0.147">
+          <animateMotion dur="38s" begin="-31.34s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.30" fill="#b78d48" opacity="0.167">
+          <animateMotion dur="38s" begin="-31.50s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.34" fill="#b78d48" opacity="0.187">
+          <animateMotion dur="38s" begin="-31.66s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.38" fill="#b78d48" opacity="0.207">
+          <animateMotion dur="38s" begin="-31.82s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.42" fill="#b78d48" opacity="0.228">
+          <animateMotion dur="38s" begin="-31.98s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.46" fill="#b78d48" opacity="0.249">
+          <animateMotion dur="38s" begin="-32.14s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.50" fill="#b78d48" opacity="0.271">
+          <animateMotion dur="38s" begin="-32.30s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.54" fill="#b78d48" opacity="0.293">
+          <animateMotion dur="38s" begin="-32.46s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.58" fill="#b78d48" opacity="0.315">
+          <animateMotion dur="38s" begin="-32.62s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.62" fill="#b78d48" opacity="0.337">
+          <animateMotion dur="38s" begin="-32.78s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.66" fill="#b78d48" opacity="0.360">
+          <animateMotion dur="38s" begin="-32.94s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.70" fill="#b78d48" opacity="0.383">
+          <animateMotion dur="38s" begin="-33.10s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.74" fill="#b78d48" opacity="0.406">
+          <animateMotion dur="38s" begin="-33.26s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.78" fill="#b78d48" opacity="0.429">
+          <animateMotion dur="38s" begin="-33.42s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.82" fill="#b78d48" opacity="0.452">
+          <animateMotion dur="38s" begin="-33.58s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.86" fill="#b78d48" opacity="0.476">
+          <animateMotion dur="38s" begin="-33.74s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="2.30" fill="#b78d48" opacity="1.000">
+          <animateMotion dur="38s" begin="-33.90s" repeatCount="indefinite">
+            <mpath href="#car-extra-7"/>
+          </animateMotion>
+        </circle>
+      </g>
     </g>
   </g>
   <g clip-path="url(#city-cutout)">
     <g mask="url(#ground-visibility)">
-      <circle class="traveler" r="0.94" fill="#a97468" opacity="0.011">
-        <animateMotion dur="32s" begin="-37.46s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="0.98" fill="#a97468" opacity="0.024">
-        <animateMotion dur="32s" begin="-37.62s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.02" fill="#a97468" opacity="0.039">
-        <animateMotion dur="32s" begin="-37.78s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.06" fill="#a97468" opacity="0.055">
-        <animateMotion dur="32s" begin="-37.94s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.10" fill="#a97468" opacity="0.072">
-        <animateMotion dur="32s" begin="-38.10s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.14" fill="#a97468" opacity="0.090">
-        <animateMotion dur="32s" begin="-38.26s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.18" fill="#a97468" opacity="0.109">
-        <animateMotion dur="32s" begin="-38.42s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.22" fill="#a97468" opacity="0.127">
-        <animateMotion dur="32s" begin="-38.58s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.26" fill="#a97468" opacity="0.147">
-        <animateMotion dur="32s" begin="-38.74s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.30" fill="#a97468" opacity="0.167">
-        <animateMotion dur="32s" begin="-38.90s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.34" fill="#a97468" opacity="0.187">
-        <animateMotion dur="32s" begin="-39.06s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.38" fill="#a97468" opacity="0.207">
-        <animateMotion dur="32s" begin="-39.22s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.42" fill="#a97468" opacity="0.228">
-        <animateMotion dur="32s" begin="-39.38s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.46" fill="#a97468" opacity="0.249">
-        <animateMotion dur="32s" begin="-39.54s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.50" fill="#a97468" opacity="0.271">
-        <animateMotion dur="32s" begin="-39.70s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.54" fill="#a97468" opacity="0.293">
-        <animateMotion dur="32s" begin="-39.86s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.58" fill="#a97468" opacity="0.315">
-        <animateMotion dur="32s" begin="-40.02s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.62" fill="#a97468" opacity="0.337">
-        <animateMotion dur="32s" begin="-40.18s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.66" fill="#a97468" opacity="0.360">
-        <animateMotion dur="32s" begin="-40.34s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.70" fill="#a97468" opacity="0.383">
-        <animateMotion dur="32s" begin="-40.50s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.74" fill="#a97468" opacity="0.406">
-        <animateMotion dur="32s" begin="-40.66s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.78" fill="#a97468" opacity="0.429">
-        <animateMotion dur="32s" begin="-40.82s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.82" fill="#a97468" opacity="0.452">
-        <animateMotion dur="32s" begin="-40.98s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="1.86" fill="#a97468" opacity="0.476">
-        <animateMotion dur="32s" begin="-41.14s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
-      <circle class="traveler" r="2.30" fill="#a97468" opacity="1.000">
-        <animateMotion dur="32s" begin="-41.30s" repeatCount="indefinite">
-          <mpath href="#car-extra-9"/>
-        </animateMotion>
-      </circle>
+      <g class="city-motion-layer">
+        <circle class="traveler" r="0.94" fill="#398a74" opacity="0.011">
+          <animateMotion dur="29s" begin="-33.76s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="0.98" fill="#398a74" opacity="0.024">
+          <animateMotion dur="29s" begin="-33.92s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.02" fill="#398a74" opacity="0.039">
+          <animateMotion dur="29s" begin="-34.08s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.06" fill="#398a74" opacity="0.055">
+          <animateMotion dur="29s" begin="-34.24s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.10" fill="#398a74" opacity="0.072">
+          <animateMotion dur="29s" begin="-34.40s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.14" fill="#398a74" opacity="0.090">
+          <animateMotion dur="29s" begin="-34.56s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.18" fill="#398a74" opacity="0.109">
+          <animateMotion dur="29s" begin="-34.72s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.22" fill="#398a74" opacity="0.127">
+          <animateMotion dur="29s" begin="-34.88s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.26" fill="#398a74" opacity="0.147">
+          <animateMotion dur="29s" begin="-35.04s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.30" fill="#398a74" opacity="0.167">
+          <animateMotion dur="29s" begin="-35.20s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.34" fill="#398a74" opacity="0.187">
+          <animateMotion dur="29s" begin="-35.36s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.38" fill="#398a74" opacity="0.207">
+          <animateMotion dur="29s" begin="-35.52s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.42" fill="#398a74" opacity="0.228">
+          <animateMotion dur="29s" begin="-35.68s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.46" fill="#398a74" opacity="0.249">
+          <animateMotion dur="29s" begin="-35.84s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.50" fill="#398a74" opacity="0.271">
+          <animateMotion dur="29s" begin="-36.00s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.54" fill="#398a74" opacity="0.293">
+          <animateMotion dur="29s" begin="-36.16s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.58" fill="#398a74" opacity="0.315">
+          <animateMotion dur="29s" begin="-36.32s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.62" fill="#398a74" opacity="0.337">
+          <animateMotion dur="29s" begin="-36.48s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.66" fill="#398a74" opacity="0.360">
+          <animateMotion dur="29s" begin="-36.64s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.70" fill="#398a74" opacity="0.383">
+          <animateMotion dur="29s" begin="-36.80s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.74" fill="#398a74" opacity="0.406">
+          <animateMotion dur="29s" begin="-36.96s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.78" fill="#398a74" opacity="0.429">
+          <animateMotion dur="29s" begin="-37.12s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.82" fill="#398a74" opacity="0.452">
+          <animateMotion dur="29s" begin="-37.28s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.86" fill="#398a74" opacity="0.476">
+          <animateMotion dur="29s" begin="-37.44s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="2.30" fill="#398a74" opacity="1.000">
+          <animateMotion dur="29s" begin="-37.60s" repeatCount="indefinite">
+            <mpath href="#car-extra-8"/>
+          </animateMotion>
+        </circle>
+      </g>
+    </g>
+  </g>
+  <g clip-path="url(#city-cutout)">
+    <g mask="url(#ground-visibility)">
+      <g class="city-motion-layer">
+        <circle class="traveler" r="0.94" fill="#a97468" opacity="0.011">
+          <animateMotion dur="32s" begin="-37.46s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="0.98" fill="#a97468" opacity="0.024">
+          <animateMotion dur="32s" begin="-37.62s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.02" fill="#a97468" opacity="0.039">
+          <animateMotion dur="32s" begin="-37.78s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.06" fill="#a97468" opacity="0.055">
+          <animateMotion dur="32s" begin="-37.94s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.10" fill="#a97468" opacity="0.072">
+          <animateMotion dur="32s" begin="-38.10s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.14" fill="#a97468" opacity="0.090">
+          <animateMotion dur="32s" begin="-38.26s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.18" fill="#a97468" opacity="0.109">
+          <animateMotion dur="32s" begin="-38.42s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.22" fill="#a97468" opacity="0.127">
+          <animateMotion dur="32s" begin="-38.58s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.26" fill="#a97468" opacity="0.147">
+          <animateMotion dur="32s" begin="-38.74s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.30" fill="#a97468" opacity="0.167">
+          <animateMotion dur="32s" begin="-38.90s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.34" fill="#a97468" opacity="0.187">
+          <animateMotion dur="32s" begin="-39.06s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.38" fill="#a97468" opacity="0.207">
+          <animateMotion dur="32s" begin="-39.22s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.42" fill="#a97468" opacity="0.228">
+          <animateMotion dur="32s" begin="-39.38s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.46" fill="#a97468" opacity="0.249">
+          <animateMotion dur="32s" begin="-39.54s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.50" fill="#a97468" opacity="0.271">
+          <animateMotion dur="32s" begin="-39.70s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.54" fill="#a97468" opacity="0.293">
+          <animateMotion dur="32s" begin="-39.86s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.58" fill="#a97468" opacity="0.315">
+          <animateMotion dur="32s" begin="-40.02s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.62" fill="#a97468" opacity="0.337">
+          <animateMotion dur="32s" begin="-40.18s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.66" fill="#a97468" opacity="0.360">
+          <animateMotion dur="32s" begin="-40.34s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.70" fill="#a97468" opacity="0.383">
+          <animateMotion dur="32s" begin="-40.50s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.74" fill="#a97468" opacity="0.406">
+          <animateMotion dur="32s" begin="-40.66s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.78" fill="#a97468" opacity="0.429">
+          <animateMotion dur="32s" begin="-40.82s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.82" fill="#a97468" opacity="0.452">
+          <animateMotion dur="32s" begin="-40.98s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="1.86" fill="#a97468" opacity="0.476">
+          <animateMotion dur="32s" begin="-41.14s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+        <circle class="traveler" r="2.30" fill="#a97468" opacity="1.000">
+          <animateMotion dur="32s" begin="-41.30s" repeatCount="indefinite">
+            <mpath href="#car-extra-9"/>
+          </animateMotion>
+        </circle>
+      </g>
     </g>
   </g>
 </svg>
