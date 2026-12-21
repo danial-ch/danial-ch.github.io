@@ -3,7 +3,7 @@
   <style>
     /* Keep the city visible; reveal traffic after the initial rendering settles. */
     .city-motion-layer {
-      animation: city-motion-arrive 350ms ease-out 500ms backwards;
+      animation: city-motion-arrive 350ms ease-out 1000ms backwards;
     }
     @keyframes city-motion-arrive {
       from { opacity: 0; }
